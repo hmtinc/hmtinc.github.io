@@ -1,212 +1,394 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Harsh Mistry — Software engineer building large-scale real-time data applications, secure backend services, and agentic tools.">
   <title>Harsh Mistry</title>
+
   <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
   <link rel="manifest" href="favicons/site.webmanifest">
-  <link rel="mask-icon" href="favicons/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="mask-icon" href="favicons/safari-pinned-tab.svg" color="#60a5fa">
   <link rel="shortcut icon" href="favicons/favicon.ico">
   <meta name="apple-mobile-web-app-title" content="Harsh Mistry">
   <meta name="application-name" content="Harsh Mistry">
-  <meta name="msapplication-TileColor" content="#00aba9">
+  <meta name="msapplication-TileColor" content="#070709">
   <meta name="msapplication-config" content="favicons/browserconfig.xml">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#070709">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
-  <script src="https://kit.fontawesome.com/14c2abb2ee.js" crossorigin="anonymous"></script>
 </head>
 
-<body class="d-flex flex-column">
-  <div id="page-content">
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
-      <a class="navbar-brand" href="#">
-        <img src="images/banner-logo.svg" width="30" height="30" class="d-inline-block align-top" alt="Harsh Mistry">
+<body>
+  <!-- Subtle ambient generative background -->
+  <canvas id="ambient-field" aria-hidden="true"></canvas>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Single-screen, zero-scroll editorial shell -->
+  <div class="app-shell">
+
+    <!-- Top Navigation Bar (uniform styling across all items) -->
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Harsh Mistry Home">
+        <span class="brand-mark">
+          <img src="images/banner-logo.svg" alt="HM Monogram" width="17" height="16">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Harsh Mistry</span>
+          <span class="brand-domain">harshmistry.ca</span>
+        </span>
       </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item active">
-            <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
-          </li>
-          <li class="nav-item resume-link">
-            <a class="nav-link modal-link" value="resume-modal" href="#">Resume</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link modal-link" value="project-modal" href="#">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="https://github.com/hmtinc/Latex-Notes"><span
-                class="latex">L<sup>A</sup>T<sub>E</sub>X</span> Notes</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="amc-replay/install.html"><span
-                class="latex">AMC Replay Extension</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
 
-    <div class="modal fade" id="resume-modal" tabindex="-1" role="dialog" aria-labelledby="resume" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h5 class="modal-title" id="resume-content">Resume</h5>
-            <button type="button" id="modal-close-resume" tippy-pos="top" value="Close Resume Preview"
-              class="close display-tippy" data-dismiss="modal" aria-label="Close">
-              <i class="far fa-times-circle"></i>
-            </button>
-          </div>
-          <div class="modal-body">
-            <iframe class="pdf-preview"
-              src="https://drive.google.com/file/d/1lAmU0US9HT5SVNUTgCwSvW27XXVVkMaq/preview"></iframe>
-          </div>
-          <div class="modal-footer">
-            <div class="download-button">
-              <a id="download-tex-button" tippy-pos="top"
-                href="https://drive.google.com/open?id=1sTWnQLpm_Yvj1zKjini3aBH-W5nG5Omr" value="Download TeX Source"
-                class="btn btn-warning display-tippy"><i class="fas fa-file-download"> Get Source</i></a>
+      <nav class="topbar-actions" aria-label="Primary">
+        <button type="button" class="nav-btn" data-open-modal="projects-modal" aria-label="Projects">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+          <span>Projects</span>
+        </button>
+
+        <a class="nav-btn nav-hide-sm" href="https://github.com/hmtinc/Latex-Notes" target="_blank" rel="noopener noreferrer" aria-label="LaTeX Notes">
+          <span class="latex">L<sup>A</sup>T<sub>E</sub>X</span>&nbsp;Notes
+        </a>
+
+        <button type="button" class="nav-btn" data-open-modal="resume-modal" aria-label="Resume">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="8" y1="13" x2="16" y2="13"/>
+            <line x1="8" y1="17" x2="13" y2="17"/>
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <span class="nav-divider" aria-hidden="true"></span>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Single Cohesive Editorial Canvas -->
+    <main id="top" class="canvas-card">
+      <span class="corner-mark corner-tl" aria-hidden="true"></span>
+      <span class="corner-mark corner-tr" aria-hidden="true"></span>
+
+      <!-- Top Meta Strip -->
+      <div class="canvas-meta">
+        <span class="eyebrow mono">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Backend &middot; Data &middot; Agentic Systems</span>
+        </span>
+        <span class="meta-chip mono">University of Waterloo &middot; CS</span>
+      </div>
+
+      <!-- Centerpiece: Display Name + Inline Portrait + Professional Summary -->
+      <section class="hero-center" aria-labelledby="hero-heading">
+        <div class="hero-lockup">
+          <h1 id="hero-heading" class="hero-title">
+            <span class="title-row">
+              <span>Harsh</span>
+              <span class="portrait-capsule" aria-hidden="true">
+                <img src="images/avatar.jpeg" alt="Harsh Mistry" loading="eager">
+              </span>
+            </span>
+            <span class="title-row title-row-second">
+              <span class="serif-accent">Mistry</span>
+              <span class="title-rule" aria-hidden="true"></span>
+            </span>
+          </h1>
+        </div>
+
+        <div class="hero-lower">
+          <div class="hero-intro">
+            <p class="hero-lead">
+              Software engineer specializing in <strong>scalable, real-time data applications</strong>,
+              <strong>secure backend services</strong>, and <strong>agentic tools</strong>
+            </p>
+
+            <div class="hero-ctas">
+              <button type="button" class="cta cta-primary" data-open-modal="resume-modal">
+                <span>View Resume</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </button>
+              <button type="button" class="cta cta-secondary" data-open-modal="projects-modal">
+                <span>Side Projects</span>
+                <span class="cta-count mono">05</span>
+              </button>
+              <button type="button" class="cta cta-ghost" data-open-modal="contact-modal">
+                <span>Contact</span>
+              </button>
             </div>
-            <div class="download-button">
-              <a id="download-link-button" tippy-pos="top"
-                href="https://drive.google.com/file/d/1lAmU0US9HT5SVNUTgCwSvW27XXVVkMaq/view?usp=sharing"
-                value="Download PDF" class="btn btn-primary display-tippy"><i class="fas fa-file-download">
-                  Download</i></a>
+          </div>
+
+          <div class="hero-connect">
+            <button type="button" id="copy-email-btn" class="email-pill mono" data-email="mail@harshmistry.ca" title="Click to copy email address">
+              <span>mail@harshmistry.ca</span>
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+
+            <div class="social-dock" aria-label="Social links">
+              <a class="social-btn" href="https://www.linkedin.com/in/harshnmistry/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tip="LinkedIn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                </svg>
+              </a>
+              <a class="social-btn" href="https://github.com/hmtinc" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tip="GitHub">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                </svg>
+              </a>
+              <a class="social-btn" href="https://letterboxd.com/hmtinc/" target="_blank" rel="noopener noreferrer" aria-label="Letterboxd" data-tip="Letterboxd">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                  <circle cx="5.5" cy="12" r="3.6" opacity="0.72"/>
+                  <circle cx="12" cy="12" r="3.6" opacity="0.92"/>
+                  <circle cx="18.5" cy="12" r="3.6" opacity="0.72"/>
+                </svg>
+              </a>
+              <button type="button" class="social-btn" data-open-modal="contact-modal" aria-label="Send email" data-tip="Email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.2"/>
+                  <polyline points="3 7 12 13 21 7"/>
+                </svg>
+              </button>
             </div>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="modal fade" id="project-modal" tabindex="-1" role="dialog" aria-labelledby="Projects"
-      aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered modal-lg project-dialog" role="document">
-        <div class="modal-content project-modal-content">
-          <div class="modal-header">
-            <h5 class="modal-title" id="project-content">Projects</h5>
-            <button type="button" id="modal-close-project" tippy-pos="top" value="Close Project Preview"
-              class="close display-tippy" data-dismiss="modal" aria-label="Close">
-              <i class="far fa-times-circle"></i>
-            </button>
+      <!-- Professional Focus Pillars (grounds the page in real experience & balances tall/wide views) -->
+      <section class="pillars-band" aria-label="Core engineering focus">
+        <div class="pillar">
+          <div class="pillar-head">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </span>
+            <h2 class="pillar-title">Real-Time Data</h2>
           </div>
-          <div class="modal-body">
-            <div class="card project-card text-white bg-dark">
-              <img class="card-img-top project-img" src="images/project-cards/z80.png" alt="Z80-Swift">
-              <div class="card-body">
-                <h5 class="card-title">Z80 Swift</h5>
-                <p class="card-text">Z80 Swift is a cycle accurate Zilog Z80 emulator that I am currently writing in
-                  Swift. The ultimate end goal is to have working cross platform emulator core that can be used to
-                  emulate Z80 based systems.</p>
-                <a href="https://github.com/hmtinc/Z80-Swift" class="btn btn-primary">View Source Code</a>
-              </div>
-            </div>
-            <div class="fake-spacer"></div>
-            <div class="card project-card text-white bg-dark">
-              <img class="card-img-top project-img" src="images/project-cards/latex.png" alt="LaTeX Notes">
-              <div class="card-body">
-                <h5 class="card-title">LaTeX Notes</h5>
-                <p class="card-text">A collection of <span class="latex">L<sup>A</sup>T<sub>E</sub>X</span> notes taken
-                  in University of Waterloo CS courses which are made accessible via a PHP web utility</p>
-                <a href="https://github.com/hmtinc/Latex-Notes" class="btn btn-primary">View Notes Collection</a>
-              </div>
-            </div>
-            <div class="fake-spacer"></div>
-            <div class="card project-card text-white bg-dark">
-              <img class="card-img-top project-img" src="images/project-cards/flare.png" alt="Project-Flare">
-              <div class="card-body">
-                <h5 class="card-title">Project Flare (Unity C#)</h5>
-                <p class="card-text">Flare is a work in progress 3rd person survival shooter designed in unity with c#
-                  scripts. Flare was designed with the intention to create a 3rd person survival shooter without using
-                  any third party assets, as a result a lot of key scripts rely very little on additional assets. If you
-                  wish to use these scripts in your, please consider including proper credit in your code</p>
-                <a href="https://github.com/hmtinc/Project-Flare" class="btn btn-primary">View Source Code</a>
-              </div>
-            </div>
-            <div class="fake-spacer"></div>
-            <div class="card project-card text-white bg-dark">
-              <img class="card-img-top project-img" src="images/project-cards/phx.png" alt="Phoenix Rise of the Fallen">
-              <div class="card-body">
-                <h5 class="card-title">Phoenix Rise of the Fallen</h5>
-                <p class="card-text">Phoenix is a A 2D RPG game designed with VB.net, which was designed with the
-                  intention to create a 2D RPG game engine in VB.net. Overtime, Phoenix was then built to showcase the
-                  abilities of the engine and what it could achieve.</p>
-                <a href="https://github.com/hmtinc/Project-Flare" class="btn btn-primary">View Source Code</a>
-              </div>
-            </div>
-          </div>
+          <p class="pillar-desc">Scalable, low-latency data applications designed for high throughput and reliability.</p>
         </div>
-      </div>
-    </div>
-    
-    <div class="container text-center col-content col-content-width">
-      <div class="row justify-content-center">
-          <div class="card-container">
-            <div class="card flipable-card">
-              <div class="front">
-                <div class="fake-spacer"></div>
-                <div class="fake-spacer"></div>
-                <img class="profile-avatar" src="images/avatar.jpeg" alt="Profile-Picture">
-                <div class="card-custom-content">
-                  Harsh Mistry
-                  <div class="profile-desc">Computer Science Graduate Specializing in Backend Software Development.</div>
-                  <div class="fake-spacer"></div>
-                  <div class="fake-spacer"></div>
-                  <div class="link-button display-tippy" id="linked-in" value="Connect on LinkedIn"><a
-                      href="https://www.linkedin.com/in/harshnmistry/"><i class="fab fa-linkedin"></i></a></div>
-                  <div class="link-button flip-action display-tippy" id="email-action" value="Email Form"><a><i
-                        class="fas fa-envelope-square"></i></a></div>
-                  <div class="link-button display-tippy" id="github" value="Github Projects"><a
-                      href="https://github.com/hmtinc"><i class="fab fa-github-square"></i></a></div>
-                  <div class="link-button display-tippy" id="letterboxd" value="Letterboxd"><a
-                      href="https://letterboxd.com/hmtinc/"><i class="fa-brands fa-square-letterboxd"></i></a></div>
-                  <div class="fake-spacer"></div>
-                </div>
-              </div>
-              <div class="back">
-                <div class="email-form">
-                  <div class="connections-title">Email</div>
-                  <form class="cf" action="mailto:mail@harshmistry.ca" method="post" enctype="text/plain">
-                    <div class="half left cf">
-                      <input type="text" name="name" id="input-name" placeholder="Name">
-                      <input type="email" name="mail" id="input-email" placeholder="Email address">
-                      <textarea name="comment" type="text" id="input-message" placeholder="Message"></textarea>
-                      <input type="submit" value="Submit" id="input-submit">
-                      <div class="fake-spacer"></div>
-                      <div class="link-button link-back flip-action display-tippy" id="link-back" value="Back"><i
-                          class="fas fa-arrow-circle-left"></i></i></div>
-                    </div>
-                  </form>
-                </div>
-              </div>
-            </div>
+
+        <div class="pillar">
+          <div class="pillar-head">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </span>
+            <h2 class="pillar-title">Secure Backend</h2>
           </div>
-       
+          <p class="pillar-desc">Resilient APIs, distributed services, and security-first backend architecture.</p>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-head">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+              </svg>
+            </span>
+            <h2 class="pillar-title">Agentic Tools</h2>
+          </div>
+          <p class="pillar-desc">Practical autonomous workflows and AI-native tooling built for real engineering teams.</p>
+        </div>
+      </section>
+
+      <!-- Clearly Labeled Side Projects Section -->
+      <section class="projects-band" aria-label="Side projects">
+        <div class="projects-band-head">
+          <span class="band-label mono">Side Projects &amp; Experiments</span>
+          <button type="button" class="band-link mono" data-open-modal="projects-modal">
+            View archive
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"/>
+              <polyline points="7 7 17 7 17 17"/>
+            </svg>
+          </button>
+        </div>
+        <nav class="project-index" id="project-index" aria-label="Side project links">
+          <!-- Populated by js/index.js -->
+        </nav>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bottombar">
+      <div class="bottom-left mono">
+        <span>&copy; 2026 Harsh Mistry</span>
+      </div>
+      <div class="bottom-right mono">
+        <a href="quantariat/" class="footer-link">Quantariat</a>
+        <span class="footer-dot" aria-hidden="true">&middot;</span>
+        <a href="https://github.com/hmtinc/Personal-Website" target="_blank" rel="noopener noreferrer" class="footer-link">Source</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- RESUME MODAL -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-panel modal-resume">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow mono">DOCUMENT / PDF</span>
+          <h2 id="resume-modal-title" class="modal-title">Resume</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal aria-label="Close resume preview">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body resume-body">
+        <div class="pdf-skeleton" id="pdf-skeleton" aria-hidden="true">
+          <div class="skeleton-spinner"></div>
+          <span class="mono">Loading resume preview&hellip;</span>
+        </div>
+        <iframe
+          id="resume-iframe"
+          class="pdf-frame"
+          title="Harsh Mistry Resume PDF Preview"
+          data-src="https://drive.google.com/file/d/1lAmU0US9HT5SVNUTgCwSvW27XXVVkMaq/preview"
+          allow="autoplay">
+        </iframe>
+      </div>
+
+      <div class="modal-foot">
+        <span class="modal-foot-note mono">Hosted on Google Drive</span>
+        <div class="modal-foot-actions">
+          <a href="https://drive.google.com/open?id=1sTWnQLpm_Yvj1zKjini3aBH-W5nG5Omr" target="_blank" rel="noopener noreferrer" class="cta cta-secondary" aria-label="Get TeX Source">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+            <span>Get T<sub>E</sub>X Source</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1lAmU0US9HT5SVNUTgCwSvW27XXVVkMaq/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cta cta-primary">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download PDF</span>
+          </a>
+        </div>
       </div>
     </div>
   </div>
 
-  <footer id="sticky-footer" class="py-4 bg-dark text-white-50">
-    <div class="container text-center">
-      <small>Copyright &copy; Harsh Mistry</small>
-      <br>
-      <small><a href="https://github.com/hmtinc/Personal-Website">Click for Third-Party Acknowledgements and Site
-          Source</a></small>
+  <!-- PROJECTS MODAL -->
+  <div class="modal-backdrop" id="projects-modal" role="dialog" aria-modal="true" aria-labelledby="projects-modal-title" hidden>
+    <div class="modal-panel modal-projects">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow mono">SIDE PROJECTS / 05</span>
+          <h2 id="projects-modal-title" class="modal-title">Side Projects</h2>
+        </div>
+        <div class="modal-head-right">
+          <div class="filter-group" id="project-filters" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems</button>
+            <button type="button" class="filter-btn" data-filter="games" role="tab" aria-selected="false">Games</button>
+            <button type="button" class="filter-btn" data-filter="notes" role="tab" aria-selected="false">Web &amp; Notes</button>
+          </div>
+          <button type="button" class="icon-btn modal-close" data-close-modal aria-label="Close projects gallery">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body projects-body">
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated by js/index.js -->
+        </div>
+      </div>
     </div>
-  </footer>
+  </div>
 
-  <script src="https://unpkg.com/popper.js@1"></script>
-  <script src="https://unpkg.com/tippy.js@4"></script>
-  <script src='http://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script>
+  <!-- CONTACT MODAL -->
+  <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
+    <div class="modal-panel modal-contact">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow mono">DISPATCH / DIRECT</span>
+          <h2 id="contact-modal-title" class="modal-title">Get in Touch</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal aria-label="Close contact form">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body contact-body">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <label class="field">
+              <span class="field-label mono">Name</span>
+              <input type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name">
+            </label>
+            <label class="field">
+              <span class="field-label mono">Email</span>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </label>
+          </div>
+          <label class="field">
+            <span class="field-label mono">Message</span>
+            <textarea id="contact-message" name="message" rows="4" placeholder="What would you like to build or talk about?" required></textarea>
+          </label>
+
+          <div class="contact-actions">
+            <button type="button" class="cta cta-secondary" id="modal-copy-email" data-email="mail@harshmistry.ca">
+              <span>Copy mail@harshmistry.ca</span>
+            </button>
+            <button type="submit" class="cta cta-primary">
+              <span>Open in Mail App</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast mono" role="status" aria-live="polite" hidden></div>
+
   <script src="js/index.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.bundle.min.js"></script>
-
 </body>
 
 </html>
