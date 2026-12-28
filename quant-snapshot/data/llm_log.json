@@ -1,5 +1,12 @@
 [
   {
+    "cash_snapshot": 500.5753049,
+    "decisions_json": "[{\"reason\":\"Actionable in NASDAQ extended session with strong 80.0 score, 100% consensus, low volatility (0.94%), minimal illiquidity shock (0.20x), supportive liquidity/buyback headline, and low current exposure ($94.50); $300 add stays within cash ($500.58) and 10% cap ($394.50 total) while respecting extended-hours liquidity.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798494876
+  },
+  {
     "cash_snapshot": 740.5753049,
     "decisions_json": "[{\"reason\":\"High score (79.1), calm volatility (0.94%), solid liquidity (Amihud 0.72x), constructive buyback/liquidity headline, and underweight at 1.9% ($94.50); adding $250 brings position to 6.9%.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NTRS\"},{\"reason\":\"Strong score (78.4) with clean regime diagnostics (1.01% vol, 9.4 OU half-life, 0.38x Amihud) and zero current exposure; $240 starter (4.8% of equity) adds diversification.\",\"side\":\"buy\",\"target_dollars\":240,\"ticker\":\"PHM\"}]",
     "mode": "critic",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
     "run_time": 1798430929
-  },
-  {
-    "cash_snapshot": 3142.951475,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:claude-opus-5-5-medium",
-    "run_time": 1798430590
   }
 ]

@@ -1,5 +1,53 @@
 [
   {
+    "published_at": 1798494826,
+    "source": "rss:CBC General",
+    "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
+    "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905?cmp=rss"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:CBC World",
+    "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+    "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:CBC Canada",
+    "title": "Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions",
+    "url": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933?cmp=rss"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:CBC Canada",
+    "title": "Winnipeggers rally for Cuba, condemn U.S. military strike on island nation",
+    "url": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723?cmp=rss"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:CBC Canada",
+    "title": "Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740?cmp=rss"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:NYT World",
+    "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:NYT World",
+    "title": "What Trump Wants in Cuba",
+    "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
+  },
+  {
+    "published_at": 1798494826,
+    "source": "rss:NYT US",
+    "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
+  },
+  {
     "published_at": 1798491226,
     "source": "rss:CBC General",
     "title": "Canadian tourist found dead, three Canadians arrested in Mexico",
@@ -10,53 +58,5 @@
     "source": "rss:CBC General",
     "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
     "url": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss"
-  },
-  {
-    "published_at": 1798491226,
-    "source": "rss:CBC General",
-    "title": "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
-    "url": "https://www.cbc.ca/news/entertainment/donnie-walsh-dies-at-79-9.7475603?cmp=rss"
-  },
-  {
-    "published_at": 1798491226,
-    "source": "rss:NYT World",
-    "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:CBC General",
-    "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-    "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:CBC World",
-    "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
-    "url": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:CBC Business",
-    "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
-    "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT World",
-    "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT World",
-    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT World",
-    "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
   }
 ]
