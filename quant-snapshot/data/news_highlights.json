@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798491226,
+    "source": "rss:CBC General",
+    "title": "Canadian tourist found dead, three Canadians arrested in Mexico",
+    "url": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss"
+  },
+  {
+    "published_at": 1798491226,
+    "source": "rss:CBC General",
+    "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
+    "url": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss"
+  },
+  {
+    "published_at": 1798491226,
+    "source": "rss:CBC General",
+    "title": "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dies at 79",
+    "url": "https://www.cbc.ca/news/entertainment/donnie-walsh-dies-at-79-9.7475603?cmp=rss"
+  },
+  {
+    "published_at": 1798491226,
+    "source": "rss:NYT World",
+    "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html"
+  },
+  {
     "published_at": 1798487625,
     "source": "rss:CBC General",
     "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
@@ -34,29 +58,5 @@
     "source": "rss:NYT World",
     "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT World",
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT US",
-    "title": "U.S. Tried to Limit Civilian Risk, Pentagon Leader Says",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html"
-  },
-  {
-    "published_at": 1798487625,
-    "source": "rss:NYT US",
-    "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
-  },
-  {
-    "published_at": 1798484026,
-    "source": "rss:CBC World",
-    "title": "Canada's Cameron Alexander takes World Cup downhill silver in Bormio, Italy",
-    "url": "https://www.cbc.ca/sports/olympics/winter/alpine-skiing/ski-world-cup-cam-alexander-silver-downhill-bormio-9.7475560?cmp=rss"
   }
 ]

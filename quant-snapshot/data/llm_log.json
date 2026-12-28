@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 740.5753049,
+    "decisions_json": "[{\"reason\":\"High score (79.1), calm volatility (0.94%), solid liquidity (Amihud 0.72x), constructive buyback/liquidity headline, and underweight at 1.9% ($94.50); adding $250 brings position to 6.9%.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NTRS\"},{\"reason\":\"Strong score (78.4) with clean regime diagnostics (1.01% vol, 9.4 OU half-life, 0.38x Amihud) and zero current exposure; $240 starter (4.8% of equity) adds diversification.\",\"side\":\"buy\",\"target_dollars\":240,\"ticker\":\"PHM\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798491284
+  },
+  {
+    "cash_snapshot": 740.5753049,
     "decisions_json": "[{\"reason\":\"Strong score (79.0), low volatility (0.94%), healthy mean-reversion (OU half-life 11.7), and supportive liquidity/buyback outlook; brings total position to ~$294.50 (5.9% of equity).\",\"side\":\"buy\",\"target_dollars\":200,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:claude-opus-5-5-medium",
     "run_time": 1798430590
-  },
-  {
-    "cash_snapshot": 2602.55087,
-    "decisions_json": "[{\"reason\":\"Top STRONG_BUY (78.5, 100% consensus) with low volatility (1.12%), healthy mean reversion (OU half-life 12.1), and strong liquidity (Amihud 0.66x).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"NTRS\"},{\"reason\":\"High-conviction STRONG_BUY (78.4, 100% consensus) with fast OU half-life (6.5), moderate volatility (1.34%), and contained liquidity shock (1.91x).\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"BMY\"},{\"reason\":\"STRONG_BUY (77.3, 100% consensus) with fast OU half-life (6.9), moderate volatility (1.33%), and acceptable liquidity shock (2.29x).\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"CARR\"},{\"reason\":\"STRONG_BUY (77.0, 100% consensus) combining low volatility (1.13%), strong signal structure (permutation entropy 0.877), and low liquidity shock (1.98x).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"AMCR\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:claude-opus-5-5-medium",
-    "run_time": 1798429788
   }
 ]

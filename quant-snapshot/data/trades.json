@@ -1,6 +1,16 @@
 [
   {
     "broker": "paper",
+    "fee": 0.36,
+    "is_paper": true,
+    "price": 163.9571652,
+    "qty": 1.46379696,
+    "side": "buy",
+    "t": 1798491284,
+    "ticker": "PHM"
+  },
+  {
+    "broker": "paper",
     "fee": 0.525,
     "is_paper": true,
     "price": 205.5938149,
