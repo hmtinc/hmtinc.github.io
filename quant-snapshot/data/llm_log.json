@@ -1,5 +1,33 @@
 [
   {
+    "cash_snapshot": 4586.91521,
+    "decisions_json": "[{\"reason\":\"STRONG_BUY (100% consensus, score 78.5) with low volatility (1.1%) and healthy liquidity (Amihud 0.66x) in active NASDAQ extended hours; capped at $95 add-on to keep total position (~$495.62 with existing $400.62 stake) under the 10% ($500) concentration limit.\",\"side\":\"buy\",\"target_dollars\":95,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798432923
+  },
+  {
+    "cash_snapshot": 4986.91521,
+    "decisions_json": "[{\"reason\":\"Tradable in NASDAQ 23/5 session with STRONG_BUY, 100% consensus, low volatility (1.12%), benign liquidity (amihud=0.66x), and no adverse news; sized at 8% equity to buffer extended-hours spreads.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798432576
+  },
+  {
+    "cash_snapshot": 4986.91521,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798432324
+  },
+  {
+    "cash_snapshot": 4637.987942,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798431844
+  },
+  {
     "cash_snapshot": 4987.987942,
     "decisions_json": "[{\"reason\":\"STRONG_BUY with 100% consensus, low volatility (1.1%), healthy OU half-life (12.1), and strong liquidity (Amihud shock 0.66x); sized conservatively below the $500 cap for NASDAQ extended-hours spreads.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"NTRS\"}]",
     "mode": "critic",

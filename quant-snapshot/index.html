@@ -139,8 +139,8 @@
       </summary>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Ticker</th><th>Broker</th><th>Qty</th><th>Avg Entry</th><th>Current</th><th>Value ($)</th><th>Unrealized</th><th>Stop</th><th>Target</th></tr></thead>
-          <tbody id="posBody"><tr><td colspan="9" class="empty">Loading…</td></tr></tbody>
+          <thead><tr><th>Ticker</th><th>Broker</th><th>Qty</th><th>Avg Entry</th><th>Current</th><th>Value ($)</th><th>Unrealized</th><th>Hold</th><th>Stop</th><th>Target</th></tr></thead>
+          <tbody id="posBody"><tr><td colspan="10" class="empty">Loading…</td></tr></tbody>
         </table>
       </div>
     </details>
@@ -171,6 +171,19 @@
       </div>
     </details>
 
+    <details class="section" open>
+      <summary>
+        <span class="summary-left"><span class="chevron">▸</span>General News Highlights</span>
+        <span id="newsCount" class="count-pill">0</span>
+      </summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Source</th><th>Headline</th><th>Published</th></tr></thead>
+          <tbody id="newsBody"><tr><td colspan="3" class="empty">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </details>
+
     <details class="section">
       <summary>
         <span class="summary-left"><span class="chevron">▸</span>LLM Gate Log</span>
@@ -193,14 +206,20 @@
     const fmtMoney = v => '$' + Number(v || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     const fmtTime = u => u ? new Date(u * 1000).toLocaleString() : '—';
     const verdictClass = v => (v || '').includes('BUY') ? 'buy' : (v || '').includes('SELL') ? 'sell' : 'hold';
+    const escHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const safeUrl = u => {
+      const s = String(u || '');
+      return (s.startsWith('https://') || s.startsWith('http://')) ? escHtml(s) : '#';
+    };
 
     (async () => {
-      const [status, portfolio, evals, trades, llmLog] = await Promise.all([
+      const [status, portfolio, evals, trades, llmLog, newsHighlights] = await Promise.all([
         loadJson('data/status.json', {}),
         loadJson('data/portfolio.json', {}),
         loadJson('data/evaluated.json', []),
         loadJson('data/trades.json', []),
-        loadJson('data/llm_log.json', [])
+        loadJson('data/llm_log.json', []),
+        loadJson('data/news_highlights.json', [])
       ]);
 
       const mode = (status.broker_mode || portfolio.active_mode || 'paper').toUpperCase();
@@ -240,11 +259,26 @@
       document.getElementById('kpiUniverseSub').textContent = `${status.universe_count ?? 0} tickers • ${status.trades_count ?? trades.length} trades`;
 
       document.getElementById('posCount').textContent = positions.length;
+      const nowSec = Math.floor(Date.now() / 1000);
+      const minHoldCfg = Number(portfolio.min_hold_hours ?? 4);
+      const maxHoldCfg = Number(portfolio.max_hold_hours ?? 72);
+      const fmtHrs = h => {
+        const v = Math.max(0, Number(h || 0));
+        if (v < 1) return `${Math.round(v * 60)}m`;
+        if (v >= 24) return `${(v / 24).toFixed(1)}d`;
+        return `${v.toFixed(1)}h`;
+      };
       document.getElementById('posBody').innerHTML = positions.length
         ? positions.map(p => {
             const cur = Number(p.current_price ?? p.avg_entry ?? 0);
             const val = Number(p.market_value ?? (Number(p.qty || 0) * cur));
             const unrl = Number(p.unrealized_pnl ?? (Number(p.qty || 0) * (cur - Number(p.avg_entry || 0))));
+            const heldH = Number(p.held_hours ?? (p.opened_at ? Math.max(0, (nowSec - Number(p.opened_at)) / 3600) : 0));
+            const minRem = Number(p.min_hold_remaining_hours ?? Math.max(0, minHoldCfg - heldH));
+            const maxRem = Number(p.max_hold_remaining_hours ?? Math.max(0, maxHoldCfg - heldH));
+            const holdSub = minRem > 0
+              ? `min left ${fmtHrs(minRem)}`
+              : `max left ${fmtHrs(maxRem)}`;
             return `<tr>
               <td><strong>${p.ticker}</strong> <span class="badge paper" style="margin-left:4px;">${p.currency || (String(p.ticker).endsWith('.TO') ? 'CAD' : 'USD')}</span></td>
               <td><span class="badge paper">${p.broker || 'paper'}</span></td>
@@ -253,11 +287,12 @@
               <td>${fmtMoney(cur)}</td>
               <td>${fmtMoney(val)}</td>
               <td style="color:${pnlColor(unrl)};font-weight:600;">${fmtSigned(unrl)}</td>
+              <td class="mono">${fmtHrs(heldH)}<div style="font-size:0.7rem;color:${minRem > 0 ? '#e5c07b' : 'var(--muted)'};">${holdSub}</div></td>
               <td>${p.stop_price ? fmtMoney(p.stop_price) : '—'}</td>
               <td>${p.target_price ? fmtMoney(p.target_price) : '—'}</td>
             </tr>`;
           }).join('')
-        : '<tr><td colspan="9" class="empty">No open positions.</td></tr>';
+        : '<tr><td colspan="10" class="empty">No open positions.</td></tr>';
 
       document.getElementById('evalCount').textContent = evals.length;
       document.getElementById('evalBody').innerHTML = evals.length
@@ -282,6 +317,19 @@
             <td>${fmtMoney(t.fee)}</td>
           </tr>`).join('')
         : '<tr><td colspan="7" class="empty">No trades executed yet.</td></tr>';
+
+      document.getElementById('newsCount').textContent = newsHighlights.length;
+      document.getElementById('newsBody').innerHTML = newsHighlights.length
+        ? newsHighlights.map(n => {
+            const rawSrc = String(n.source || 'rss');
+            const label = rawSrc.startsWith('rss:') ? rawSrc.slice(4) : rawSrc.toUpperCase();
+            return `<tr>
+              <td><span class="badge paper">${escHtml(label)}</span></td>
+              <td><a href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--fg-strong);text-decoration:none;">${escHtml(n.title)}</a></td>
+              <td class="mono">${fmtTime(n.published_at)}</td>
+            </tr>`;
+          }).join('')
+        : '<tr><td colspan="3" class="empty">No general news highlights yet.</td></tr>';
 
       document.getElementById('llmCount').textContent = llmLog.length;
       document.getElementById('llmBody').innerHTML = llmLog.length
