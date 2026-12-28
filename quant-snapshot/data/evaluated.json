@@ -398,13 +398,25 @@
   {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798477720,
+    "eval_time": 1798478920,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
     "perm_entropy": 0.8887,
     "score": 71.55408685,
     "ticker": "CSU.TO",
+    "verdict": "STRONG_BUY"
+  },
+  {
+    "amihud_shock": 0.509,
+    "consensus_pct": 1,
+    "eval_time": 1798478920,
+    "gkyz_vol": 0.00708,
+    "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.5x • pe=0.95",
+    "ou_half_life": 14.2,
+    "perm_entropy": 0.9528,
+    "score": 71.51189173,
+    "ticker": "JPM",
     "verdict": "STRONG_BUY"
   },
   {
@@ -420,30 +432,6 @@
     "verdict": "HOLD"
   },
   {
-    "amihud_shock": 1.258,
-    "consensus_pct": 1,
-    "eval_time": 1798477720,
-    "gkyz_vol": 0.00711,
-    "note": "gkyz=0.7% • ou_hl=14.3 • amihud=1.3x • pe=0.95",
-    "ou_half_life": 14.28,
-    "perm_entropy": 0.9528,
-    "score": 71.13515701,
-    "ticker": "JPM",
-    "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 0.878,
-    "consensus_pct": 1,
-    "eval_time": 1798477720,
-    "gkyz_vol": 0.01344,
-    "note": "gkyz=1.3% • ou_hl=20.0 • amihud=0.9x • pe=0.90",
-    "ou_half_life": 20,
-    "perm_entropy": 0.9032,
-    "score": 70.00614115,
-    "ticker": "MSFT",
-    "verdict": "STRONG_BUY"
-  },
-  {
     "amihud_shock": 2.082,
     "consensus_pct": 1,
     "eval_time": 1798476820,
@@ -456,9 +444,21 @@
     "verdict": "STRONG_BUY"
   },
   {
+    "amihud_shock": 1.2,
+    "consensus_pct": 1,
+    "eval_time": 1798478920,
+    "gkyz_vol": 0.01343,
+    "note": "gkyz=1.3% • ou_hl=20.1 • amihud=1.2x • pe=0.90",
+    "ou_half_life": 20.12,
+    "perm_entropy": 0.9032,
+    "score": 69.61226951,
+    "ticker": "MSFT",
+    "verdict": "STRONG_BUY"
+  },
+  {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798477720,
+    "eval_time": 1798478920,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -516,6 +516,18 @@
     "verdict": "STRONG_BUY"
   },
   {
+    "amihud_shock": 4.593,
+    "consensus_pct": 0.75,
+    "eval_time": 1798478920,
+    "gkyz_vol": 0.01176,
+    "note": "gkyz=1.2% • ou_hl=19.2 • amihud=4.6x • pe=0.90",
+    "ou_half_life": 19.25,
+    "perm_entropy": 0.8997,
+    "score": 68.31002911,
+    "ticker": "UBER",
+    "verdict": "HOLD"
+  },
+  {
     "amihud_shock": 4.437,
     "consensus_pct": 0.75,
     "eval_time": 1798476820,
@@ -550,18 +562,6 @@
     "score": 67.92712622,
     "ticker": "OTIS",
     "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 5.383,
-    "consensus_pct": 0.75,
-    "eval_time": 1798477720,
-    "gkyz_vol": 0.01168,
-    "note": "gkyz=1.2% • ou_hl=19.6 • amihud=5.4x • pe=0.90",
-    "ou_half_life": 19.56,
-    "perm_entropy": 0.8997,
-    "score": 67.85595012,
-    "ticker": "UBER",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 0.383,
@@ -681,18 +681,6 @@
     "perm_entropy": 0.8964,
     "score": 64.87086215,
     "ticker": "CRH",
-    "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 2.271,
-    "consensus_pct": 1,
-    "eval_time": 1798477720,
-    "gkyz_vol": 0.00622,
-    "note": "gkyz=0.6% • ou_hl=3.9 • amihud=2.3x • pe=0.95",
-    "ou_half_life": 3.9,
-    "perm_entropy": 0.9545,
-    "score": 64.70174503,
-    "ticker": "IWM",
     "verdict": "BUY"
   },
   {
@@ -1082,7 +1070,7 @@
   {
     "amihud_shock": 0.646,
     "consensus_pct": 1,
-    "eval_time": 1798477720,
+    "eval_time": 1798478920,
     "gkyz_vol": 0.02113,
     "note": "gkyz=2.1% • ou_hl=3.4 • amihud=0.6x • pe=0.98",
     "ou_half_life": 3.43,
@@ -1197,6 +1185,18 @@
     "perm_entropy": 0.942,
     "score": 57.06040642,
     "ticker": "SNPS",
+    "verdict": "BUY"
+  },
+  {
+    "amihud_shock": 1.67,
+    "consensus_pct": 1,
+    "eval_time": 1798478920,
+    "gkyz_vol": 0.02133,
+    "note": "gkyz=2.1% • ou_hl=5.5 • amihud=1.7x • pe=0.94",
+    "ou_half_life": 5.49,
+    "perm_entropy": 0.9411,
+    "score": 56.71808744,
+    "ticker": "ABX.TO",
     "verdict": "BUY"
   }
 ]
