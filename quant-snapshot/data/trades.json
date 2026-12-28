@@ -1,6 +1,36 @@
 [
   {
     "broker": "paper",
+    "fee": 0.6,
+    "is_paper": true,
+    "price": 143.0754336,
+    "qty": 2.795728028,
+    "side": "buy",
+    "t": 1798476880,
+    "ticker": "PFG"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.675,
+    "is_paper": true,
+    "price": 189.2327307,
+    "qty": 2.378024131,
+    "side": "buy",
+    "t": 1798476880,
+    "ticker": "DHI"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.675,
+    "is_paper": true,
+    "price": 136.9542064,
+    "qty": 3.285769834,
+    "side": "buy",
+    "t": 1798476880,
+    "ticker": "TROW"
+  },
+  {
+    "broker": "paper",
     "fee": 0.525,
     "is_paper": true,
     "price": 160.1279078,

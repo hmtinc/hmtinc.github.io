@@ -1,5 +1,12 @@
 [
   {
+    "cash_snapshot": 2390.575305,
+    "decisions_json": "[{\"reason\":\"Highest shortlist score (82.0) with low volatility (0.9%), healthy mean-reversion half-life (13.7), moderate liquidity shock (1.33x), and no negative news catalysts; sized at 9% of equity.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"TROW\"},{\"reason\":\"Second-highest score (81.8) with very clean liquidity (0.39x Amihud shock), fast mean reversion (6.9 half-life), low volatility (1.06%), and sector diversification outside existing holdings.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"DHI\"},{\"reason\":\"Strong score (78.6) with clean liquidity (0.55x Amihud shock), short half-life (10.3), moderate volatility (1.15%), and no adverse headlines; sized at 8% of equity.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"PFG\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798476880
+  },
+  {
     "cash_snapshot": 3190.575305,
     "decisions_json": "[{\"reason\":\"Strong 77.6 score with 100% STRONG_BUY consensus, low 1.1% volatility, exceptionally clean liquidity (0.2x Amihud), and constructive pipeline/valuation headlines; sized at $450 (9% of equity).\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"PFE\"},{\"reason\":\"100% STRONG_BUY consensus (77.5) with fast mean reversion (OU half-life 7.0) and structured entropy (0.91); $90 add-on brings existing ~$400.27 stake to ~$490.27, staying under the 10% cap.\",\"side\":\"buy\",\"target_dollars\":90,\"ticker\":\"CARR\"},{\"reason\":\"100% STRONG_BUY consensus (74.4) with clean liquidity (1.3x Amihud), healthy OU half-life (7.4), and supportive dividend coverage; $140 add-on brings existing ~$349.84 stake to ~$489.84, under the 10% cap.\",\"side\":\"buy\",\"target_dollars\":140,\"ticker\":\"BEN\"},{\"reason\":\"100% STRONG_BUY consensus (72.7) with low 1.0% volatility, solid OU half-life (8.8), structured entropy (0.91), and manageable 2.4x Amihud shock; sized conservatively at $350 (7% of equity).\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"PRU\"}]",
     "mode": "critic",

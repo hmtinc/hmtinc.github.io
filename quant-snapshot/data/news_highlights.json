@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798476825,
+    "source": "rss:NYT World",
+    "title": "Witness in Havana Recounts Moment U.S. Attacked",
+    "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html"
+  },
+  {
     "published_at": 1798473226,
     "source": "rss:CBC General",
     "title": "Trump warns Cuba that any retaliation after U.S. strikes would be 'foolish'",
@@ -52,11 +58,5 @@
     "source": "rss:NYT World",
     "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html"
-  },
-  {
-    "published_at": 1798466025,
-    "source": "rss:CBC Canada",
-    "title": "Sask. residents still grappling with aftermath of spring, summer floods",
-    "url": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623?cmp=rss"
   }
 ]
