@@ -1,5 +1,53 @@
 [
   {
+    "published_at": 1798498425,
+    "source": "rss:CBC General",
+    "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
+    "url": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641?cmp=rss"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:CBC General",
+    "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
+    "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-christmas-storm-yellow-warning-9.7475904?cmp=rss"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:CBC Canada",
+    "title": "Public avalanche warning for most of Canadian Rockies extended into 2027",
+    "url": "https://www.cbc.ca/news/canada/calgary/canadian-rockies-avalanche-canada-warning-9.7473944?cmp=rss"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:CBC Canada",
+    "title": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
+    "url": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919?cmp=rss"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:NYT World",
+    "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:NYT US",
+    "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
+    "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:NYT US",
+    "title": "How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing",
+    "url": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html"
+  },
+  {
+    "published_at": 1798498425,
+    "source": "rss:NYT US",
+    "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
+    "url": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
+  },
+  {
     "published_at": 1798494826,
     "source": "rss:CBC General",
     "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
@@ -10,53 +58,5 @@
     "source": "rss:CBC World",
     "title": "Fact check: Old video does not show U.S. strikes on Cuba",
     "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:CBC Canada",
-    "title": "Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions",
-    "url": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933?cmp=rss"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:CBC Canada",
-    "title": "Winnipeggers rally for Cuba, condemn U.S. military strike on island nation",
-    "url": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723?cmp=rss"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:CBC Canada",
-    "title": "Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag",
-    "url": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740?cmp=rss"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:NYT World",
-    "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:NYT World",
-    "title": "What Trump Wants in Cuba",
-    "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:NYT US",
-    "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
-  },
-  {
-    "published_at": 1798491226,
-    "source": "rss:CBC General",
-    "title": "Canadian tourist found dead, three Canadians arrested in Mexico",
-    "url": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss"
-  },
-  {
-    "published_at": 1798491226,
-    "source": "rss:CBC General",
-    "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
-    "url": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss"
   }
 ]
