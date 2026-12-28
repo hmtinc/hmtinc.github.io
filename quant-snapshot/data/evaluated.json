@@ -206,7 +206,7 @@
   {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798470520,
+    "eval_time": 1798471720,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
@@ -226,6 +226,18 @@
     "score": 70.91739327,
     "ticker": "KEY",
     "verdict": "HOLD"
+  },
+  {
+    "amihud_shock": 1.394,
+    "consensus_pct": 1,
+    "eval_time": 1798471720,
+    "gkyz_vol": 0.00709,
+    "note": "gkyz=0.7% • ou_hl=14.2 • amihud=1.4x • pe=0.95",
+    "ou_half_life": 14.2,
+    "perm_entropy": 0.9528,
+    "score": 70.88631747,
+    "ticker": "JPM",
+    "verdict": "STRONG_BUY"
   },
   {
     "amihud_shock": 16.221,
@@ -288,6 +300,18 @@
     "verdict": "HOLD"
   },
   {
+    "amihud_shock": 2.404,
+    "consensus_pct": 1,
+    "eval_time": 1798471720,
+    "gkyz_vol": 0.01343,
+    "note": "gkyz=1.3% • ou_hl=20.2 • amihud=2.4x • pe=0.90",
+    "ou_half_life": 20.17,
+    "perm_entropy": 0.9032,
+    "score": 69.74680331,
+    "ticker": "MSFT",
+    "verdict": "STRONG_BUY"
+  },
+  {
     "amihud_shock": 5.418,
     "consensus_pct": 0.75,
     "eval_time": 1798469620,
@@ -338,7 +362,7 @@
   {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798470520,
+    "eval_time": 1798471720,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -382,18 +406,6 @@
     "score": 68.78456626,
     "ticker": "OTIS",
     "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 15.417,
-    "consensus_pct": 0.75,
-    "eval_time": 1798470520,
-    "gkyz_vol": 0.01161,
-    "note": "gkyz=1.2% • ou_hl=19.8 • amihud=15.4x • pe=0.90",
-    "ou_half_life": 19.81,
-    "perm_entropy": 0.8997,
-    "score": 68.26439732,
-    "ticker": "UBER",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 6.623,
@@ -492,6 +504,18 @@
     "verdict": "HOLD"
   },
   {
+    "amihud_shock": 7.989,
+    "consensus_pct": 0.75,
+    "eval_time": 1798471720,
+    "gkyz_vol": 0.01185,
+    "note": "gkyz=1.2% • ou_hl=18.8 • amihud=8.0x • pe=0.90",
+    "ou_half_life": 18.81,
+    "perm_entropy": 0.8997,
+    "score": 65.88947349,
+    "ticker": "UBER",
+    "verdict": "HOLD"
+  },
+  {
     "amihud_shock": 0.421,
     "consensus_pct": 1,
     "eval_time": 1798469620,
@@ -502,18 +526,6 @@
     "score": 65.72228757,
     "ticker": "LVS",
     "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 6.674,
-    "consensus_pct": 0.75,
-    "eval_time": 1798470520,
-    "gkyz_vol": 0.00713,
-    "note": "gkyz=0.7% • ou_hl=14.4 • amihud=6.7x • pe=0.95",
-    "ou_half_life": 14.37,
-    "perm_entropy": 0.9528,
-    "score": 65.17227448,
-    "ticker": "JPM",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 33.217,
@@ -646,18 +658,6 @@
     "score": 61.2416797,
     "ticker": "FSLR",
     "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 4.978,
-    "consensus_pct": 0.75,
-    "eval_time": 1798470520,
-    "gkyz_vol": 0.01243,
-    "note": "gkyz=1.2% • ou_hl=16.0 • amihud=5.0x • pe=0.96",
-    "ou_half_life": 15.96,
-    "perm_entropy": 0.9595,
-    "score": 61.24152969,
-    "ticker": "UNH",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 15.917,
@@ -794,7 +794,7 @@
   {
     "amihud_shock": 0.646,
     "consensus_pct": 1,
-    "eval_time": 1798470520,
+    "eval_time": 1798471720,
     "gkyz_vol": 0.02113,
     "note": "gkyz=2.1% • ou_hl=3.4 • amihud=0.6x • pe=0.98",
     "ou_half_life": 3.43,
@@ -876,6 +876,18 @@
     "verdict": "HOLD"
   },
   {
+    "amihud_shock": 9.931,
+    "consensus_pct": 0.75,
+    "eval_time": 1798471720,
+    "gkyz_vol": 0.0125,
+    "note": "gkyz=1.2% • ou_hl=15.7 • amihud=9.9x • pe=0.96",
+    "ou_half_life": 15.66,
+    "perm_entropy": 0.9595,
+    "score": 58.45670478,
+    "ticker": "UNH",
+    "verdict": "HOLD"
+  },
+  {
     "amihud_shock": 2.516,
     "consensus_pct": 0.6666666667,
     "eval_time": 1798469620,
@@ -938,7 +950,7 @@
   {
     "amihud_shock": 1.67,
     "consensus_pct": 1,
-    "eval_time": 1798470520,
+    "eval_time": 1798471720,
     "gkyz_vol": 0.02133,
     "note": "gkyz=2.1% • ou_hl=5.5 • amihud=1.7x • pe=0.94",
     "ou_half_life": 5.49,
@@ -1185,18 +1197,6 @@
     "perm_entropy": 0.8833,
     "score": 53.0241081,
     "ticker": "AIG",
-    "verdict": "HOLD"
-  },
-  {
-    "amihud_shock": 22.52,
-    "consensus_pct": 0.6666666667,
-    "eval_time": 1798469620,
-    "gkyz_vol": 0.01113,
-    "note": "gkyz=1.1% • ou_hl=7.1 • amihud=22.5x • pe=0.95",
-    "ou_half_life": 7.12,
-    "perm_entropy": 0.9528,
-    "score": 52.93045413,
-    "ticker": "EFX",
     "verdict": "HOLD"
   }
 ]
