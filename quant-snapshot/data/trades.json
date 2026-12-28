@@ -1,300 +1,160 @@
 [
   {
     "broker": "paper",
-    "fee": 0.375,
+    "fee": 0.75,
     "is_paper": true,
-    "price": 142.0427468,
-    "qty": 1.76003355,
+    "price": 59.51109966,
+    "qty": 8.401793998,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "NVDA"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.525,
-    "is_paper": true,
-    "price": 157.6861719,
-    "qty": 2.219598559,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "TD.TO"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.525,
-    "is_paper": true,
-    "price": 282.5331503,
-    "qty": 1.238792685,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "MDB"
+    "ticker": "AMCR"
   },
   {
     "broker": "paper",
     "fee": 0.6,
     "is_paper": true,
-    "price": 162.4633312,
-    "qty": 2.462094043,
+    "price": 73.2997313,
+    "qty": 5.457045925,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "BA"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.75,
-    "is_paper": true,
-    "price": 37.83666878,
-    "qty": 13.214694,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "CVE.TO"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.525,
-    "is_paper": true,
-    "price": 33.33993592,
-    "qty": 10.4979206,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "NKE"
+    "ticker": "CARR"
   },
   {
     "broker": "paper",
     "fee": 0.675,
     "is_paper": true,
-    "price": 112.3883312,
-    "qty": 4.00397439,
+    "price": 81.2795951,
+    "qty": 5.536444903,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "C"
+    "ticker": "BMY"
   },
   {
     "broker": "paper",
-    "fee": 0.6,
+    "fee": 0.75,
     "is_paper": true,
-    "price": 61.76250317,
-    "qty": 6.476421445,
+    "price": 225.0753148,
+    "qty": 2.221478621,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "UBER"
+    "ticker": "NTRS"
   },
   {
     "broker": "paper",
     "fee": 0.448652022,
     "is_paper": true,
-    "price": 817.9612174,
-    "qty": 0.3656669065,
+    "price": 65.93095378,
+    "qty": 4.536584576,
     "side": "sell",
     "t": 1798122600,
-    "ticker": "GS"
+    "ticker": "CNQ.TO"
   },
   {
     "broker": "paper",
-    "fee": 0.523427359,
+    "fee": 0.4487020219,
     "is_paper": true,
-    "price": 334.7770788,
-    "qty": 1.042340097,
+    "price": 145.8162844,
+    "qty": 2.051449071,
     "side": "sell",
     "t": 1798122600,
-    "ticker": "ETN"
+    "ticker": "COIN"
   },
   {
     "broker": "paper",
-    "fee": 0.45,
+    "fee": 0.5944540941,
     "is_paper": true,
-    "price": 820.4187874,
-    "qty": 0.3656669065,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "GS"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.525,
-    "is_paper": true,
-    "price": 335.7829188,
-    "qty": 1.042340097,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "ETN"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.523427359,
-    "is_paper": true,
-    "price": 167.3585856,
-    "qty": 2.085053309,
-    "side": "sell",
-    "t": 1798122600,
-    "ticker": "IMO.TO"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.523427359,
-    "is_paper": true,
-    "price": 141.6172568,
-    "qty": 2.46404697,
+    "price": 203.3142316,
+    "qty": 1.949212932,
     "side": "sell",
     "t": 1798122600,
     "ticker": "NVDA"
   },
   {
     "broker": "paper",
-    "fee": 0.598202696,
+    "fee": 0.7477533699,
     "is_paper": true,
     "price": 157.213822,
-    "qty": 2.536684067,
+    "qty": 3.170855084,
     "side": "sell",
     "t": 1798122600,
     "ticker": "TD.TO"
   },
   {
     "broker": "paper",
-    "fee": 0.672978033,
-    "is_paper": true,
-    "price": 281.6868204,
-    "qty": 1.592733453,
-    "side": "sell",
-    "t": 1798122600,
-    "ticker": "MDB"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.672978033,
-    "is_paper": true,
-    "price": 161.9766712,
-    "qty": 2.769855798,
-    "side": "sell",
-    "t": 1798122600,
-    "ticker": "BA"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.7477533699,
-    "is_paper": true,
-    "price": 37.72332878,
-    "qty": 13.214694,
-    "side": "sell",
-    "t": 1798122600,
-    "ticker": "CVE.TO"
-  },
-  {
-    "broker": "paper",
     "fee": 0.598202696,
     "is_paper": true,
-    "price": 33.24006591,
-    "qty": 11.99762354,
+    "price": 2813.952662,
+    "qty": 0.1417229944,
     "side": "sell",
     "t": 1798122600,
-    "ticker": "NKE"
+    "ticker": "CSU.TO"
   },
   {
     "broker": "paper",
-    "fee": 0.7477533699,
+    "fee": 0.7478367031,
     "is_paper": true,
-    "price": 112.0516712,
-    "qty": 4.448860434,
-    "side": "sell",
-    "t": 1798122600,
-    "ticker": "C"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.672978033,
-    "is_paper": true,
-    "price": 61.57749317,
-    "qty": 7.285974126,
+    "price": 88.40434413,
+    "qty": 5.639517005,
     "side": "sell",
     "t": 1798122600,
     "ticker": "UBER"
   },
   {
     "broker": "paper",
-    "fee": 0.525,
+    "fee": 0.45,
     "is_paper": true,
-    "price": 167.8614156,
-    "qty": 2.085053309,
+    "price": 66.12904378,
+    "qty": 4.536584576,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "IMO.TO"
+    "ticker": "CNQ.TO"
   },
   {
     "broker": "paper",
-    "fee": 0.525,
+    "fee": 0.45,
     "is_paper": true,
-    "price": 142.0427468,
-    "qty": 2.46404697,
+    "price": 146.238093,
+    "qty": 2.051449071,
+    "side": "buy",
+    "t": 1798122600,
+    "ticker": "COIN"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.5961736951,
+    "is_paper": true,
+    "price": 203.9023667,
+    "qty": 1.949212932,
     "side": "buy",
     "t": 1798122600,
     "ticker": "NVDA"
   },
   {
     "broker": "paper",
-    "fee": 0.6,
+    "fee": 0.75,
     "is_paper": true,
     "price": 157.6861719,
-    "qty": 2.536684067,
+    "qty": 3.170855084,
     "side": "buy",
     "t": 1798122600,
     "ticker": "TD.TO"
   },
   {
     "broker": "paper",
-    "fee": 0.675,
-    "is_paper": true,
-    "price": 282.5331503,
-    "qty": 1.592733453,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "MDB"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.675,
-    "is_paper": true,
-    "price": 162.4633312,
-    "qty": 2.769855798,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "BA"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.75,
-    "is_paper": true,
-    "price": 37.83666878,
-    "qty": 13.214694,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "CVE.TO"
-  },
-  {
-    "broker": "paper",
     "fee": 0.6,
     "is_paper": true,
-    "price": 33.33993592,
-    "qty": 11.99762354,
+    "price": 2822.407202,
+    "qty": 0.1417229944,
     "side": "buy",
     "t": 1798122600,
-    "ticker": "NKE"
+    "ticker": "CSU.TO"
   },
   {
     "broker": "paper",
     "fee": 0.75,
     "is_paper": true,
-    "price": 112.3883312,
-    "qty": 4.448860434,
-    "side": "buy",
-    "t": 1798122600,
-    "ticker": "C"
-  },
-  {
-    "broker": "paper",
-    "fee": 0.675,
-    "is_paper": true,
-    "price": 61.76250317,
-    "qty": 7.285974126,
+    "price": 88.66007489,
+    "qty": 5.639517005,
     "side": "buy",
     "t": 1798122600,
     "ticker": "UBER"

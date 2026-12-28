@@ -1,51 +1,16 @@
 [
   {
-    "cash_snapshot": 4338.467299,
-    "decisions_json": "[{\"reason\":\"Highest quant score (76.8) with 100% consensus, low volatility (1.2%), and no adverse headlines; sized slightly below the 10% cap due to moderately elevated Amihud liquidity shock (2.29x).\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"UBER\"},{\"reason\":\"Strong score (73.6) with 100% consensus, very low volatility (0.95%), and structured regime (permutation entropy 0.869); kept slightly under cap to manage financials exposure alongside GS.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"C\"},{\"reason\":\"Solid score (72.5), 100% consensus, and benign liquidity (1.35x); position size is vol-adjusted for elevated daily volatility (2.4%) and moderate entropy (0.930).\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"NKE\"},{\"reason\":\"Strong score (72.4) and 100% consensus paired with the cleanest regime diagnostics in the shortlist: lowest permutation entropy (0.819), minimal liquidity shock (0.20x), and low volatility (1.4%).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"CVE.TO\"},{\"reason\":\"High score (72.1), 100% consensus, low volatility (1.1%), and normal liquidity (1.44x); slightly trimmed below cap due to moderately elevated permutation entropy (0.938).\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"BA\"},{\"reason\":\"100% consensus STRONG_BUY with ultra-clean liquidity (0.04x) and structured regime (entropy 0.898); sized conservatively for 2.1% daily volatility.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"MDB\"},{\"reason\":\"100% consensus, lowest volatility in the shortlist (0.92%), and benign liquidity (1.30x); sized conservatively to balance sector exposure with GS and C.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"TD.TO\"},{\"reason\":\"100% consensus with clean liquidity (0.54x) and structured regime (entropy 0.869); tightly vol-scaled to 5% of equity due to the highest volatility in the shortlist (3.4%).\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NVDA\"}]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798427462
-  },
-  {
-    "cash_snapshot": 1150,
-    "decisions_json": "[{\"reason\":\"100% STRONG_BUY consensus with cleanest liquidity among new candidates (0.36x Amihud shock), fast 7.8 OU half-life, and sector diversification; sized conservatively at 7% due to 0.969 permutation entropy.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"ETN\"},{\"reason\":\"100% STRONG_BUY consensus with low 1.23% volatility, healthy 1.22x Amihud liquidity, and fast 8.0 OU half-life; sized modestly at 6% given high 0.960 entropy and existing bank holdings while leaving a $500 cash buffer.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"GS\"}]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798427262
+    "cash_snapshot": 2602.55087,
+    "decisions_json": "[{\"reason\":\"Top STRONG_BUY (78.5, 100% consensus) with low volatility (1.12%), healthy mean reversion (OU half-life 12.1), and strong liquidity (Amihud 0.66x).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"NTRS\"},{\"reason\":\"High-conviction STRONG_BUY (78.4, 100% consensus) with fast OU half-life (6.5), moderate volatility (1.34%), and contained liquidity shock (1.91x).\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"BMY\"},{\"reason\":\"STRONG_BUY (77.3, 100% consensus) with fast OU half-life (6.9), moderate volatility (1.33%), and acceptable liquidity shock (2.29x).\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"CARR\"},{\"reason\":\"STRONG_BUY (77.0, 100% consensus) combining low volatility (1.13%), strong signal structure (permutation entropy 0.877), and low liquidity shock (1.98x).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"AMCR\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798429788
   },
   {
     "cash_snapshot": 5000,
-    "decisions_json": "[{\"reason\":\"Highest composite score (76.8) with 100% consensus, low 1.2% volatility, and acceptable 0.908 entropy; sized slightly under the $500 cap due to a 2.29x Amihud liquidity shock and no news catalysts.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"UBER\"},{\"reason\":\"Strong 73.6 score with 100% consensus, very low 0.9% volatility, structured 0.869 entropy, and clean 12.7 half-life justify a full 10% allocation.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"C\"},{\"reason\":\"Strong 72.5 score, 100% consensus, fast 7.5 mean-reversion half-life, and benign 1.35x liquidity; scaled to $400 to buffer elevated 2.4% GKYZ volatility.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"NKE\"},{\"reason\":\"Best regime quality on the shortlist with 100% consensus, lowest permutation entropy (0.819), negligible 0.20x liquidity shock, and moderate 1.4% volatility.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"CVE.TO\"},{\"reason\":\"Solid 72.1 score, 100% consensus, low 1.1% volatility, and healthy 10.8 half-life; modestly trimmed below cap due to elevated 0.938 permutation entropy.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"BA\"},{\"reason\":\"100% consensus, virtually zero liquidity shock (0.04x), structured 0.898 entropy, and balanced 12.2 half-life; sized to $450 for 2.1% volatility.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"MDB\"},{\"reason\":\"100% consensus, lowest volatility on the list (0.9%), and benign 1.30x liquidity shock; sized at $400 given slower 20.2 half-life and bank exposure alongside C.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"TD.TO\"},{\"reason\":\"100% consensus, low 0.54x liquidity shock, and structured 0.869 entropy; sized conservatively at $350 due to the highest GKYZ volatility (3.4%) and lower 67.2 score.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"NVDA\"},{\"reason\":\"100% consensus, clean 0.893 entropy, fast 7.0 half-life, and benign 1.23x liquidity; sized at $350 due to lower 65.4 score and Canadian energy overlap with CVE.TO.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"IMO.TO\"}]",
+    "decisions_json": "[{\"reason\":\"Highest score (76.8), STRONG_BUY with 100% consensus, low 1.2% GKYZ volatility, and acceptable 2.3x Amihud shock with no adverse news.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"UBER\"},{\"reason\":\"STRONG_BUY (71.6, 100% consensus) and constructive 0.89 permutation entropy; sized slightly below cap due to elevated 2.8x Amihud liquidity shock.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"CSU.TO\"},{\"reason\":\"STRONG_BUY (69.2, 100% consensus) with very low 0.9% volatility and mild 1.3x Amihud shock, supporting a full 10% allocation.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"TD.TO\"},{\"reason\":\"STRONG_BUY (67.2, 100% consensus) with strong liquidity (0.54x Amihud) and low 0.87 entropy; trimmed below cap for 3.4% GKYZ volatility.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"NVDA\"},{\"reason\":\"BUY with 100% consensus and contained 1.4x Amihud shock, but sized cautiously due to 3.5% GKYZ volatility and a 59.5 score.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"COIN\"},{\"reason\":\"100% consensus BUY with the cleanest structure in the shortlist (0.84 permutation entropy) and low 1.5% volatility; sized modestly for its 52.9 score.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"CNQ.TO\"}]",
     "mode": "single",
-    "providers": "agy",
-    "run_time": 1798426827
-  },
-  {
-    "cash_snapshot": 5000,
-    "decisions_json": "[{\"reason\":\"Highest score (76.8) with 100% consensus, low 1.2% volatility, and moderate 0.908 entropy; sized below the 10% cap due to an elevated 2.29x Amihud liquidity shock and no news catalysts.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"UBER\"},{\"reason\":\"Strong 73.6 score, 100% consensus, very low 0.95% volatility, structured 0.869 permutation entropy, and manageable 1.75x liquidity shock support a full 10% allocation.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"C\"},{\"reason\":\"Strong 72.5 score, 100% consensus, and healthy 1.35x liquidity; trimmed below max allocation due to elevated 2.4% volatility, fast 7.5 OU half-life, and 0.930 entropy.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"NKE\"},{\"reason\":\"High 72.4 score, 100% consensus, lowest permutation entropy in the shortlist (0.819), minimal 0.20x liquidity shock, and moderate 1.4% volatility justify a full 10% position.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"CVE.TO\"},{\"reason\":\"Solid 72.1 score, 100% consensus, low 1.1% volatility, and normal 1.44x liquidity; modestly scaled back due to somewhat elevated 0.938 permutation entropy.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"BA\"},{\"reason\":\"69.8 score with 100% consensus, virtually zero liquidity shock (0.04x), and structured 0.898 entropy; modestly sized for 2.1% volatility.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"MDB\"},{\"reason\":\"69.2 score and 100% consensus backed by the lowest volatility on the shortlist (0.92%), healthy 1.30x liquidity, and acceptable 0.905 entropy.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"TD.TO\"},{\"reason\":\"100% consensus, structured 0.869 entropy, and clean 0.54x liquidity; strictly sized down to 5% due to the shortlist's highest volatility (3.4%) and modest 67.2 score.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NVDA\"},{\"reason\":\"100% consensus, structured 0.893 entropy, low-moderate 1.5% volatility, and healthy 1.23x liquidity; kept at a small 5% allocation due to lowest-tier 65.4 score and short 7.0 OU half-life.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"IMO.TO\"}]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798424438
-  },
-  {
-    "cash_snapshot": 5000,
-    "decisions_json": "[]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798423834
-  },
-  {
-    "cash_snapshot": 5000,
-    "decisions_json": "[]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798423718
-  },
-  {
-    "cash_snapshot": 5000,
-    "decisions_json": "[]",
-    "mode": "single",
-    "providers": "agy",
-    "run_time": 1798423210
+    "providers": "agy:gemini-helium-medium",
+    "run_time": 1798429417
   }
 ]

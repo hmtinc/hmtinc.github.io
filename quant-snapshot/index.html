@@ -115,7 +115,10 @@
         </div>
       </div>
       <div class="meta">
-        <div id="modeBadge" class="badge paper">PAPER</div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;align-items:center;">
+          <span id="fxBadge" class="badge paper">1 USD = — CAD</span>
+          <span id="modeBadge" class="badge paper">PAPER</span>
+        </div>
         <div id="updatedAt" style="margin-top:6px;">Loading…</div>
       </div>
     </header>
@@ -201,6 +204,8 @@
       ]);
 
       const mode = (status.broker_mode || portfolio.active_mode || 'paper').toUpperCase();
+      const baseCurrency = (portfolio.base_currency || 'CAD').toUpperCase();
+      const fxRate = Number(portfolio.usd_cad_rate || 0);
       const equity = Number(portfolio.equity_total || 0);
       const cash = Number(portfolio.cash_available || 0);
       const positions = Array.isArray(portfolio.positions) ? portfolio.positions : [];
@@ -214,10 +219,11 @@
       const fmtSigned = v => (v > 0 ? '+' : '') + fmtMoney(v);
       const pnlColor = v => v > 0 ? 'var(--buy)' : (v < 0 ? 'var(--sell)' : 'var(--fg-strong)');
 
-      document.getElementById('modeBadge').textContent = mode;
+      document.getElementById('modeBadge').textContent = `${mode} (${baseCurrency})`;
+      document.getElementById('fxBadge').textContent = fxRate > 0 ? `1 USD = ${fxRate.toFixed(4)} CAD` : 'USD/CAD —';
       document.getElementById('updatedAt').textContent = status.updated_at ? `Updated ${status.updated_at}` : 'Waiting for first snapshot';
       document.getElementById('kpiEquity').textContent = fmtMoney(equity);
-      document.getElementById('kpiModeSub').textContent = `${mode} account`;
+      document.getElementById('kpiModeSub').textContent = `${mode} • ${baseCurrency} base`;
       document.getElementById('kpiCash').textContent = fmtMoney(cash);
       document.getElementById('kpiCashPct').textContent = `${cashPct.toFixed(1)}% of equity`;
       document.getElementById('kpiInvested').textContent = fmtMoney(invested);
@@ -240,7 +246,7 @@
             const val = Number(p.market_value ?? (Number(p.qty || 0) * cur));
             const unrl = Number(p.unrealized_pnl ?? (Number(p.qty || 0) * (cur - Number(p.avg_entry || 0))));
             return `<tr>
-              <td><strong>${p.ticker}</strong></td>
+              <td><strong>${p.ticker}</strong> <span class="badge paper" style="margin-left:4px;">${p.currency || (String(p.ticker).endsWith('.TO') ? 'CAD' : 'USD')}</span></td>
               <td><span class="badge paper">${p.broker || 'paper'}</span></td>
               <td>${Number(p.qty).toFixed(3)}</td>
               <td>${fmtMoney(p.avg_entry)}</td>
