@@ -1,7 +1,89 @@
 {
   "active_mode": "paper",
-  "cash_available": 5000,
+  "cash_available": 1150,
   "equity_total": 5000,
-  "positions": [],
-  "updated_at": "2026-12-28T02:27:26Z"
+  "positions": [
+    {
+      "avg_entry": 61.76250317,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 7.285974126,
+      "stop_price": 58.67437801,
+      "target_price": 66.08587839,
+      "ticker": "UBER"
+    },
+    {
+      "avg_entry": 112.3883312,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 4.448860434,
+      "stop_price": 106.7689147,
+      "target_price": 120.2555144,
+      "ticker": "C"
+    },
+    {
+      "avg_entry": 33.33993592,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 11.99762354,
+      "stop_price": 31.67293912,
+      "target_price": 35.67373143,
+      "ticker": "NKE"
+    },
+    {
+      "avg_entry": 37.83666878,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 13.214694,
+      "stop_price": 35.94483534,
+      "target_price": 40.48523559,
+      "ticker": "CVE.TO"
+    },
+    {
+      "avg_entry": 162.4633312,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 2.769855798,
+      "stop_price": 154.3401647,
+      "target_price": 173.8357644,
+      "ticker": "BA"
+    },
+    {
+      "avg_entry": 282.5331503,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 1.592733453,
+      "stop_price": 268.4064928,
+      "target_price": 302.3104709,
+      "ticker": "MDB"
+    },
+    {
+      "avg_entry": 157.6861719,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 2.536684067,
+      "stop_price": 149.8018633,
+      "target_price": 168.724204,
+      "ticker": "TD.TO"
+    },
+    {
+      "avg_entry": 142.0427468,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 2.46404697,
+      "stop_price": 134.9406095,
+      "target_price": 151.9857391,
+      "ticker": "NVDA"
+    },
+    {
+      "avg_entry": 167.8614156,
+      "broker": "paper",
+      "opened_at": 1798122600,
+      "qty": 2.085053309,
+      "stop_price": 159.4683448,
+      "target_price": 179.6117147,
+      "ticker": "IMO.TO"
+    }
+  ],
+  "updated_at": "2026-12-28T03:02:51Z"
 }
