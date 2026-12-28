@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798436569,
+    "source": "rss:NYT World",
+    "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+    "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+  },
+  {
+    "published_at": 1798436569,
+    "source": "rss:NYT World",
+    "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
+  },
+  {
+    "published_at": 1798436569,
+    "source": "rss:NYT World",
+    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+    "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
+  },
+  {
+    "published_at": 1798436569,
+    "source": "rss:NYT US",
+    "title": "6 Injured After Shooting at California Sikh Temple",
+    "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+  },
+  {
     "published_at": 1798432344,
     "source": "rss:CBC General",
     "title": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
@@ -34,29 +58,5 @@
     "source": "rss:CBC General",
     "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
     "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
-    "url": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-    "url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "I lost my right eye but never my sense of humour",
-    "url": "https://www.cbc.ca/news/canada/i-lost-my-right-eye-but-never-my-sense-of-humour-9.7460714?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-    "url": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
   }
 ]

@@ -204,7 +204,15 @@
       catch { return fallback; }
     }
     const fmtMoney = v => '$' + Number(v || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    const fmtTime = u => u ? new Date(u * 1000).toLocaleString() : '—';
+    const fmtTime = u => {
+      if (!u) return '—';
+      return new Date(u * 1000).toLocaleString('en-US', {
+        timeZone: 'America/New_York',
+        month: 'short', day: 'numeric', year: 'numeric',
+        hour: 'numeric', minute: '2-digit', second: '2-digit',
+        timeZoneName: 'short'
+      });
+    };
     const verdictClass = v => (v || '').includes('BUY') ? 'buy' : (v || '').includes('SELL') ? 'sell' : 'hold';
     const escHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const safeUrl = u => {
@@ -240,7 +248,9 @@
 
       document.getElementById('modeBadge').textContent = `${mode} (${baseCurrency})`;
       document.getElementById('fxBadge').textContent = fxRate > 0 ? `1 USD = ${fxRate.toFixed(4)} CAD` : 'USD/CAD —';
-      document.getElementById('updatedAt').textContent = status.updated_at ? `Updated ${status.updated_at}` : 'Waiting for first snapshot';
+      document.getElementById('updatedAt').textContent = status.updated_unix
+        ? `Updated ${fmtTime(status.updated_unix)}`
+        : (status.updated_at ? `Updated ${fmtTime(Math.floor(Date.parse(status.updated_at) / 1000))}` : 'Waiting for first snapshot');
       document.getElementById('kpiEquity').textContent = fmtMoney(equity);
       document.getElementById('kpiModeSub').textContent = `${mode} • ${baseCurrency} base`;
       document.getElementById('kpiCash').textContent = fmtMoney(cash);
@@ -263,19 +273,28 @@
       const minHoldCfg = Number(portfolio.min_hold_hours ?? 4);
       const maxHoldCfg = Number(portfolio.max_hold_hours ?? 72);
       const fmtHrs = h => {
-        const v = Math.max(0, Number(h || 0));
-        if (v < 1) return `${Math.round(v * 60)}m`;
-        if (v >= 24) return `${(v / 24).toFixed(1)}d`;
-        return `${v.toFixed(1)}h`;
+        const totalMin = Math.max(0, Math.round(Number(h || 0) * 60));
+        if (totalMin < 60) return `${totalMin}m`;
+        if (totalMin >= 24 * 60) {
+          const d = Math.floor(totalMin / (24 * 60));
+          const remH = Math.floor((totalMin % (24 * 60)) / 60);
+          return remH > 0 ? `${d}d ${remH}h` : `${d}d`;
+        }
+        const hrs = Math.floor(totalMin / 60);
+        const mins = totalMin % 60;
+        return mins > 0 ? `${hrs}h ${mins}m` : `${hrs}h`;
       };
       document.getElementById('posBody').innerHTML = positions.length
         ? positions.map(p => {
             const cur = Number(p.current_price ?? p.avg_entry ?? 0);
             const val = Number(p.market_value ?? (Number(p.qty || 0) * cur));
             const unrl = Number(p.unrealized_pnl ?? (Number(p.qty || 0) * (cur - Number(p.avg_entry || 0))));
-            const heldH = Number(p.held_hours ?? (p.opened_at ? Math.max(0, (nowSec - Number(p.opened_at)) / 3600) : 0));
-            const minRem = Number(p.min_hold_remaining_hours ?? Math.max(0, minHoldCfg - heldH));
-            const maxRem = Number(p.max_hold_remaining_hours ?? Math.max(0, maxHoldCfg - heldH));
+            // Compute live from opened_at so hold time stays accurate between publishes.
+            const heldH = p.opened_at
+              ? Math.max(0, (nowSec - Number(p.opened_at)) / 3600)
+              : Number(p.held_hours || 0);
+            const minRem = Math.max(0, minHoldCfg - heldH);
+            const maxRem = Math.max(0, maxHoldCfg - heldH);
             const holdSub = minRem > 0
               ? `min left ${fmtHrs(minRem)}`
               : `max left ${fmtHrs(maxRem)}`;
