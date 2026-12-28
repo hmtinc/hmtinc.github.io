@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798469626,
+    "source": "rss:CBC General",
+    "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+    "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
+  },
+  {
+    "published_at": 1798469626,
+    "source": "rss:CBC Business",
+    "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
+    "url": "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss"
+  },
+  {
+    "published_at": 1798469626,
+    "source": "rss:NYT World",
+    "title": "Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear",
+    "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+  },
+  {
+    "published_at": 1798469626,
+    "source": "rss:NYT World",
+    "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html"
+  },
+  {
     "published_at": 1798466025,
     "source": "rss:CBC Canada",
     "title": "Sask. residents still grappling with aftermath of spring, summer floods",
@@ -34,29 +58,5 @@
     "source": "rss:NYT World",
     "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false"
-  },
-  {
-    "published_at": 1798462425,
-    "source": "rss:NYT World",
-    "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
-  },
-  {
-    "published_at": 1798462425,
-    "source": "rss:NYT World",
-    "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html"
-  },
-  {
-    "published_at": 1798458825,
-    "source": "rss:CBC General",
-    "title": "Toronto Maple Leafs fire head coach Jim Hiller after 40 games",
-    "url": "https://www.cbc.ca/news/canada/toronto/jim-hiller-toronto-maple-leafs-fired-9.7475518?cmp=rss"
-  },
-  {
-    "published_at": 1798458825,
-    "source": "rss:NYT World",
-    "title": "U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html"
   }
 ]

@@ -1,6 +1,46 @@
 [
   {
     "broker": "paper",
+    "fee": 0.525,
+    "is_paper": true,
+    "price": 45.14176781,
+    "qty": 7.753351651,
+    "side": "buy",
+    "t": 1798469683,
+    "ticker": "BEN"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.75,
+    "is_paper": true,
+    "price": 59.52270719,
+    "qty": 8.400155565,
+    "side": "buy",
+    "t": 1798469683,
+    "ticker": "AMCR"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.6,
+    "is_paper": true,
+    "price": 73.31402826,
+    "qty": 5.455981747,
+    "side": "buy",
+    "t": 1798469683,
+    "ticker": "CARR"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.675,
+    "is_paper": true,
+    "price": 81.29544852,
+    "qty": 5.535365241,
+    "side": "buy",
+    "t": 1798469683,
+    "ticker": "BMY"
+  },
+  {
+    "broker": "paper",
     "fee": 0.1425,
     "is_paper": true,
     "price": 224.9859439,
