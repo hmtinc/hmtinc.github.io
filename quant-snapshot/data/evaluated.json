@@ -348,27 +348,27 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 0.907,
-    "consensus_pct": 1,
-    "eval_time": 1798481320,
-    "gkyz_vol": 0.0071,
-    "note": "gkyz=0.7% • ou_hl=14.3 • amihud=0.9x • pe=0.95",
-    "ou_half_life": 14.26,
-    "perm_entropy": 0.9528,
-    "score": 71.71531591,
-    "ticker": "JPM",
-    "verdict": "STRONG_BUY"
-  },
-  {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798481320,
+    "eval_time": 1798482520,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
     "perm_entropy": 0.8887,
     "score": 71.55408685,
     "ticker": "CSU.TO",
+    "verdict": "STRONG_BUY"
+  },
+  {
+    "amihud_shock": 0.023,
+    "consensus_pct": 1,
+    "eval_time": 1798482520,
+    "gkyz_vol": 0.00706,
+    "note": "gkyz=0.7% • ou_hl=14.1 • amihud=0.0x • pe=0.95",
+    "ou_half_life": 14.14,
+    "perm_entropy": 0.9528,
+    "score": 71.32396834,
+    "ticker": "JPM",
     "verdict": "STRONG_BUY"
   },
   {
@@ -396,6 +396,18 @@
     "verdict": "HOLD"
   },
   {
+    "amihud_shock": 0.857,
+    "consensus_pct": 1,
+    "eval_time": 1798482520,
+    "gkyz_vol": 0.01344,
+    "note": "gkyz=1.3% • ou_hl=20.1 • amihud=0.9x • pe=0.90",
+    "ou_half_life": 20.06,
+    "perm_entropy": 0.9032,
+    "score": 70.17108497,
+    "ticker": "MSFT",
+    "verdict": "STRONG_BUY"
+  },
+  {
     "amihud_shock": 1.959,
     "consensus_pct": 1,
     "eval_time": 1798480420,
@@ -405,18 +417,6 @@
     "perm_entropy": 0.9084,
     "score": 70.11160455,
     "ticker": "RJF",
-    "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 1.508,
-    "consensus_pct": 1,
-    "eval_time": 1798481320,
-    "gkyz_vol": 0.01342,
-    "note": "gkyz=1.3% • ou_hl=20.3 • amihud=1.5x • pe=0.90",
-    "ou_half_life": 20.28,
-    "perm_entropy": 0.9032,
-    "score": 70.05240775,
-    "ticker": "MSFT",
     "verdict": "STRONG_BUY"
   },
   {
@@ -432,21 +432,21 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 3.906,
+    "amihud_shock": 3.412,
     "consensus_pct": 0.75,
-    "eval_time": 1798481320,
-    "gkyz_vol": 0.01176,
-    "note": "gkyz=1.2% • ou_hl=19.3 • amihud=3.9x • pe=0.90",
-    "ou_half_life": 19.27,
+    "eval_time": 1798482520,
+    "gkyz_vol": 0.01181,
+    "note": "gkyz=1.2% • ou_hl=19.0 • amihud=3.4x • pe=0.90",
+    "ou_half_life": 19.03,
     "perm_entropy": 0.8997,
-    "score": 69.3258958,
+    "score": 69.47351692,
     "ticker": "UBER",
     "verdict": "HOLD"
   },
   {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798481320,
+    "eval_time": 1798482520,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -741,6 +741,18 @@
     "perm_entropy": 0.967,
     "score": 65.18702628,
     "ticker": "TTWO",
+    "verdict": "STRONG_BUY"
+  },
+  {
+    "amihud_shock": 2.034,
+    "consensus_pct": 1,
+    "eval_time": 1798482520,
+    "gkyz_vol": 0.00621,
+    "note": "gkyz=0.6% • ou_hl=3.9 • amihud=2.0x • pe=0.95",
+    "ou_half_life": 3.9,
+    "perm_entropy": 0.9545,
+    "score": 65.01881659,
+    "ticker": "IWM",
     "verdict": "STRONG_BUY"
   },
   {
@@ -1058,7 +1070,7 @@
   {
     "amihud_shock": 0.646,
     "consensus_pct": 1,
-    "eval_time": 1798481320,
+    "eval_time": 1798482520,
     "gkyz_vol": 0.02113,
     "note": "gkyz=2.1% • ou_hl=3.4 • amihud=0.6x • pe=0.98",
     "ou_half_life": 3.43,
@@ -1142,7 +1154,7 @@
   {
     "amihud_shock": 1.67,
     "consensus_pct": 1,
-    "eval_time": 1798481320,
+    "eval_time": 1798482520,
     "gkyz_vol": 0.02133,
     "note": "gkyz=2.1% • ou_hl=5.5 • amihud=1.7x • pe=0.94",
     "ou_half_life": 5.49,
@@ -1174,18 +1186,6 @@
     "score": 55.99616431,
     "ticker": "EFX",
     "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 4.837,
-    "consensus_pct": 0.75,
-    "eval_time": 1798481320,
-    "gkyz_vol": 0.0129,
-    "note": "gkyz=1.3% • ou_hl=15.2 • amihud=4.8x • pe=0.96",
-    "ou_half_life": 15.15,
-    "perm_entropy": 0.9595,
-    "score": 55.99245775,
-    "ticker": "UNH",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 1.745,
