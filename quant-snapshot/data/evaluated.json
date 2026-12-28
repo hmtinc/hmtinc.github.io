@@ -422,7 +422,7 @@
   {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798486120,
+    "eval_time": 1798487320,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
@@ -432,14 +432,14 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 0.155,
+    "amihud_shock": 0.276,
     "consensus_pct": 1,
-    "eval_time": 1798486120,
-    "gkyz_vol": 0.00707,
-    "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.2x • pe=0.95",
-    "ou_half_life": 14.16,
+    "eval_time": 1798487320,
+    "gkyz_vol": 0.00708,
+    "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.3x • pe=0.95",
+    "ou_half_life": 14.18,
     "perm_entropy": 0.9528,
-    "score": 71.39615254,
+    "score": 71.47239427,
     "ticker": "JPM",
     "verdict": "STRONG_BUY"
   },
@@ -456,6 +456,18 @@
     "verdict": "STRONG_BUY"
   },
   {
+    "amihud_shock": 1.912,
+    "consensus_pct": 1,
+    "eval_time": 1798487320,
+    "gkyz_vol": 0.0119,
+    "note": "gkyz=1.2% • ou_hl=18.3 • amihud=1.9x • pe=0.90",
+    "ou_half_life": 18.28,
+    "perm_entropy": 0.8997,
+    "score": 71.23034676,
+    "ticker": "UBER",
+    "verdict": "STRONG_BUY"
+  },
+  {
     "amihud_shock": 2.32,
     "consensus_pct": 1,
     "eval_time": 1798484020,
@@ -465,18 +477,6 @@
     "perm_entropy": 0.881,
     "score": 71.15550062,
     "ticker": "FIS",
-    "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 1.904,
-    "consensus_pct": 1,
-    "eval_time": 1798486120,
-    "gkyz_vol": 0.0119,
-    "note": "gkyz=1.2% • ou_hl=18.2 • amihud=1.9x • pe=0.90",
-    "ou_half_life": 18.2,
-    "perm_entropy": 0.8997,
-    "score": 71.02941857,
-    "ticker": "UBER",
     "verdict": "STRONG_BUY"
   },
   {
@@ -504,21 +504,21 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 1.07,
+    "amihud_shock": 1.267,
     "consensus_pct": 1,
-    "eval_time": 1798486120,
-    "gkyz_vol": 0.01343,
-    "note": "gkyz=1.3% • ou_hl=20.2 • amihud=1.1x • pe=0.90",
-    "ou_half_life": 20.2,
+    "eval_time": 1798487320,
+    "gkyz_vol": 0.01341,
+    "note": "gkyz=1.3% • ou_hl=20.3 • amihud=1.3x • pe=0.90",
+    "ou_half_life": 20.3,
     "perm_entropy": 0.9032,
-    "score": 69.82367651,
+    "score": 70.10384246,
     "ticker": "MSFT",
     "verdict": "STRONG_BUY"
   },
   {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798486120,
+    "eval_time": 1798487320,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -621,6 +621,18 @@
     "perm_entropy": 0.9105,
     "score": 67.84650291,
     "ticker": "SYK",
+    "verdict": "STRONG_BUY"
+  },
+  {
+    "amihud_shock": 0.184,
+    "consensus_pct": 1,
+    "eval_time": 1798487320,
+    "gkyz_vol": 0.03284,
+    "note": "gkyz=3.3% • ou_hl=17.0 • amihud=0.2x • pe=0.90",
+    "ou_half_life": 16.97,
+    "perm_entropy": 0.9029,
+    "score": 67.83794749,
+    "ticker": "NVDA",
     "verdict": "STRONG_BUY"
   },
   {
@@ -1080,6 +1092,18 @@
     "verdict": "BUY"
   },
   {
+    "amihud_shock": 3.004,
+    "consensus_pct": 0.75,
+    "eval_time": 1798487320,
+    "gkyz_vol": 0.01306,
+    "note": "gkyz=1.3% • ou_hl=15.3 • amihud=3.0x • pe=0.96",
+    "ou_half_life": 15.32,
+    "perm_entropy": 0.9595,
+    "score": 60.11459165,
+    "ticker": "UNH",
+    "verdict": "HOLD"
+  },
+  {
     "amihud_shock": 1.202,
     "consensus_pct": 0.6666666667,
     "eval_time": 1798484020,
@@ -1142,7 +1166,7 @@
   {
     "amihud_shock": 0.646,
     "consensus_pct": 1,
-    "eval_time": 1798486120,
+    "eval_time": 1798487320,
     "gkyz_vol": 0.02113,
     "note": "gkyz=2.1% • ou_hl=3.4 • amihud=0.6x • pe=0.98",
     "ou_half_life": 3.43,
@@ -1150,18 +1174,6 @@
     "score": 59.43631191,
     "ticker": "AEM.TO",
     "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 3.311,
-    "consensus_pct": 0.75,
-    "eval_time": 1798486120,
-    "gkyz_vol": 0.01302,
-    "note": "gkyz=1.3% • ou_hl=15.3 • amihud=3.3x • pe=0.96",
-    "ou_half_life": 15.27,
-    "perm_entropy": 0.9595,
-    "score": 59.34685372,
-    "ticker": "UNH",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 1.213,
@@ -1185,18 +1197,6 @@
     "perm_entropy": 0.9208,
     "score": 59.16598746,
     "ticker": "APO",
-    "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 0.789,
-    "consensus_pct": 1,
-    "eval_time": 1798484020,
-    "gkyz_vol": 0.00937,
-    "note": "gkyz=0.9% • ou_hl=10.9 • amihud=0.8x • pe=0.89",
-    "ou_half_life": 10.88,
-    "perm_entropy": 0.8897,
-    "score": 58.71980337,
-    "ticker": "L",
     "verdict": "BUY"
   }
 ]
