@@ -398,7 +398,7 @@
   {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798478920,
+    "eval_time": 1798480120,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
@@ -408,14 +408,14 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 0.509,
+    "amihud_shock": 0.491,
     "consensus_pct": 1,
-    "eval_time": 1798478920,
+    "eval_time": 1798480120,
     "gkyz_vol": 0.00708,
     "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.5x • pe=0.95",
     "ou_half_life": 14.2,
     "perm_entropy": 0.9528,
-    "score": 71.51189173,
+    "score": 71.51793477,
     "ticker": "JPM",
     "verdict": "STRONG_BUY"
   },
@@ -444,21 +444,21 @@
     "verdict": "STRONG_BUY"
   },
   {
-    "amihud_shock": 1.2,
+    "amihud_shock": 1.281,
     "consensus_pct": 1,
-    "eval_time": 1798478920,
+    "eval_time": 1798480120,
     "gkyz_vol": 0.01343,
-    "note": "gkyz=1.3% • ou_hl=20.1 • amihud=1.2x • pe=0.90",
-    "ou_half_life": 20.12,
+    "note": "gkyz=1.3% • ou_hl=20.2 • amihud=1.3x • pe=0.90",
+    "ou_half_life": 20.18,
     "perm_entropy": 0.9032,
-    "score": 69.61226951,
+    "score": 69.77356646,
     "ticker": "MSFT",
     "verdict": "STRONG_BUY"
   },
   {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798478920,
+    "eval_time": 1798480120,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -478,6 +478,18 @@
     "score": 69.13169777,
     "ticker": "PPL",
     "verdict": "STRONG_BUY"
+  },
+  {
+    "amihud_shock": 4.654,
+    "consensus_pct": 0.75,
+    "eval_time": 1798480120,
+    "gkyz_vol": 0.01168,
+    "note": "gkyz=1.2% • ou_hl=19.6 • amihud=4.7x • pe=0.90",
+    "ou_half_life": 19.56,
+    "perm_entropy": 0.8997,
+    "score": 68.9124235,
+    "ticker": "UBER",
+    "verdict": "HOLD"
   },
   {
     "amihud_shock": 0.896,
@@ -514,18 +526,6 @@
     "score": 68.31316434,
     "ticker": "WY",
     "verdict": "STRONG_BUY"
-  },
-  {
-    "amihud_shock": 4.593,
-    "consensus_pct": 0.75,
-    "eval_time": 1798478920,
-    "gkyz_vol": 0.01176,
-    "note": "gkyz=1.2% • ou_hl=19.2 • amihud=4.6x • pe=0.90",
-    "ou_half_life": 19.25,
-    "perm_entropy": 0.8997,
-    "score": 68.31002911,
-    "ticker": "UBER",
-    "verdict": "HOLD"
   },
   {
     "amihud_shock": 4.437,
@@ -658,6 +658,18 @@
     "score": 65.73267082,
     "ticker": "VYLR",
     "verdict": "HOLD"
+  },
+  {
+    "amihud_shock": 2.308,
+    "consensus_pct": 1,
+    "eval_time": 1798480120,
+    "gkyz_vol": 0.00621,
+    "note": "gkyz=0.6% • ou_hl=3.9 • amihud=2.3x • pe=0.95",
+    "ou_half_life": 3.9,
+    "perm_entropy": 0.9545,
+    "score": 65.04490152,
+    "ticker": "IWM",
+    "verdict": "STRONG_BUY"
   },
   {
     "amihud_shock": 2.385,
@@ -1070,7 +1082,7 @@
   {
     "amihud_shock": 0.646,
     "consensus_pct": 1,
-    "eval_time": 1798478920,
+    "eval_time": 1798480120,
     "gkyz_vol": 0.02113,
     "note": "gkyz=2.1% • ou_hl=3.4 • amihud=0.6x • pe=0.98",
     "ou_half_life": 3.43,
@@ -1185,18 +1197,6 @@
     "perm_entropy": 0.942,
     "score": 57.06040642,
     "ticker": "SNPS",
-    "verdict": "BUY"
-  },
-  {
-    "amihud_shock": 1.67,
-    "consensus_pct": 1,
-    "eval_time": 1798478920,
-    "gkyz_vol": 0.02133,
-    "note": "gkyz=2.1% • ou_hl=5.5 • amihud=1.7x • pe=0.94",
-    "ou_half_life": 5.49,
-    "perm_entropy": 0.9411,
-    "score": 56.71808744,
-    "ticker": "ABX.TO",
     "verdict": "BUY"
   }
 ]
