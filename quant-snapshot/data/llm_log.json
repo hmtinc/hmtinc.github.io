@@ -1,0 +1,16 @@
+[
+  {
+    "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "single",
+    "providers": "agy",
+    "run_time": 1798423718
+  },
+  {
+    "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "single",
+    "providers": "agy",
+    "run_time": 1798423210
+  }
+]
