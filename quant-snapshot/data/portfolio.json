@@ -1,0 +1,111 @@
+{
+  "active_mode": "paper",
+  "cash_available": 1936.52022,
+  "equity_total": 4981.952072,
+  "gross_realized_pnl": -13.47978033,
+  "invested_value": 3045.431852,
+  "positions": [
+    {
+      "avg_entry": 61.76250317,
+      "broker": "paper",
+      "current_price": 61.66999817,
+      "market_value": 399.4008987,
+      "opened_at": 1798122600,
+      "qty": 6.476421445,
+      "stop_price": 58.67437801,
+      "target_price": 66.08587839,
+      "ticker": "UBER",
+      "unrealized_pnl": -0.599101348
+    },
+    {
+      "avg_entry": 112.3883312,
+      "broker": "paper",
+      "current_price": 112.2200012,
+      "market_value": 449.326011,
+      "opened_at": 1798122600,
+      "qty": 4.00397439,
+      "stop_price": 106.7689147,
+      "target_price": 120.2555144,
+      "ticker": "C",
+      "unrealized_pnl": -0.6739890165
+    },
+    {
+      "avg_entry": 33.33993592,
+      "broker": "paper",
+      "current_price": 33.29000092,
+      "market_value": 349.4757863,
+      "opened_at": 1798122600,
+      "qty": 10.4979206,
+      "stop_price": 31.67293912,
+      "target_price": 35.67373143,
+      "ticker": "NKE",
+      "unrealized_pnl": -0.5242136795
+    },
+    {
+      "avg_entry": 37.83666878,
+      "broker": "paper",
+      "current_price": 37.77999878,
+      "market_value": 499.2511233,
+      "opened_at": 1798122600,
+      "qty": 13.214694,
+      "stop_price": 35.94483534,
+      "target_price": 40.48523559,
+      "ticker": "CVE.TO",
+      "unrealized_pnl": -0.748876685
+    },
+    {
+      "avg_entry": 162.4633312,
+      "broker": "paper",
+      "current_price": 162.2200012,
+      "market_value": 399.4008987,
+      "opened_at": 1798122600,
+      "qty": 2.462094043,
+      "stop_price": 154.3401647,
+      "target_price": 173.8357644,
+      "ticker": "BA",
+      "unrealized_pnl": -0.599101348
+    },
+    {
+      "avg_entry": 282.5331503,
+      "broker": "paper",
+      "current_price": 282.1099854,
+      "market_value": 349.4757863,
+      "opened_at": 1798122600,
+      "qty": 1.238792685,
+      "stop_price": 268.4064928,
+      "target_price": 302.3104709,
+      "ticker": "MDB",
+      "unrealized_pnl": -0.5242136795
+    },
+    {
+      "avg_entry": 157.6861719,
+      "broker": "paper",
+      "current_price": 157.4499969,
+      "market_value": 349.4757863,
+      "opened_at": 1798122600,
+      "qty": 2.219598559,
+      "stop_price": 149.8018633,
+      "target_price": 168.724204,
+      "ticker": "TD.TO",
+      "unrealized_pnl": -0.5242136795
+    },
+    {
+      "avg_entry": 142.0427468,
+      "broker": "paper",
+      "current_price": 141.8300018,
+      "market_value": 249.6255617,
+      "opened_at": 1798122600,
+      "qty": 1.76003355,
+      "stop_price": 134.9406095,
+      "target_price": 151.9857391,
+      "ticker": "NVDA",
+      "unrealized_pnl": -0.3744383425
+    }
+  ],
+  "realized_pnl": -31.53456066,
+  "total_fees": 18.05478033,
+  "total_pnl": -36.10270844,
+  "unrealized_pnl": -4.568147778,
+  "updated_at": "2026-12-28T03:13:07Z",
+  "win_rate": 0
+}
