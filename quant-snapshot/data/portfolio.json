@@ -14,10 +14,10 @@
       "currency": "USD",
       "current_price": 224.6787161,
       "current_price_native": 156.5399933,
-      "held_hours": 1.172777778,
+      "held_hours": 1.193888889,
       "market_value": 94.8702735,
-      "max_hold_remaining_hours": 70.82722222,
-      "min_hold_remaining_hours": 2.827222222,
+      "max_hold_remaining_hours": 70.80611111,
+      "min_hold_remaining_hours": 2.806111111,
       "opened_at": 1798432923,
       "qty": 0.4222486007,
       "stop_price": 213.7366467,
@@ -30,7 +30,7 @@
   "total_fees": 15.11321035,
   "total_pnl": -29.66763192,
   "unrealized_pnl": -0.1297265034,
-  "updated_at": "2026-12-28T05:52:25Z",
+  "updated_at": "2026-12-28T05:53:41Z",
   "usd_cad_rate": 1.435279965,
   "win_rate": 0
 }

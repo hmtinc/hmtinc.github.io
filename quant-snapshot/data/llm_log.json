@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 4890.575305,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
+    "run_time": 1798437199
+  },
+  {
+    "cash_snapshot": 4890.575305,
     "decisions_json": "[{\"reason\":\"STRONG_BUY with 100% consensus, strong liquidity (0.66x Amihud shock), low volatility (1.1%), and tradable NASDAQ extended session; sized conservatively to stay well under the $500 (10%) concentration cap including the existing ~$95 position.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
