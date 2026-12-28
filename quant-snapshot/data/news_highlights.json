@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798473226,
+    "source": "rss:CBC General",
+    "title": "Trump warns Cuba that any retaliation after U.S. strikes would be 'foolish'",
+    "url": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
+  },
+  {
+    "published_at": 1798473226,
+    "source": "rss:CBC General",
+    "title": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
+    "url": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623?cmp=rss"
+  },
+  {
+    "published_at": 1798473226,
+    "source": "rss:NYT World",
+    "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html"
+  },
+  {
+    "published_at": 1798473226,
+    "source": "rss:NYT US",
+    "title": "How Transgender Sports Rules Could End Up Back at the Supreme Court",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/transgender-sports-supreme-court.html"
+  },
+  {
+    "published_at": 1798473226,
+    "source": "rss:NYT Politics",
+    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+    "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
+  },
+  {
     "published_at": 1798469626,
     "source": "rss:CBC General",
     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
@@ -28,35 +58,5 @@
     "source": "rss:CBC Canada",
     "title": "Sask. residents still grappling with aftermath of spring, summer floods",
     "url": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623?cmp=rss"
-  },
-  {
-    "published_at": 1798466025,
-    "source": "rss:NYT World",
-    "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
-  },
-  {
-    "published_at": 1798466025,
-    "source": "rss:NYT World",
-    "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html"
-  },
-  {
-    "published_at": 1798466025,
-    "source": "rss:NYT World",
-    "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
-  },
-  {
-    "published_at": 1798466025,
-    "source": "rss:NYT US",
-    "title": "Residents in U.S. Virgin Islands Face Punishing Blackouts",
-    "url": "https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html"
-  },
-  {
-    "published_at": 1798462425,
-    "source": "rss:NYT World",
-    "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false"
   }
 ]

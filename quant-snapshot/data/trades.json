@@ -3,6 +3,26 @@
     "broker": "paper",
     "fee": 0.525,
     "is_paper": true,
+    "price": 160.1279078,
+    "qty": 2.185752657,
+    "side": "buy",
+    "t": 1798473277,
+    "ticker": "PRU"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.675,
+    "is_paper": true,
+    "price": 38.40811879,
+    "qty": 11.71627287,
+    "side": "buy",
+    "t": 1798473277,
+    "ticker": "PFE"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.525,
+    "is_paper": true,
     "price": 45.14176781,
     "qty": 7.753351651,
     "side": "buy",
