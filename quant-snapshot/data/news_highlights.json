@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798458825,
+    "source": "rss:CBC General",
+    "title": "Toronto Maple Leafs fire head coach Jim Hiller after 40 games",
+    "url": "https://www.cbc.ca/news/canada/toronto/jim-hiller-toronto-maple-leafs-fired-9.7475518?cmp=rss"
+  },
+  {
+    "published_at": 1798458825,
+    "source": "rss:NYT World",
+    "title": "U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html"
+  },
+  {
     "published_at": 1798455225,
     "source": "rss:CBC General",
     "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
@@ -46,17 +58,5 @@
     "source": "rss:NYT US",
     "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
     "url": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:NYT US",
-    "title": "The Killer in the Family Might Help Save Her Life",
-    "url": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html"
-  },
-  {
-    "published_at": 1798451626,
-    "source": "rss:CBC General",
-    "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
-    "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss"
   }
 ]
