@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 1090.575305,
+    "decisions_json": "[{\"reason\":\"Highest-scoring unheld candidate (78.7) with the lowest permutation entropy (0.843) and minimal liquidity shock (0.09x); sized at 7% of equity given mild sales-momentum caution in headlines.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"GL\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798484078
+  },
+  {
+    "cash_snapshot": 1090.575305,
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",

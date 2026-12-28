@@ -1,6 +1,16 @@
 [
   {
     "broker": "paper",
+    "fee": 0.525,
+    "is_paper": true,
+    "price": 205.5938149,
+    "qty": 1.702385844,
+    "side": "buy",
+    "t": 1798484078,
+    "ticker": "GL"
+  },
+  {
+    "broker": "paper",
     "fee": 0.6,
     "is_paper": true,
     "price": 143.0754336,
