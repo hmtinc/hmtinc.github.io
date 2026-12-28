@@ -1,10 +1,10 @@
 {
   "broker_mode": "paper",
-  "evaluation_count": 5382,
+  "evaluation_count": 6282,
   "llm_mode": "single",
   "open_positions": 0,
   "trades_count": 0,
-  "universe_count": 210,
-  "updated_at": "2026-12-28T02:09:13Z",
-  "updated_unix": 1798423753
+  "universe_count": 1563,
+  "updated_at": "2026-12-28T02:21:14Z",
+  "updated_unix": 1798424474
 }

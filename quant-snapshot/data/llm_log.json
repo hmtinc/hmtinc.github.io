@@ -1,6 +1,20 @@
 [
   {
     "cash_snapshot": 5000,
+    "decisions_json": "[{\"reason\":\"Highest score (76.8) with 100% consensus, low 1.2% volatility, and moderate 0.908 entropy; sized below the 10% cap due to an elevated 2.29x Amihud liquidity shock and no news catalysts.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"UBER\"},{\"reason\":\"Strong 73.6 score, 100% consensus, very low 0.95% volatility, structured 0.869 permutation entropy, and manageable 1.75x liquidity shock support a full 10% allocation.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"C\"},{\"reason\":\"Strong 72.5 score, 100% consensus, and healthy 1.35x liquidity; trimmed below max allocation due to elevated 2.4% volatility, fast 7.5 OU half-life, and 0.930 entropy.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"NKE\"},{\"reason\":\"High 72.4 score, 100% consensus, lowest permutation entropy in the shortlist (0.819), minimal 0.20x liquidity shock, and moderate 1.4% volatility justify a full 10% position.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"CVE.TO\"},{\"reason\":\"Solid 72.1 score, 100% consensus, low 1.1% volatility, and normal 1.44x liquidity; modestly scaled back due to somewhat elevated 0.938 permutation entropy.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"BA\"},{\"reason\":\"69.8 score with 100% consensus, virtually zero liquidity shock (0.04x), and structured 0.898 entropy; modestly sized for 2.1% volatility.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"MDB\"},{\"reason\":\"69.2 score and 100% consensus backed by the lowest volatility on the shortlist (0.92%), healthy 1.30x liquidity, and acceptable 0.905 entropy.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"TD.TO\"},{\"reason\":\"100% consensus, structured 0.869 entropy, and clean 0.54x liquidity; strictly sized down to 5% due to the shortlist's highest volatility (3.4%) and modest 67.2 score.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NVDA\"},{\"reason\":\"100% consensus, structured 0.893 entropy, low-moderate 1.5% volatility, and healthy 1.23x liquidity; kept at a small 5% allocation due to lowest-tier 65.4 score and short 7.0 OU half-life.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"IMO.TO\"}]",
+    "mode": "single",
+    "providers": "agy",
+    "run_time": 1798424438
+  },
+  {
+    "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "single",
+    "providers": "agy",
+    "run_time": 1798423834
+  },
+  {
+    "cash_snapshot": 5000,
     "decisions_json": "[]",
     "mode": "single",
     "providers": "agy",
