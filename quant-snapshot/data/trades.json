@@ -1,6 +1,56 @@
 [
   {
     "broker": "paper",
+    "fee": 0.525,
+    "is_paper": true,
+    "price": 225.1207852,
+    "qty": 1.554720946,
+    "side": "buy",
+    "t": 1798122600,
+    "ticker": "NTRS"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.7479877571,
+    "is_paper": true,
+    "price": 59.35143195,
+    "qty": 8.401793998,
+    "side": "sell",
+    "t": 1798122600,
+    "ticker": "AMCR"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.5983902057,
+    "is_paper": true,
+    "price": 73.10306881,
+    "qty": 5.457045925,
+    "side": "sell",
+    "t": 1798122600,
+    "ticker": "CARR"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.6731889814,
+    "is_paper": true,
+    "price": 81.06152271,
+    "qty": 5.536444903,
+    "side": "sell",
+    "t": 1798122600,
+    "ticker": "BMY"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.7479877571,
+    "is_paper": true,
+    "price": 224.4714399,
+    "qty": 2.221478621,
+    "side": "sell",
+    "t": 1798122600,
+    "ticker": "NTRS"
+  },
+  {
+    "broker": "paper",
     "fee": 0.75,
     "is_paper": true,
     "price": 59.51109966,
