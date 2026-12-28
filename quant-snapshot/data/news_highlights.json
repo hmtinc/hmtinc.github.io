@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798466025,
+    "source": "rss:CBC Canada",
+    "title": "Sask. residents still grappling with aftermath of spring, summer floods",
+    "url": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623?cmp=rss"
+  },
+  {
+    "published_at": 1798466025,
+    "source": "rss:NYT World",
+    "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
+  },
+  {
+    "published_at": 1798466025,
+    "source": "rss:NYT World",
+    "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html"
+  },
+  {
+    "published_at": 1798466025,
+    "source": "rss:NYT World",
+    "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+  },
+  {
+    "published_at": 1798466025,
+    "source": "rss:NYT US",
+    "title": "Residents in U.S. Virgin Islands Face Punishing Blackouts",
+    "url": "https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html"
+  },
+  {
     "published_at": 1798462425,
     "source": "rss:NYT World",
     "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
@@ -28,35 +58,5 @@
     "source": "rss:NYT World",
     "title": "U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:CBC General",
-    "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
-    "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:NYT World",
-    "title": "What to Know About the U.S. Military Strike on Cuba",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:NYT World",
-    "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:NYT World",
-    "title": "The Animals That Took the Spotlight in 2026",
-    "url": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html"
-  },
-  {
-    "published_at": 1798455225,
-    "source": "rss:NYT US",
-    "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html"
   }
 ]
