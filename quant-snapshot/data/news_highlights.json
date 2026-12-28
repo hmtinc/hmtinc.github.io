@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798444425,
+    "source": "rss:NYT World",
+    "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months"
+  },
+  {
+    "published_at": 1798444425,
+    "source": "rss:NYT World",
+    "title": "Here’s the latest.",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest"
+  },
+  {
     "published_at": 1798436569,
     "source": "rss:NYT World",
     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
@@ -46,17 +58,5 @@
     "source": "rss:CBC General",
     "title": "The National | Rogers confirms cybersecurity breach",
     "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-    "url": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-    "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss"
   }
 ]
