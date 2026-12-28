@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798451626,
+    "source": "rss:CBC General",
+    "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+    "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss"
+  },
+  {
+    "published_at": 1798451626,
+    "source": "rss:CBC General",
+    "title": "Why Canada was 'that girl' in 2026",
+    "url": "https://www.cbc.ca/news/entertainment/canada-pop-culture-2026-heated-rivalry-nathan-fielder-9.7461250?cmp=rss"
+  },
+  {
+    "published_at": 1798451626,
+    "source": "rss:CBC General",
+    "title": "Here's how a Toronto breast milk bank is using AI to improve babies' nutrition",
+    "url": "https://www.cbc.ca/news/canada/toronto/donor-milk-ai-premature-babies-9.7461067?cmp=rss"
+  },
+  {
+    "published_at": 1798451626,
+    "source": "rss:CBC Politics",
+    "title": "Canada's new warships face the design dilemma Ottawa sought to avoid",
+    "url": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914?cmp=rss"
+  },
+  {
     "published_at": 1798448025,
     "source": "rss:NYT World",
     "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
@@ -34,29 +58,5 @@
     "source": "rss:NYT World",
     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-  },
-  {
-    "published_at": 1798436569,
-    "source": "rss:NYT World",
-    "title": "Russia Frees Beach Soccer Star to Return to Brazil",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
-  },
-  {
-    "published_at": 1798436569,
-    "source": "rss:NYT World",
-    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-    "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
-  },
-  {
-    "published_at": 1798436569,
-    "source": "rss:NYT US",
-    "title": "6 Injured After Shooting at California Sikh Temple",
-    "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
-  },
-  {
-    "published_at": 1798432344,
-    "source": "rss:CBC General",
-    "title": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
-    "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
   }
 ]
