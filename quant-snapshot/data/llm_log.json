@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 4890.575305,
+    "decisions_json": "[{\"reason\":\"STRONG_BUY with 100% consensus, low volatility (1.1%), and healthy liquidity (amihud 0.66x) in an open NASDAQ extended session; conservatively sized to $200 (bringing total position to ~$295, under the 10% cap) given extended-hours spreads and Cuba strike macro risk.\",\"side\":\"buy\",\"target_dollars\":200,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798455268
+  },
+  {
+    "cash_snapshot": 4890.575305,
     "decisions_json": "[{\"reason\":\"Only STRONG_BUY (100% consensus) in an active session with clean liquidity (0.66x Amihud) and low volatility (1.1%); conservatively sized at $200 (total position ~$295 with existing 0.42 shares, well under the $500 10% cap) due to extended-hours spreads and breaking Cuba strike/tariff headlines.\",\"side\":\"buy\",\"target_dollars\":200,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
