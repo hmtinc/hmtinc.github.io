@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798480425,
+    "source": "rss:CBC General",
+    "title": "She used to do manicures. Now she's building Canada's nuclear future",
+    "url": "https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss"
+  },
+  {
+    "published_at": 1798480425,
+    "source": "rss:NYT World",
+    "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html"
+  },
+  {
+    "published_at": 1798480425,
+    "source": "rss:NYT US",
+    "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
+  },
+  {
     "published_at": 1798476825,
     "source": "rss:NYT World",
     "title": "Witness in Havana Recounts Moment U.S. Attacked",
@@ -40,23 +58,5 @@
     "source": "rss:CBC General",
     "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
     "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
-  },
-  {
-    "published_at": 1798469626,
-    "source": "rss:CBC Business",
-    "title": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips",
-    "url": "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss"
-  },
-  {
-    "published_at": 1798469626,
-    "source": "rss:NYT World",
-    "title": "Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear",
-    "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
-  },
-  {
-    "published_at": 1798469626,
-    "source": "rss:NYT World",
-    "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html"
   }
 ]
