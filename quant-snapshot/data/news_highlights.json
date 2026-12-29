@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798568772,
+    "source": "rss:CBC General",
+    "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
+    "url": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383?cmp=rss"
+  },
+  {
+    "published_at": 1798568772,
+    "source": "rss:CBC Canada",
+    "title": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions",
+    "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169?cmp=rss"
+  },
+  {
+    "published_at": 1798568772,
+    "source": "rss:NYT US",
+    "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html"
+  },
+  {
     "published_at": 1798565171,
     "source": "rss:CBC General",
     "title": "Remembering the blizzard of 1996: 30 years on, stories of Victoria's greatest snowfall live on",
@@ -40,23 +58,5 @@
     "source": "rss:CBC General",
     "title": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
     "url": "https://www.cbc.ca/sports/basketball/cp-male-athlete-of-year-shai-gilgeous-alexander-9.7476315?cmp=rss"
-  },
-  {
-    "published_at": 1798561570,
-    "source": "rss:CBC General",
-    "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
-    "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss"
-  },
-  {
-    "published_at": 1798561570,
-    "source": "rss:NYT World",
-    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-    "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
-  },
-  {
-    "published_at": 1798561570,
-    "source": "rss:NYT US",
-    "title": "Why Trump Ordered Strikes on Cuba",
-    "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
   }
 ]
