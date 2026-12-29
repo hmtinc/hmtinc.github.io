@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798550772,
+    "source": "rss:CBC General",
+    "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939?cmp=rss"
+  },
+  {
+    "published_at": 1798550772,
+    "source": "rss:NYT World",
+    "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba"
+  },
+  {
     "published_at": 1798543682,
     "source": "rss:NYT World",
     "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
@@ -46,17 +58,5 @@
     "source": "rss:NYT World",
     "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT World",
-    "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-    "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT World",
-    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-    "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
   }
 ]
