@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 500.5753049,
+    "decisions_json": "[{\"reason\":\"Tradable in NASDAQ 23/5 session with 100% consensus, low volatility (0.94%), minimal liquidity shock (0.03x), and constructive liquidity/buyback coverage; adding $150 brings total exposure to ~4.9% of equity.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798521514
+  },
+  {
+    "cash_snapshot": 500.5753049,
     "decisions_json": "[{\"reason\":\"100% consensus, low volatility (0.9%), strong liquidity (Amihud 0.03x), and constructive capital-return news; modest $150 add keeps total position (~$245, 4.9%) well under limits while preserving a cash buffer.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798440869
-  },
-  {
-    "cash_snapshot": 4890.575305,
-    "decisions_json": "[{\"reason\":\"STRONG_BUY with 100% consensus, low volatility (1.12%), healthy liquidity (0.66x Amihud), and no adverse news; sized conservatively for extended hours while keeping total position well under the 10% ($500) concentration cap.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
-    "run_time": 1798437285
   }
 ]
