@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798510657,
+    "source": "rss:CBC General",
+    "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
+    "url": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887?cmp=rss"
+  },
+  {
+    "published_at": 1798510657,
+    "source": "rss:CBC General",
+    "title": "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
+    "url": "https://www.cbc.ca/news/canada/ottawa/us-strikes-cuba-ottawa-demonstrations-9.7475760?cmp=rss"
+  },
+  {
+    "published_at": 1798510657,
+    "source": "rss:NYT World",
+    "title": "What Is the Guantánamo Bay Base in Cuba?",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html"
+  },
+  {
+    "published_at": 1798510657,
+    "source": "rss:NYT US",
+    "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
+  },
+  {
     "published_at": 1798507057,
     "source": "rss:CBC General",
     "title": "Parrot lost on Christmas returned safely by Good Samaritan",
@@ -34,29 +58,5 @@
     "source": "rss:NYT World",
     "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
-  },
-  {
-    "published_at": 1798501609,
-    "source": "rss:NYT World",
-    "title": "Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:CBC General",
-    "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
-    "url": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641?cmp=rss"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:CBC General",
-    "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
-    "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-christmas-storm-yellow-warning-9.7475904?cmp=rss"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:CBC Canada",
-    "title": "Public avalanche warning for most of Canadian Rockies extended into 2027",
-    "url": "https://www.cbc.ca/news/canada/calgary/canadian-rockies-avalanche-canada-warning-9.7473944?cmp=rss"
   }
 ]
