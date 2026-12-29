@@ -37,6 +37,13 @@
         "verdict": "hold"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.82x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
         "note": "IBS1=0.96 (2d=0.67), RSI2=25.7, ATR=2.66%",
@@ -46,15 +53,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.18, CLV=0.91, 12b ret=-8.9%",
-        "score": -1.42,
+        "note": "CMF14=-0.17, CLV=0.84, 12b ret=-8.9%",
+        "score": -1.36,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.24, ibs=0.96",
-        "score": 0.36,
+        "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.25, ibs=0.92",
+        "score": 0.38,
         "verdict": "hold"
       },
       {
@@ -62,13 +69,6 @@
         "confidence": 0.18,
         "note": "z_id=-0.04, z_on=-1.51 (10b id=-0.2%, on=-6.2%)",
         "score": -0.1,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.01x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -115,9 +115,9 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.806,
+        "confidence": 0.796,
         "note": "CS rank=7% (n=499), blend_z=-0.43",
-        "score": 61.78,
+        "score": 60.12,
         "verdict": "long"
       },
       {
@@ -130,7 +130,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.83x median",
+        "note": "Amihud shock=0.55x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -144,8 +144,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.12, CLV=0.92, 12b ret=-8.3%",
-        "score": -0.99,
+        "note": "CMF14=-0.11, CLV=0.97, 12b ret=-8.3%",
+        "score": -0.89,
         "verdict": "hold"
       },
       {
@@ -165,8 +165,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.12, ibs=0.96",
-        "score": 0.18,
+        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.11, ibs=0.98",
+        "score": 0.16,
         "verdict": "hold"
       },
       {
@@ -207,7 +207,7 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.863,
-        "note": "CS rank=5% (n=499), blend_z=-0.55",
+        "note": "CS rank=5% (n=499), blend_z=-0.53",
         "score": 70.91,
         "verdict": "long"
       },
@@ -221,7 +221,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.69x median",
+        "note": "Amihud shock=0.36x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -235,8 +235,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.25, CLV=-0.19, 12b ret=-1.0%",
-        "score": -2.01,
+        "note": "CMF14=-0.24, CLV=0.04, 12b ret=-0.9%",
+        "score": -1.95,
         "verdict": "hold"
       },
       {
@@ -256,8 +256,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.09, ibs=0.41",
-        "score": 0.13,
+        "note": "res_r1=-0.0% (mkt=-0.1%), z=-0.03, ibs=0.52",
+        "score": 0.04,
         "verdict": "hold"
       },
       {
@@ -348,7 +348,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.32, ibs=0.49",
-        "score": 0.48,
+        "score": 0.47,
         "verdict": "hold"
       },
       {
@@ -361,7 +361,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.24x median",
+        "note": "Amihud shock=1.21x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -418,21 +418,21 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=24% (n=499), blend_z=-0.11",
-        "score": 1.63,
+        "score": 1.68,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-4.7%, ID=-0.067 (choppy)",
+        "note": "60b ret=-4.8%, ID=-0.067 (choppy)",
         "score": -1.33,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.5% (mkt=-0.1%), z=-0.59, ibs=0.38",
-        "score": 0.88,
+        "note": "res_r1=-1.5% (mkt=-0.1%), z=-0.60, ibs=0.37",
+        "score": 0.9,
         "verdict": "hold"
       },
       {
@@ -445,8 +445,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.11, CLV=-0.24, 12b ret=0.9%",
-        "score": -0.84,
+        "note": "CMF14=-0.11, CLV=-0.26, 12b ret=0.9%",
+        "score": -0.85,
         "verdict": "hold"
       },
       {
@@ -459,7 +459,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.16x median",
+        "note": "Amihud shock=1.75x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -520,10 +520,17 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.99x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=19% (n=499), blend_z=-0.20",
-        "score": 3.02,
+        "note": "CS rank=19% (n=499), blend_z=-0.19",
+        "score": 2.91,
         "verdict": "hold"
       },
       {
@@ -536,15 +543,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=-0.39, 12b ret=6.9%",
+        "note": "CMF14=-0.13, CLV=-0.36, 12b ret=7.0%",
         "score": -1.05,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.34, ibs=0.30",
-        "score": 0.51,
+        "note": "res_r1=-0.7% (mkt=-0.1%), z=-0.32, ibs=0.32",
+        "score": 0.48,
         "verdict": "hold"
       },
       {
@@ -552,13 +559,6 @@
         "confidence": 0.18,
         "note": "60b ret=-23.1%, ID=-0.017 (choppy)",
         "score": -0.33,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.27x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -621,21 +621,21 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=16% (n=499), blend_z=-0.25",
-        "score": 3.66,
+        "score": 3.72,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.98x median",
+        "note": "Amihud shock=0.76x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.21, CLV=0.40, 12b ret=-1.3%",
-        "score": -1.65,
+        "note": "CMF14=-0.20, CLV=0.40, 12b ret=-1.3%",
+        "score": -1.61,
         "verdict": "hold"
       },
       {
@@ -705,7 +705,7 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.785,
         "note": "60b ret=-20.7%, ID=-0.167 (smooth)",
-        "score": -62.7,
+        "score": -62.73,
         "verdict": "short"
       },
       {
@@ -739,21 +739,21 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.08, CLV=-0.30, 12b ret=-16.5%",
-        "score": -0.63,
+        "note": "CMF14=-0.08, CLV=-0.31, 12b ret=-16.5%",
+        "score": -0.65,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.9% (mkt=-0.1%), z=-0.41, ibs=0.35",
-        "score": 0.62,
+        "note": "res_r1=-0.9% (mkt=-0.1%), z=-0.42, ibs=0.34",
+        "score": 0.63,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.36x median",
+        "note": "Amihud shock=1.16x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -831,7 +831,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.15, CLV=0.48, 12b ret=0.8%",
-        "score": -1.24,
+        "score": -1.23,
         "verdict": "hold"
       },
       {
@@ -852,7 +852,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=0.3% (mkt=-0.1%), z=0.16, ibs=0.74",
-        "score": -0.24,
+        "score": -0.25,
         "verdict": "hold"
       },
       {
@@ -914,15 +914,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.13x median",
+        "note": "Amihud shock=0.08x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.28, CLV=0.01, 12b ret=-3.1%",
-        "score": -2.27,
+        "note": "CMF14=-0.28, CLV=-0.01, 12b ret=-3.1%",
+        "score": -2.25,
         "verdict": "hold"
       },
       {
@@ -935,8 +935,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.2% (mkt=-0.1%), z=0.14, ibs=0.50",
-        "score": -0.21,
+        "note": "res_r1=0.2% (mkt=-0.1%), z=0.13, ibs=0.50",
+        "score": -0.2,
         "verdict": "hold"
       },
       {
@@ -990,9 +990,9 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.754,
-        "note": "CS rank=9% (n=499), blend_z=-0.40",
-        "score": 53.48,
+        "confidence": 0.749,
+        "note": "CS rank=9% (n=499), blend_z=-0.39",
+        "score": 52.65,
         "verdict": "long"
       },
       {
@@ -1019,8 +1019,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=1.0% (mkt=-0.1%), z=0.77, ibs=0.98",
-        "score": -1.16,
+        "note": "res_r1=1.0% (mkt=-0.1%), z=0.79, ibs=0.99",
+        "score": -1.18,
         "verdict": "hold"
       },
       {
@@ -1033,14 +1033,14 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.11, CLV=0.96, 12b ret=-2.3%",
-        "score": -0.85,
+        "note": "CMF14=-0.09, CLV=0.98, 12b ret=-2.2%",
+        "score": -0.72,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.74x median",
+        "note": "Amihud shock=1.32x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -1104,7 +1104,7 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=19% (n=499), blend_z=-0.20",
-        "score": 2.91,
+        "score": 2.97,
         "verdict": "hold"
       },
       {
@@ -1124,28 +1124,28 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.11, CLV=-0.44, 12b ret=-7.5%",
-        "score": 0.87,
+        "note": "CMF14=0.10, CLV=-0.46, 12b ret=-7.5%",
+        "score": 0.81,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.30, ibs=0.28",
+        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.31, ibs=0.27",
         "score": 0.46,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-7.7%, ID=-0.017 (choppy)",
+        "note": "60b ret=-7.8%, ID=-0.017 (choppy)",
         "score": -0.33,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.04x median",
+        "note": "Amihud shock=1.29x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -1264,7 +1264,7 @@
     ],
     "amihud_shock": 1.389,
     "consensus_pct": 1,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.01519,
     "note": "gkyz=1.5% • ou_hl=5.4 • amihud=1.4x • pe=0.93",
     "ou_half_life": 5.36,
@@ -1335,13 +1335,13 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.02, CLV=-0.46, 12b ret=2.9%",
-        "score": -0.14,
+        "score": -0.15,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.81x median",
+        "note": "Amihud shock=1.71x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -1389,22 +1389,22 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.78,
-        "note": "CS rank=8% (n=499), blend_z=-0.42",
-        "score": 57.63,
+        "confidence": 0.785,
+        "note": "CS rank=8% (n=499), blend_z=-0.43",
+        "score": 58.46,
         "verdict": "long"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.621,
         "note": "60b ret=-9.6%, ID=-0.133 (smooth)",
-        "score": -37.37,
+        "score": -37.4,
         "verdict": "short"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.50x median",
+        "note": "Amihud shock=0.45x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1418,7 +1418,7 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.25, CLV=-0.06, 12b ret=-2.0%",
+        "note": "CMF14=-0.25, CLV=-0.11, 12b ret=-2.0%",
         "score": -2.01,
         "verdict": "hold"
       },
@@ -1439,8 +1439,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.07, ibs=0.47",
-        "score": 0.11,
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.09, ibs=0.44",
+        "score": 0.13,
         "verdict": "hold"
       },
       {
@@ -1503,7 +1503,7 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=22% (n=499), blend_z=-0.13",
-        "score": 2.16,
+        "score": 2.22,
         "verdict": "hold"
       },
       {
@@ -1530,7 +1530,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.38x median",
+        "note": "Amihud shock=1.36x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -1607,7 +1607,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.35x median",
+        "note": "Amihud shock=0.33x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1628,8 +1628,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.14, CLV=0.62, 12b ret=-6.2%",
-        "score": -1.08,
+        "note": "CMF14=-0.13, CLV=0.62, 12b ret=-6.2%",
+        "score": -1.07,
         "verdict": "hold"
       },
       {
@@ -1691,7 +1691,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.27x median",
+        "note": "Amihud shock=0.26x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1720,7 +1720,7 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=28% (n=499), blend_z=-0.04",
-        "score": 0.45,
+        "score": 0.5,
         "verdict": "hold"
       },
       {
@@ -1774,9 +1774,9 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.749,
-        "note": "CS rank=9% (n=499), blend_z=-0.39",
-        "score": 52.65,
+        "confidence": 0.765,
+        "note": "CS rank=8% (n=499), blend_z=-0.40",
+        "score": 55.14,
         "verdict": "long"
       },
       {
@@ -1789,7 +1789,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.91x median",
+        "note": "Amihud shock=0.69x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1808,17 +1808,17 @@
         "verdict": "hold"
       },
       {
-        "algo": "fip_trend_quality.R",
+        "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "60b ret=-7.5%, ID=-0.067 (choppy)",
+        "note": "CMF14=-0.17, CLV=-0.50, 12b ret=0.0%",
         "score": -1.33,
         "verdict": "hold"
       },
       {
-        "algo": "clv_absorption.R",
+        "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=-0.46, 12b ret=0.0%",
-        "score": -1.29,
+        "note": "60b ret=-7.5%, ID=-0.067 (choppy)",
+        "score": -1.33,
         "verdict": "hold"
       },
       {
@@ -1831,8 +1831,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.13, ibs=0.27",
-        "score": 0.19,
+        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.14, ibs=0.25",
+        "score": 0.22,
         "verdict": "hold"
       },
       {
@@ -1887,7 +1887,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.27x median",
+        "note": "Amihud shock=0.26x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1985,7 +1985,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.43x median",
+        "note": "Amihud shock=0.32x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -1993,7 +1993,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.15, CLV=0.03, 12b ret=-4.9%",
-        "score": -1.2,
+        "score": -1.19,
         "verdict": "hold"
       },
       {
@@ -2013,7 +2013,7 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.04, ibs=0.51",
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.03, ibs=0.51",
         "score": 0.05,
         "verdict": "hold"
       },
@@ -2244,7 +2244,7 @@
     ],
     "amihud_shock": 0.183,
     "consensus_pct": 0.75,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.01348,
     "note": "gkyz=1.3% • amihud=0.2x • pe=0.89",
     "ou_half_life": 999,
@@ -2258,7 +2258,7 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.86,
-        "note": "60b ret=26.6%, ID=-0.267 (smooth)",
+        "note": "60b ret=26.5%, ID=-0.267 (smooth)",
         "score": 88.67,
         "verdict": "long"
       },
@@ -2277,17 +2277,17 @@
         "verdict": "hold"
       },
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.18,
-        "note": "CS rank=80% (n=499), blend_z=0.70",
-        "score": -2.65,
-        "verdict": "hold"
-      },
-      {
         "algo": "month_dip.R",
         "confidence": 0.2,
         "note": "20b drop=12.5%, z=1.32, 1b=-1.4%",
         "score": -2.65,
+        "verdict": "hold"
+      },
+      {
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.18,
+        "note": "CS rank=79% (n=499), blend_z=0.69",
+        "score": -2.38,
         "verdict": "hold"
       },
       {
@@ -2307,21 +2307,21 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.2% (mkt=-0.1%), z=-0.64, ibs=0.22",
-        "score": 0.96,
+        "note": "res_r1=-1.3% (mkt=-0.1%), z=-0.67, ibs=0.20",
+        "score": 1,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.10, CLV=-0.56, 12b ret=6.7%",
-        "score": 0.79,
+        "note": "CMF14=0.09, CLV=-0.61, 12b ret=6.6%",
+        "score": 0.74,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.25x median",
+        "note": "Amihud shock=1.95x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -2377,7 +2377,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.57x median",
+        "note": "Amihud shock=0.42x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -2391,22 +2391,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.14, CLV=0.38, 12b ret=-1.3%",
-        "score": -1.12,
+        "note": "CMF14=-0.14, CLV=0.41, 12b ret=-1.3%",
+        "score": -1.08,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=28% (n=499), blend_z=-0.04",
-        "score": 0.5,
-        "verdict": "hold"
-      },
-      {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.05, ibs=0.69",
-        "score": 0.08,
+        "score": 0.45,
         "verdict": "hold"
       },
       {
@@ -2414,6 +2407,13 @@
         "confidence": 0.18,
         "note": "z_id=-0.03, z_on=0.14 (10b id=-0.2%, on=0.3%)",
         "score": -0.08,
+        "verdict": "hold"
+      },
+      {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.04, ibs=0.71",
+        "score": 0.07,
         "verdict": "hold"
       },
       {
@@ -2475,15 +2475,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.95x median",
+        "note": "Amihud shock=0.71x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=23% (n=499), blend_z=-0.12",
-        "score": 1.84,
+        "note": "CS rank=23% (n=499), blend_z=-0.11",
+        "score": 1.73,
         "verdict": "hold"
       },
       {
@@ -2510,15 +2510,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.06, CLV=-0.50, 12b ret=2.4%",
-        "score": 0.47,
+        "note": "CMF14=0.06, CLV=-0.45, 12b ret=2.5%",
+        "score": 0.45,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.16, ibs=0.25",
-        "score": 0.23,
+        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.14, ibs=0.27",
+        "score": 0.21,
         "verdict": "hold"
       },
       {
@@ -2636,7 +2636,7 @@
     ],
     "amihud_shock": 0.165,
     "consensus_pct": 1,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.0065,
     "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.2x • pe=0.94",
     "ou_half_life": 14.22,
@@ -2664,7 +2664,7 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.645,
-        "note": "CS rank=13% (n=499), blend_z=-0.31",
+        "note": "CS rank=13% (n=499), blend_z=-0.30",
         "score": 36.05,
         "verdict": "long"
       },
@@ -2683,6 +2683,13 @@
         "verdict": "hold"
       },
       {
+        "algo": "clv_absorption.R",
+        "confidence": 0.18,
+        "note": "CMF14=-0.17, CLV=-0.85, 12b ret=0.2%",
+        "score": -1.39,
+        "verdict": "hold"
+      },
+      {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
         "note": "60b ret=7.3%, ID=-0.067 (choppy)",
@@ -2690,17 +2697,10 @@
         "verdict": "hold"
       },
       {
-        "algo": "clv_absorption.R",
-        "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=-0.86, 12b ret=0.2%",
-        "score": -1.29,
-        "verdict": "hold"
-      },
-      {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-1.1% (mkt=-0.1%), z=-0.70, ibs=0.07",
-        "score": 1.06,
+        "score": 1.05,
         "verdict": "hold"
       },
       {
@@ -2713,7 +2713,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.52x median",
+        "note": "Amihud shock=1.72x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -2769,7 +2769,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.04x median",
+        "note": "Amihud shock=0.05x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -2783,8 +2783,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.13, CLV=-0.78, 12b ret=8.3%",
-        "score": 1.01,
+        "note": "CMF14=0.12, CLV=-0.83, 12b ret=8.2%",
+        "score": 0.97,
         "verdict": "hold"
       },
       {
@@ -2802,16 +2802,16 @@
         "verdict": "hold"
       },
       {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=0.0% (mkt=-0.1%), z=0.01, ibs=0.11",
-        "score": -0.01,
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.18,
+        "note": "CS rank=46% (n=499), blend_z=0.18",
+        "score": 0,
         "verdict": "hold"
       },
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.18,
-        "note": "CS rank=45% (n=499), blend_z=0.19",
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=0.0% (mkt=-0.1%), z=0.00, ibs=0.09",
         "score": 0,
         "verdict": "hold"
       },
@@ -2867,7 +2867,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.48x median",
+        "note": "Amihud shock=0.37x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -2881,8 +2881,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.17, CLV=0.57, 12b ret=1.4%",
-        "score": -1.33,
+        "note": "CMF14=-0.16, CLV=0.57, 12b ret=1.4%",
+        "score": -1.28,
         "verdict": "hold"
       },
       {
@@ -2965,7 +2965,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.77x median",
+        "note": "Amihud shock=0.67x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -2986,21 +2986,21 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.07, CLV=-0.98, 12b ret=-2.0%",
-        "score": -0.52,
+        "note": "CMF14=-0.07, CLV=-1.00, 12b ret=-2.0%",
+        "score": -0.58,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.7% (mkt=-0.1%), z=-0.28, ibs=0.01",
+        "note": "res_r1=-0.7% (mkt=-0.1%), z=-0.29, ibs=0.00",
         "score": 0.43,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=37% (n=499), blend_z=0.07",
+        "note": "CS rank=37% (n=499), blend_z=0.06",
         "score": 0,
         "verdict": "hold"
       },
@@ -3077,22 +3077,22 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.24, CLV=-0.71, 12b ret=-2.9%",
-        "score": -1.92,
+        "note": "CMF14=-0.25, CLV=-0.76, 12b ret=-2.9%",
+        "score": -1.98,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.1% (mkt=-0.1%), z=-0.74, ibs=0.15",
-        "score": 1.12,
+        "note": "res_r1=-1.1% (mkt=-0.1%), z=-0.76, ibs=0.12",
+        "score": 1.15,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=28% (n=499), blend_z=-0.04",
-        "score": 0.56,
+        "note": "CS rank=28% (n=499), blend_z=-0.05",
+        "score": 0.61,
         "verdict": "hold"
       },
       {
@@ -3105,7 +3105,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.82x median",
+        "note": "Amihud shock=1.43x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -3176,7 +3176,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=0.12, CLV=-0.14, 12b ret=-3.1%",
-        "score": 0.95,
+        "score": 0.94,
         "verdict": "hold"
       },
       {
@@ -3197,13 +3197,13 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=29% (n=499), blend_z=-0.03",
-        "score": 0.24,
+        "score": 0.29,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.76x median",
+        "note": "Amihud shock=1.64x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -3259,15 +3259,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.09x median",
+        "note": "Amihud shock=0.10x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.14, CLV=-0.15, 12b ret=3.3%",
-        "score": -1.12,
+        "note": "CMF14=-0.14, CLV=-0.18, 12b ret=3.3%",
+        "score": -1.13,
         "verdict": "hold"
       },
       {
@@ -3294,14 +3294,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.1% (mkt=-0.1%), z=0.03, ibs=0.42",
-        "score": -0.04,
+        "note": "res_r1=0.0% (mkt=-0.1%), z=0.02, ibs=0.41",
+        "score": -0.03,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=33% (n=499), blend_z=0.01",
+        "note": "CS rank=33% (n=499), blend_z=0.00",
         "score": 0,
         "verdict": "hold"
       },
@@ -3343,8 +3343,8 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.695,
-        "note": "60b ret=7.1%, ID=-0.233 (smooth)",
-        "score": 48.82,
+        "note": "60b ret=7.0%, ID=-0.233 (smooth)",
+        "score": 48.78,
         "verdict": "long"
       },
       {
@@ -3371,15 +3371,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.46x median",
+        "note": "Amihud shock=0.22x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=0.21, 12b ret=-0.2%",
-        "score": -1,
+        "note": "CMF14=-0.12, CLV=0.14, 12b ret=-0.3%",
+        "score": -0.98,
         "verdict": "hold"
       },
       {
@@ -3399,15 +3399,15 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.3% (mkt=-0.1%), z=0.18, ibs=0.61",
-        "score": -0.28,
+        "note": "res_r1=0.3% (mkt=-0.1%), z=0.17, ibs=0.57",
+        "score": -0.26,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=30% (n=499), blend_z=-0.02",
-        "score": 0,
+        "note": "CS rank=30% (n=499), blend_z=-0.03",
+        "score": 0.02,
         "verdict": "hold"
       },
       {
@@ -3434,7 +3434,7 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.87,
-        "note": "CS rank=2% (n=499), blend_z=-0.68",
+        "note": "CS rank=2% (n=499), blend_z=-0.67",
         "score": 82.53,
         "verdict": "long"
       },
@@ -3469,14 +3469,14 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-6.3%, ID=-0.067 (choppy)",
+        "note": "60b ret=-6.2%, ID=-0.067 (choppy)",
         "score": -1.33,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=-0.58, 12b ret=-0.6%",
+        "note": "CMF14=-0.16, CLV=-0.54, 12b ret=-0.6%",
         "score": -1.27,
         "verdict": "hold"
       },
@@ -3490,14 +3490,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.9% (mkt=-0.1%), z=-0.39, ibs=0.21",
-        "score": 0.58,
+        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.38, ibs=0.23",
+        "score": 0.56,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.41x median",
+        "note": "Amihud shock=1.98x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -3553,7 +3553,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.94x median",
+        "note": "Amihud shock=0.86x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -3575,7 +3575,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.12, CLV=0.91, 12b ret=1.2%",
-        "score": -0.98,
+        "score": -0.95,
         "verdict": "hold"
       },
       {
@@ -3643,22 +3643,22 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.682,
-        "note": "CS rank=12% (n=499), blend_z=-0.34",
-        "score": 41.86,
+        "confidence": 0.666,
+        "note": "CS rank=12% (n=499), blend_z=-0.33",
+        "score": 39.37,
         "verdict": "long"
       },
       {
         "algo": "fip_trend_quality.R",
-        "confidence": 0.561,
+        "confidence": 0.56,
         "note": "60b ret=-7.3%, ID=-0.100 (smooth)",
-        "score": -27.99,
+        "score": -27.91,
         "verdict": "short"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.81x median",
+        "note": "Amihud shock=0.50x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -3679,8 +3679,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=-0.78, 12b ret=-0.2%",
-        "score": -1.25,
+        "note": "CMF14=-0.16, CLV=-0.64, 12b ret=-0.2%",
+        "score": -1.26,
         "verdict": "hold"
       },
       {
@@ -3693,8 +3693,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.15, ibs=0.11",
-        "score": 0.22,
+        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.11, ibs=0.18",
+        "score": 0.17,
         "verdict": "hold"
       },
       {
@@ -3756,7 +3756,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.33x median",
+        "note": "Amihud shock=0.32x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -3785,7 +3785,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=0.04, CLV=0.60, 12b ret=3.1%",
-        "score": 0.31,
+        "score": 0.32,
         "verdict": "hold"
       },
       {
@@ -3910,7 +3910,7 @@
     ],
     "amihud_shock": 0.716,
     "consensus_pct": 1,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.01103,
     "note": "gkyz=1.1% • ou_hl=15.6 • amihud=0.7x • pe=0.96",
     "ou_half_life": 15.55,
@@ -3952,8 +3952,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.19, CLV=-0.88, 12b ret=12.2%",
-        "score": 1.55,
+        "note": "CMF14=0.19, CLV=-0.90, 12b ret=12.2%",
+        "score": 1.48,
         "verdict": "hold"
       },
       {
@@ -3973,21 +3973,21 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.5% (mkt=-0.1%), z=-0.39, ibs=0.06",
+        "note": "res_r1=-1.5% (mkt=-0.1%), z=-0.40, ibs=0.05",
         "score": 0.59,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.67x median",
+        "note": "Amihud shock=1.29x median",
         "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=57% (n=499), blend_z=0.33",
+        "note": "CS rank=57% (n=499), blend_z=0.32",
         "score": 0,
         "verdict": "hold"
       },
@@ -4048,10 +4048,17 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.77x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.28, CLV=0.59, 12b ret=-2.1%",
-        "score": -2.2,
+        "note": "CMF14=-0.27, CLV=0.59, 12b ret=-2.1%",
+        "score": -2.12,
         "verdict": "hold"
       },
       {
@@ -4073,13 +4080,6 @@
         "confidence": 0.2,
         "note": "res_r1=0.5% (mkt=-0.1%), z=0.31, ibs=0.80",
         "score": -0.46,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.04x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -4134,8 +4134,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.6% (mkt=-0.1%), z=0.36, ibs=0.56",
-        "score": -0.55,
+        "note": "res_r1=0.6% (mkt=-0.1%), z=0.37, ibs=0.57",
+        "score": -0.56,
         "verdict": "hold"
       },
       {
@@ -4162,14 +4162,14 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.01, CLV=0.13, 12b ret=-2.0%",
-        "score": 0.06,
+        "note": "CMF14=0.01, CLV=0.15, 12b ret=-2.0%",
+        "score": 0.07,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.29x median",
+        "note": "Amihud shock=1.01x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -4224,9 +4224,9 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.77,
-        "note": "CS rank=8% (n=499), blend_z=-0.41",
-        "score": 55.97,
+        "confidence": 0.759,
+        "note": "CS rank=9% (n=499), blend_z=-0.40",
+        "score": 54.31,
         "verdict": "long"
       },
       {
@@ -4235,6 +4235,13 @@
         "note": "20b drop=-7.0%, z=-0.91, 1b=-0.4%",
         "score": 23.83,
         "verdict": "long"
+      },
+      {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.84x median",
+        "score": 3,
+        "verdict": "hold"
       },
       {
         "algo": "kalman_ou.R",
@@ -4253,7 +4260,7 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.07, CLV=-0.19, 12b ret=-4.3%",
+        "note": "CMF14=-0.07, CLV=-0.14, 12b ret=-4.3%",
         "score": -0.58,
         "verdict": "hold"
       },
@@ -4267,15 +4274,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.3% (mkt=-0.1%), z=-0.27, ibs=0.40",
-        "score": 0.4,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.54x median",
-        "score": 0,
+        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.23, ibs=0.43",
+        "score": 0.35,
         "verdict": "hold"
       },
       {
@@ -4337,7 +4337,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.74x median",
+        "note": "Amihud shock=0.72x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -4435,7 +4435,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.36x median",
+        "note": "Amihud shock=0.24x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -4443,7 +4443,7 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=26% (n=499), blend_z=-0.08",
-        "score": 1.2,
+        "score": 1.15,
         "verdict": "hold"
       },
       {
@@ -4470,15 +4470,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.04, CLV=-0.29, 12b ret=4.1%",
-        "score": 0.3,
+        "note": "CMF14=0.04, CLV=-0.25, 12b ret=4.1%",
+        "score": 0.29,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.0% (mkt=-0.1%), z=0.02, ibs=0.36",
-        "score": -0.03,
+        "note": "res_r1=0.0% (mkt=-0.1%), z=0.03, ibs=0.37",
+        "score": -0.05,
         "verdict": "hold"
       },
       {
@@ -4568,7 +4568,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.03x median",
+        "note": "Amihud shock=1.02x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -4625,15 +4625,8 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.712,
         "note": "60b ret=-17.4%, ID=-0.133 (smooth)",
-        "score": -51.4,
+        "score": -51.38,
         "verdict": "short"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=3.33x median (VETO)",
-        "score": -46.59,
-        "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
@@ -4660,14 +4653,14 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=2.1% (mkt=-0.1%), z=0.89, ibs=0.45",
-        "score": -1.33,
+        "score": -1.34,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=-0.10, 12b ret=-4.0%",
-        "score": -1.31,
+        "note": "CMF14=-0.16, CLV=-0.10, 12b ret=-3.9%",
+        "score": -1.3,
         "verdict": "hold"
       },
       {
@@ -4682,6 +4675,13 @@
         "confidence": 0.18,
         "note": "IBS1=0.45 (2d=0.58), RSI2=94.4, ATR=3.05%",
         "score": 0.31,
+        "verdict": "hold"
+      },
+      {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=2.42x median",
+        "score": 0,
         "verdict": "hold"
       },
       {
@@ -4727,6 +4727,13 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.71x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
         "note": "IBS1=0.04 (2d=0.31), RSI2=42.4, ATR=2.07%",
@@ -4743,8 +4750,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.09, CLV=-0.92, 12b ret=3.3%",
-        "score": 0.73,
+        "note": "CMF14=0.08, CLV=-0.92, 12b ret=3.3%",
+        "score": 0.64,
         "verdict": "hold"
       },
       {
@@ -4752,13 +4759,6 @@
         "confidence": 0.2,
         "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.15, ibs=0.04",
         "score": 0.23,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.02x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -4820,14 +4820,14 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.18x median",
+        "note": "Amihud shock=0.13x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=19% (n=499), blend_z=-0.18",
+        "note": "CS rank=19% (n=499), blend_z=-0.19",
         "score": 2.81,
         "verdict": "hold"
       },
@@ -4862,15 +4862,15 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.2% (mkt=-0.1%), z=0.15, ibs=0.64",
-        "score": -0.23,
+        "note": "res_r1=0.2% (mkt=-0.1%), z=0.15, ibs=0.63",
+        "score": -0.22,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.01, CLV=0.29, 12b ret=1.3%",
-        "score": 0.05,
+        "note": "CMF14=0.01, CLV=0.26, 12b ret=1.3%",
+        "score": 0.06,
         "verdict": "hold"
       },
       {
@@ -4910,16 +4910,16 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.785,
-        "note": "CS rank=8% (n=499), blend_z=-0.42",
-        "score": 58.46,
+        "confidence": 0.801,
+        "note": "CS rank=7% (n=499), blend_z=-0.43",
+        "score": 60.95,
         "verdict": "long"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.622,
         "note": "60b ret=-12.6%, ID=-0.100 (smooth)",
-        "score": -37.47,
+        "score": -37.52,
         "verdict": "short"
       },
       {
@@ -4946,15 +4946,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.19, CLV=-0.80, 12b ret=-0.9%",
-        "score": -1.55,
+        "note": "CMF14=-0.22, CLV=-0.84, 12b ret=-1.0%",
+        "score": -1.79,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.5% (mkt=-0.1%), z=-0.93, ibs=0.10",
-        "score": 1.4,
+        "note": "res_r1=-1.6% (mkt=-0.1%), z=-0.95, ibs=0.08",
+        "score": 1.43,
         "verdict": "hold"
       },
       {
@@ -4967,7 +4967,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.49x median",
+        "note": "Amihud shock=1.18x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -5016,7 +5016,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.66x median",
+        "note": "Amihud shock=0.56x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5030,14 +5030,14 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.20, CLV=-0.68, 12b ret=-4.2%",
-        "score": -1.6,
+        "note": "CMF14=-0.21, CLV=-0.76, 12b ret=-4.2%",
+        "score": -1.66,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-7.0%, ID=-0.067 (choppy)",
+        "note": "60b ret=-7.1%, ID=-0.067 (choppy)",
         "score": -1.33,
         "verdict": "hold"
       },
@@ -5058,14 +5058,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.13, ibs=0.16",
-        "score": 0.19,
+        "note": "res_r1=-0.3% (mkt=-0.1%), z=-0.15, ibs=0.12",
+        "score": 0.23,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=33% (n=499), blend_z=0.01",
+        "note": "CS rank=32% (n=499), blend_z=-0.01",
         "score": 0,
         "verdict": "hold"
       },
@@ -5113,16 +5113,16 @@
       },
       {
         "algo": "fip_trend_quality.R",
-        "confidence": 0.725,
-        "note": "60b ret=-12.6%, ID=-0.200 (smooth)",
-        "score": -53.54,
+        "confidence": 0.726,
+        "note": "60b ret=-12.7%, ID=-0.200 (smooth)",
+        "score": -53.59,
         "verdict": "short"
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.718,
-        "note": "CS rank=10% (n=499), blend_z=-0.37",
-        "score": 47.67,
+        "confidence": 0.723,
+        "note": "CS rank=10% (n=499), blend_z=-0.38",
+        "score": 48.5,
         "verdict": "long"
       },
       {
@@ -5135,15 +5135,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.47x median",
+        "note": "Amihud shock=0.34x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.26, CLV=-0.45, 12b ret=-1.8%",
-        "score": -2.09,
+        "note": "CMF14=-0.27, CLV=-0.56, 12b ret=-1.9%",
+        "score": -2.14,
         "verdict": "hold"
       },
       {
@@ -5163,8 +5163,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.06, ibs=0.28",
-        "score": 0.09,
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.08, ibs=0.22",
+        "score": 0.12,
         "verdict": "hold"
       },
       {
@@ -5282,7 +5282,7 @@
     ],
     "amihud_shock": 0.56,
     "consensus_pct": 1,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.01005,
     "note": "gkyz=1.0% • ou_hl=19.9 • amihud=0.6x • pe=0.90",
     "ou_half_life": 19.89,
@@ -5310,7 +5310,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.37x median",
+        "note": "Amihud shock=0.25x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5324,8 +5324,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=0.17, 12b ret=1.4%",
-        "score": -1,
+        "note": "CMF14=-0.12, CLV=0.19, 12b ret=1.4%",
+        "score": -0.97,
         "verdict": "hold"
       },
       {
@@ -5343,23 +5343,23 @@
         "verdict": "hold"
       },
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.18,
-        "note": "CS rank=30% (n=499), blend_z=-0.03",
-        "score": 0.13,
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=-0.0% (mkt=-0.1%), z=-0.01, ibs=0.60",
+        "score": 0.02,
         "verdict": "hold"
       },
       {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=-0.0% (mkt=-0.1%), z=-0.02, ibs=0.59",
-        "score": 0.03,
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.18,
+        "note": "CS rank=30% (n=499), blend_z=-0.03",
+        "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-2.5%, ID=-0.000 (choppy)",
+        "note": "60b ret=-2.4%, ID=-0.000 (choppy)",
         "score": 0,
         "verdict": "hold"
       },
@@ -5415,7 +5415,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.43x median",
+        "note": "Amihud shock=0.25x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5429,28 +5429,28 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.05, CLV=0.00, 12b ret=2.8%",
-        "score": -0.41,
+        "note": "CMF14=-0.05, CLV=-0.11, 12b ret=2.8%",
+        "score": -0.43,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.3% (mkt=-0.1%), z=0.13, ibs=0.50",
-        "score": -0.19,
+        "note": "res_r1=0.2% (mkt=-0.1%), z=0.12, ibs=0.45",
+        "score": -0.17,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=36% (n=499), blend_z=0.05",
+        "note": "CS rank=35% (n=499), blend_z=0.04",
         "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-0.4%, ID=0.100 (choppy)",
+        "note": "60b ret=-0.5%, ID=0.100 (choppy)",
         "score": 0,
         "verdict": "hold"
       },
@@ -5576,7 +5576,7 @@
     ],
     "amihud_shock": 0.615,
     "consensus_pct": 1,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.0052,
     "note": "gkyz=0.5% • ou_hl=6.5 • amihud=0.6x • pe=0.96",
     "ou_half_life": 6.47,
@@ -5609,10 +5609,17 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.89x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.17, CLV=0.21, 12b ret=-3.0%",
-        "score": -1.33,
+        "note": "CMF14=-0.17, CLV=0.02, 12b ret=-3.1%",
+        "score": -1.37,
         "verdict": "hold"
       },
       {
@@ -5623,6 +5630,13 @@
         "verdict": "hold"
       },
       {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=-0.7% (mkt=-0.1%), z=-0.46, ibs=0.51",
+        "score": 0.69,
+        "verdict": "hold"
+      },
+      {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
         "note": "IBS1=0.60 (2d=0.80), RSI2=48.5, ATR=2.46%",
@@ -5630,30 +5644,16 @@
         "verdict": "hold"
       },
       {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=-0.6% (mkt=-0.1%), z=-0.40, ibs=0.60",
-        "score": 0.59,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.01x median",
-        "score": 0,
-        "verdict": "hold"
-      },
-      {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=43% (n=499), blend_z=0.16",
+        "note": "CS rank=42% (n=499), blend_z=0.13",
         "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=4.7%, ID=0.033 (choppy)",
+        "note": "60b ret=4.6%, ID=0.033 (choppy)",
         "score": 0,
         "verdict": "hold"
       },
@@ -5716,7 +5716,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.10x median",
+        "note": "Amihud shock=0.07x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5745,7 +5745,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.04, CLV=0.76, 12b ret=-4.6%",
-        "score": -0.35,
+        "score": -0.28,
         "verdict": "hold"
       },
       {
@@ -5794,7 +5794,7 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.727,
         "note": "60b ret=21.7%, ID=-0.100 (smooth)",
-        "score": 53.82,
+        "score": 53.83,
         "verdict": "long"
       },
       {
@@ -5814,7 +5814,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.32x median",
+        "note": "Amihud shock=0.23x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5829,14 +5829,14 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=27% (n=499), blend_z=-0.06",
-        "score": 0.88,
+        "score": 0.77,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.08, CLV=0.59, 12b ret=-3.7%",
-        "score": -0.64,
+        "note": "CMF14=-0.07, CLV=0.60, 12b ret=-3.7%",
+        "score": -0.55,
         "verdict": "hold"
       },
       {
@@ -5850,7 +5850,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=0.2% (mkt=-0.1%), z=0.17, ibs=0.80",
-        "score": -0.25,
+        "score": -0.26,
         "verdict": "hold"
       },
       {
@@ -5912,7 +5912,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.24x median",
+        "note": "Amihud shock=0.14x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -5933,8 +5933,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=0.91, 12b ret=-6.7%",
-        "score": -1.05,
+        "note": "CMF14=-0.11, CLV=0.91, 12b ret=-6.7%",
+        "score": -0.89,
         "verdict": "hold"
       },
       {
@@ -5983,7 +5983,7 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.781,
         "note": "60b ret=23.4%, ID=-0.133 (smooth)",
-        "score": 62.21,
+        "score": 62.2,
         "verdict": "long"
       },
       {
@@ -6010,8 +6010,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.09, CLV=-0.30, 12b ret=-0.9%",
-        "score": -0.73,
+        "note": "CMF14=-0.09, CLV=-0.31, 12b ret=-0.9%",
+        "score": -0.75,
         "verdict": "hold"
       },
       {
@@ -6038,7 +6038,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.47x median",
+        "note": "Amihud shock=1.18x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -6095,20 +6095,20 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.699,
         "note": "60b ret=-13.3%, ID=-0.167 (smooth)",
-        "score": -49.49,
+        "score": -49.47,
         "verdict": "short"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.713,
-        "note": "CS rank=10% (n=499), blend_z=-0.37",
+        "note": "CS rank=10% (n=499), blend_z=-0.36",
         "score": 46.84,
         "verdict": "long"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.27x median",
+        "note": "Amihud shock=0.20x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -6122,8 +6122,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.15, CLV=-0.15, 12b ret=0.0%",
-        "score": -1.22,
+        "note": "CMF14=-0.15, CLV=-0.12, 12b ret=0.0%",
+        "score": -1.21,
         "verdict": "hold"
       },
       {
@@ -6143,8 +6143,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.0% (mkt=-0.1%), z=0.00, ibs=0.43",
-        "score": -0.01,
+        "note": "res_r1=0.0% (mkt=-0.1%), z=0.01, ibs=0.44",
+        "score": -0.02,
         "verdict": "hold"
       },
       {
@@ -6207,7 +6207,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-2.2% (mkt=-0.1%), z=-1.01, ibs=0.02",
-        "score": 1.52,
+        "score": 1.51,
         "verdict": "hold"
       },
       {
@@ -6290,8 +6290,8 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.599,
-        "note": "60b ret=-10.6%, ID=-0.100 (smooth)",
-        "score": -33.96,
+        "note": "60b ret=-10.7%, ID=-0.100 (smooth)",
+        "score": -33.98,
         "verdict": "short"
       },
       {
@@ -6304,8 +6304,8 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=25% (n=499), blend_z=-0.08",
-        "score": 1.41,
+        "note": "CS rank=25% (n=499), blend_z=-0.09",
+        "score": 1.36,
         "verdict": "hold"
       },
       {
@@ -6318,8 +6318,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.59, ibs=0.04",
-        "score": 0.88,
+        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.60, ibs=0.03",
+        "score": 0.89,
         "verdict": "hold"
       },
       {
@@ -6332,14 +6332,14 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.00, CLV=-0.93, 12b ret=1.1%",
-        "score": -0.03,
+        "note": "CMF14=-0.02, CLV=-0.95, 12b ret=1.0%",
+        "score": -0.15,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.99x median",
+        "note": "Amihud shock=1.65x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -6387,9 +6387,9 @@
       },
       {
         "algo": "fip_trend_quality.R",
-        "confidence": 0.619,
-        "note": "60b ret=-7.9%, ID=-0.150 (smooth)",
-        "score": -37,
+        "confidence": 0.601,
+        "note": "60b ret=-7.9%, ID=-0.133 (smooth)",
+        "score": -34.32,
         "verdict": "short"
       },
       {
@@ -6402,7 +6402,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.02x median",
+        "note": "Amihud shock=0.00x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -6416,8 +6416,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.19, CLV=0.44, 12b ret=-0.3%",
-        "score": -1.49,
+        "note": "CMF14=-0.18, CLV=0.48, 12b ret=-0.3%",
+        "score": -1.41,
         "verdict": "hold"
       },
       {
@@ -6437,8 +6437,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.1% (mkt=-0.1%), z=0.08, ibs=0.72",
-        "score": -0.11,
+        "note": "res_r1=0.1% (mkt=-0.1%), z=0.09, ibs=0.74",
+        "score": -0.13,
         "verdict": "hold"
       },
       {
@@ -6478,9 +6478,9 @@
       },
       {
         "algo": "fip_trend_quality.R",
-        "confidence": 0.716,
+        "confidence": 0.717,
         "note": "60b ret=19.3%, ID=-0.117 (smooth)",
-        "score": 52.13,
+        "score": 52.22,
         "verdict": "long"
       },
       {
@@ -6500,7 +6500,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.11x median",
+        "note": "Amihud shock=0.02x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -6514,15 +6514,15 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=76% (n=499), blend_z=0.62",
-        "score": -1.57,
+        "note": "CS rank=76% (n=499), blend_z=0.63",
+        "score": -1.68,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.06, CLV=0.88, 12b ret=0.8%",
-        "score": -0.45,
+        "note": "CMF14=-0.04, CLV=1.00, 12b ret=0.9%",
+        "score": -0.3,
         "verdict": "hold"
       },
       {
@@ -6535,8 +6535,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.1% (mkt=-0.1%), z=0.07, ibs=0.94",
-        "score": -0.1,
+        "note": "res_r1=0.1% (mkt=-0.1%), z=0.12, ibs=1.00",
+        "score": -0.18,
         "verdict": "hold"
       },
       {
@@ -6576,9 +6576,9 @@
       },
       {
         "algo": "fip_trend_quality.R",
-        "confidence": 0.607,
+        "confidence": 0.606,
         "note": "60b ret=8.3%, ID=-0.133 (smooth)",
-        "score": 35.12,
+        "score": 35.02,
         "verdict": "long"
       },
       {
@@ -6598,15 +6598,22 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.22, CLV=-0.10, 12b ret=-1.0%",
-        "score": -1.77,
+        "note": "CMF14=-0.22, CLV=-0.20, 12b ret=-1.0%",
+        "score": -1.8,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=26% (n=499), blend_z=-0.08",
-        "score": 1.09,
+        "note": "CS rank=25% (n=499), blend_z=-0.09",
+        "score": 1.41,
+        "verdict": "hold"
+      },
+      {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.20, ibs=0.40",
+        "score": 0.3,
         "verdict": "hold"
       },
       {
@@ -6614,13 +6621,6 @@
         "confidence": 0.18,
         "note": "IBS1=0.45 (2d=0.45), RSI2=49.7, ATR=2.44%",
         "score": 0.3,
-        "verdict": "hold"
-      },
-      {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=-0.3% (mkt=-0.1%), z=-0.18, ibs=0.45",
-        "score": 0.26,
         "verdict": "hold"
       },
       {
@@ -6633,7 +6633,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.22x median",
+        "note": "Amihud shock=1.01x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -6696,8 +6696,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.29, CLV=-0.30, 12b ret=-0.4%",
-        "score": -2.3,
+        "note": "CMF14=-0.29, CLV=-0.28, 12b ret=-0.3%",
+        "score": -2.29,
         "verdict": "hold"
       },
       {
@@ -6724,21 +6724,21 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=1.2% (mkt=-0.1%), z=0.58, ibs=0.35",
-        "score": -0.87,
+        "note": "res_r1=1.2% (mkt=-0.1%), z=0.59, ibs=0.36",
+        "score": -0.88,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=29% (n=499), blend_z=-0.03",
-        "score": 0.34,
+        "score": 0.24,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.61x median",
+        "note": "Amihud shock=1.35x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -6787,7 +6787,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.80x median",
+        "note": "Amihud shock=0.45x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -6801,8 +6801,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.07, CLV=0.12, 12b ret=4.4%",
-        "score": 0.58,
+        "note": "CMF14=0.07, CLV=0.11, 12b ret=4.4%",
+        "score": 0.59,
         "verdict": "hold"
       },
       {
@@ -6829,7 +6829,7 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=49% (n=499), blend_z=0.24",
+        "note": "CS rank=49% (n=499), blend_z=0.23",
         "score": 0,
         "verdict": "hold"
       },
@@ -6906,7 +6906,7 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.7% (mkt=-0.1%), z=-0.74, ibs=0.08",
+        "note": "res_r1=-1.7% (mkt=-0.1%), z=-0.73, ibs=0.08",
         "score": 1.1,
         "verdict": "hold"
       },
@@ -6927,7 +6927,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.57x median",
+        "note": "Amihud shock=2.46x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7018,7 +7018,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.13x median",
+        "note": "Amihud shock=1.11x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7088,15 +7088,15 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.11, CLV=-0.59, 12b ret=-2.1%",
-        "score": -0.9,
+        "note": "CMF14=-0.12, CLV=-0.59, 12b ret=-2.1%",
+        "score": -0.94,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.8% (mkt=-0.1%), z=-0.52, ibs=0.20",
-        "score": 0.79,
+        "note": "res_r1=-0.7% (mkt=-0.1%), z=-0.52, ibs=0.20",
+        "score": 0.78,
         "verdict": "hold"
       },
       {
@@ -7116,7 +7116,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.33x median",
+        "note": "Amihud shock=1.04x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7186,7 +7186,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.55x median",
+        "note": "Amihud shock=0.54x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -7222,7 +7222,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.08, ibs=0.38",
-        "score": 0.13,
+        "score": 0.12,
         "verdict": "hold"
       },
       {
@@ -7312,7 +7312,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.38x median",
+        "note": "Amihud shock=1.34x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7361,8 +7361,8 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.713,
-        "note": "60b ret=13.0%, ID=-0.183 (smooth)",
-        "score": 51.59,
+        "note": "60b ret=13.1%, ID=-0.183 (smooth)",
+        "score": 51.62,
         "verdict": "long"
       },
       {
@@ -7375,7 +7375,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.32x median",
+        "note": "Amihud shock=0.19x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -7403,21 +7403,21 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.07, CLV=0.39, 12b ret=1.6%",
-        "score": -0.6,
+        "note": "CMF14=-0.07, CLV=0.43, 12b ret=1.6%",
+        "score": -0.54,
+        "verdict": "hold"
+      },
+      {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=0.0% (mkt=-0.1%), z=0.01, ibs=0.71",
+        "score": -0.02,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=34% (n=499), blend_z=0.01",
-        "score": 0,
-        "verdict": "hold"
-      },
-      {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=0.0% (mkt=-0.1%), z=0.00, ibs=0.70",
         "score": 0,
         "verdict": "hold"
       },
@@ -7481,7 +7481,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.08, CLV=-0.54, 12b ret=0.9%",
-        "score": -0.63,
+        "score": -0.67,
         "verdict": "hold"
       },
       {
@@ -7492,13 +7492,6 @@
         "verdict": "hold"
       },
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.18,
-        "note": "CS rank=29% (n=499), blend_z=-0.03",
-        "score": 0.18,
-        "verdict": "hold"
-      },
-      {
         "algo": "overnight_intraday_flow.R",
         "confidence": 0.18,
         "note": "z_id=0.05, z_on=1.11 (10b id=0.2%, on=3.1%)",
@@ -7506,9 +7499,16 @@
         "verdict": "hold"
       },
       {
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.18,
+        "note": "CS rank=30% (n=499), blend_z=-0.03",
+        "score": 0.07,
+        "verdict": "hold"
+      },
+      {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.50x median",
+        "note": "Amihud shock=1.80x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7564,7 +7564,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.17x median",
+        "note": "Amihud shock=0.15x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -7663,7 +7663,7 @@
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=16% (n=499), blend_z=-0.25",
-        "score": 3.72,
+        "score": 3.77,
         "verdict": "hold"
       },
       {
@@ -7711,7 +7711,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.12x median",
+        "note": "Amihud shock=1.08x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -7760,7 +7760,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.14x median",
+        "note": "Amihud shock=0.05x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -7781,8 +7781,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.04, CLV=0.45, 12b ret=-5.0%",
-        "score": 0.32,
+        "note": "CMF14=0.04, CLV=0.41, 12b ret=-5.0%",
+        "score": 0.35,
         "verdict": "hold"
       },
       {
@@ -7795,14 +7795,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.2% (mkt=-0.1%), z=0.14, ibs=0.72",
-        "score": -0.21,
+        "note": "res_r1=0.2% (mkt=-0.1%), z=0.11, ibs=0.71",
+        "score": -0.17,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=32% (n=499), blend_z=-0.00",
+        "note": "CS rank=32% (n=499), blend_z=-0.01",
         "score": 0,
         "verdict": "hold"
       },
@@ -7858,7 +7858,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.61x median",
+        "note": "Amihud shock=0.46x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -7872,8 +7872,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=0.44, 12b ret=3.9%",
-        "score": -1.04,
+        "note": "CMF14=-0.13, CLV=0.40, 12b ret=3.9%",
+        "score": -1.01,
         "verdict": "hold"
       },
       {
@@ -7893,8 +7893,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.06, ibs=0.72",
-        "score": 0.09,
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.07, ibs=0.70",
+        "score": 0.1,
         "verdict": "hold"
       },
       {
@@ -7970,8 +7970,8 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=85% (n=499), blend_z=0.76",
-        "score": -3.88,
+        "note": "CS rank=84% (n=499), blend_z=0.76",
+        "score": -3.82,
         "verdict": "hold"
       },
       {
@@ -8006,7 +8006,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.31, ibs=0.59",
-        "score": 0.47,
+        "score": 0.46,
         "verdict": "hold"
       },
       {
@@ -8096,14 +8096,14 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.05, CLV=-0.45, 12b ret=1.4%",
-        "score": -0.43,
+        "note": "CMF14=-0.06, CLV=-0.45, 12b ret=1.4%",
+        "score": -0.46,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.14x median",
+        "note": "Amihud shock=1.66x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -8180,28 +8180,28 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.16, CLV=0.53, 12b ret=-1.1%",
-        "score": -1.26,
+        "note": "CMF14=-0.15, CLV=0.53, 12b ret=-1.1%",
+        "score": -1.18,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.31, ibs=0.77",
-        "score": 0.47,
+        "score": 0.46,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
         "note": "CS rank=29% (n=499), blend_z=-0.03",
-        "score": 0.4,
+        "score": 0.34,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.02x median",
+        "note": "Amihud shock=1.30x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -8272,7 +8272,7 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.09, CLV=-0.36, 12b ret=-1.6%",
-        "score": -0.71,
+        "score": -0.72,
         "verdict": "hold"
       },
       {
@@ -8292,7 +8292,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.47x median",
+        "note": "Amihud shock=1.18x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -8377,13 +8377,13 @@
         "algo": "clv_absorption.R",
         "confidence": 0.18,
         "note": "CMF14=-0.05, CLV=-0.22, 12b ret=-0.5%",
-        "score": -0.4,
+        "score": -0.41,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.68x median",
+        "note": "Amihud shock=1.51x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -8446,7 +8446,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.35x median",
+        "note": "Amihud shock=0.29x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -8467,8 +8467,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.12, CLV=0.42, 12b ret=5.2%",
-        "score": 0.99,
+        "note": "CMF14=0.12, CLV=0.35, 12b ret=5.1%",
+        "score": 1,
         "verdict": "hold"
       },
       {
@@ -8481,8 +8481,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.0% (mkt=-0.1%), z=-0.02, ibs=0.71",
-        "score": 0.04,
+        "note": "res_r1=-0.1% (mkt=-0.1%), z=-0.03, ibs=0.68",
+        "score": 0.05,
         "verdict": "hold"
       },
       {
@@ -8544,7 +8544,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.78x median",
+        "note": "Amihud shock=0.64x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -8558,8 +8558,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.17, CLV=0.68, 12b ret=1.9%",
-        "score": 1.37,
+        "note": "CMF14=0.18, CLV=0.68, 12b ret=1.9%",
+        "score": 1.41,
         "verdict": "hold"
       },
       {
@@ -8640,6 +8640,13 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.79x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "kalman_ou.R",
         "confidence": 0.82,
         "note": "OU half-life=4.0 bars, z=-0.06, stationary=TRUE",
@@ -8656,8 +8663,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.20, CLV=-0.76, 12b ret=1.3%",
-        "score": -1.63,
+        "note": "CMF14=-0.21, CLV=-0.75, 12b ret=1.3%",
+        "score": -1.7,
         "verdict": "hold"
       },
       {
@@ -8671,7 +8678,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-0.6% (mkt=-0.1%), z=-0.39, ibs=0.12",
-        "score": 0.59,
+        "score": 0.58,
         "verdict": "hold"
       },
       {
@@ -8679,13 +8686,6 @@
         "confidence": 0.2,
         "note": "20b drop=-0.1%, z=-0.01, 1b=-0.8%",
         "score": 0.02,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.11x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -8810,7 +8810,7 @@
     ],
     "amihud_shock": 3.398,
     "consensus_pct": 0.5,
-    "eval_time": 1798581950,
+    "eval_time": 1798582250,
     "gkyz_vol": 0.01239,
     "note": "gkyz=1.2% • ou_hl=25.4 • amihud=3.4x • pe=0.88",
     "ou_half_life": 25.4,
@@ -8838,7 +8838,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.00x median",
+        "note": "Amihud shock=0.03x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -8866,8 +8866,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.06, CLV=0.51, 12b ret=2.1%",
-        "score": -0.47,
+        "note": "CMF14=-0.05, CLV=0.46, 12b ret=2.1%",
+        "score": -0.43,
         "verdict": "hold"
       },
       {
@@ -8880,14 +8880,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.1% (mkt=-0.1%), z=0.09, ibs=0.75",
-        "score": -0.13,
+        "note": "res_r1=0.1% (mkt=-0.1%), z=0.08, ibs=0.73",
+        "score": -0.11,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-0.9%, ID=0.083 (choppy)",
+        "note": "60b ret=-1.0%, ID=0.067 (choppy)",
         "score": 0,
         "verdict": "hold"
       },
@@ -8923,7 +8923,7 @@
         "algo": "fip_trend_quality.R",
         "confidence": 0.86,
         "note": "60b ret=24.5%, ID=-0.267 (smooth)",
-        "score": 85.61,
+        "score": 85.65,
         "verdict": "long"
       },
       {
@@ -8942,15 +8942,15 @@
       },
       {
         "algo": "clv_absorption.R",
-        "confidence": 0.548,
-        "note": "CMF14=-0.18, CLV=0.38, 12b ret=2.1%",
-        "score": -29.77,
+        "confidence": 0.535,
+        "note": "CMF14=-0.17, CLV=0.42, 12b ret=2.1%",
+        "score": -27.76,
         "verdict": "short"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.11x median",
+        "note": "Amihud shock=0.10x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -8978,14 +8978,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.1% (mkt=-0.1%), z=0.12, ibs=0.69",
-        "score": -0.18,
+        "note": "res_r1=0.2% (mkt=-0.1%), z=0.14, ibs=0.71",
+        "score": -0.21,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=60% (n=499), blend_z=0.37",
+        "note": "CS rank=61% (n=499), blend_z=0.38",
         "score": 0,
         "verdict": "hold"
       },
@@ -9032,6 +9032,13 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.72x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
         "note": "IBS1=0.24 (2d=0.50), RSI2=59.2, ATR=2.05%",
@@ -9041,8 +9048,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.17, CLV=-0.52, 12b ret=1.2%",
-        "score": -1.33,
+        "note": "CMF14=-0.17, CLV=-0.53, 12b ret=1.2%",
+        "score": -1.38,
         "verdict": "hold"
       },
       {
@@ -9064,13 +9071,6 @@
         "confidence": 0.2,
         "note": "res_r1=-0.2% (mkt=-0.1%), z=-0.13, ibs=0.24",
         "score": 0.19,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.11x median",
-        "score": 0,
         "verdict": "hold"
       },
       {
@@ -9146,15 +9146,15 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=1.0% (mkt=-0.1%), z=0.48, ibs=0.49",
-        "score": -0.72,
+        "note": "res_r1=1.1% (mkt=-0.1%), z=0.50, ibs=0.51",
+        "score": -0.74,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.07, CLV=-0.03, 12b ret=-2.6%",
-        "score": -0.57,
+        "note": "CMF14=-0.07, CLV=0.01, 12b ret=-2.6%",
+        "score": -0.55,
         "verdict": "hold"
       },
       {
@@ -9165,16 +9165,16 @@
         "verdict": "hold"
       },
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.18,
-        "note": "CS rank=30% (n=499), blend_z=-0.03",
-        "score": 0.02,
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=1.53x median",
+        "score": 0,
         "verdict": "hold"
       },
       {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.83x median",
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.18,
+        "note": "CS rank=30% (n=499), blend_z=-0.02",
         "score": 0,
         "verdict": "hold"
       },
@@ -9216,7 +9216,7 @@
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.87,
-        "note": "CS rank=1% (n=499), blend_z=-0.72",
+        "note": "CS rank=1% (n=499), blend_z=-0.73",
         "score": 84.19,
         "verdict": "long"
       },
@@ -9237,15 +9237,15 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.39x median",
+        "note": "Amihud shock=0.28x median",
         "score": 3,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.24, CLV=0.61, 12b ret=-7.0%",
-        "score": -1.91,
+        "note": "CMF14=-0.23, CLV=0.57, 12b ret=-7.1%",
+        "score": -1.87,
         "verdict": "hold"
       },
       {
@@ -9258,15 +9258,15 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=9.3%, ID=-0.033 (choppy)",
+        "note": "60b ret=9.2%, ID=-0.033 (choppy)",
         "score": 0.67,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.5% (mkt=-0.1%), z=0.21, ibs=0.80",
-        "score": -0.31,
+        "note": "res_r1=0.5% (mkt=-0.1%), z=0.20, ibs=0.79",
+        "score": -0.3,
         "verdict": "hold"
       },
       {
@@ -9342,7 +9342,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.18x median",
+        "note": "Amihud shock=0.19x median",
         "score": 3,
         "verdict": "hold"
       },
@@ -9356,8 +9356,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.22, CLV=0.63, 12b ret=-2.7%",
-        "score": -1.72,
+        "note": "CMF14=-0.20, CLV=0.69, 12b ret=-2.6%",
+        "score": -1.63,
         "verdict": "hold"
       },
       {
@@ -9370,14 +9370,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.2% (mkt=-0.1%), z=0.12, ibs=0.82",
-        "score": -0.19,
+        "note": "res_r1=0.3% (mkt=-0.1%), z=0.14, ibs=0.85",
+        "score": -0.22,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-4.1%, ID=0.017 (choppy)",
+        "note": "60b ret=-4.0%, ID=0.017 (choppy)",
         "score": 0,
         "verdict": "hold"
       },
@@ -9433,15 +9433,15 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=1.6% (mkt=-0.1%), z=0.70, ibs=0.94",
-        "score": -1.05,
+        "note": "res_r1=1.6% (mkt=-0.1%), z=0.71, ibs=0.94",
+        "score": -1.06,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.12, CLV=0.87, 12b ret=-6.4%",
-        "score": -0.97,
+        "note": "CMF14=-0.11, CLV=0.89, 12b ret=-6.4%",
+        "score": -0.89,
         "verdict": "hold"
       },
       {
@@ -9454,7 +9454,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.50x median",
+        "note": "Amihud shock=1.27x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -9522,6 +9522,13 @@
         "verdict": "long"
       },
       {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.99x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
         "note": "IBS1=0.22 (2d=0.41), RSI2=36.5, ATR=2.15%",
@@ -9536,17 +9543,17 @@
         "verdict": "hold"
       },
       {
-        "algo": "fip_trend_quality.R",
+        "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "60b ret=-7.4%, ID=-0.033 (choppy)",
+        "note": "CMF14=-0.08, CLV=-0.64, 12b ret=0.3%",
         "score": -0.67,
         "verdict": "hold"
       },
       {
-        "algo": "clv_absorption.R",
+        "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.07, CLV=-0.56, 12b ret=0.3%",
-        "score": -0.59,
+        "note": "60b ret=-7.4%, ID=-0.033 (choppy)",
+        "score": -0.67,
         "verdict": "hold"
       },
       {
@@ -9559,15 +9566,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.3% (mkt=-0.1%), z=-0.20, ibs=0.22",
-        "score": 0.3,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=1.40x median",
-        "score": 0,
+        "note": "res_r1=-0.4% (mkt=-0.1%), z=-0.22, ibs=0.18",
+        "score": 0.33,
         "verdict": "hold"
       },
       {
@@ -9637,7 +9637,7 @@
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
         "note": "res_r1=-1.3% (mkt=-0.1%), z=-1.13, ibs=0.35",
-        "score": 1.7,
+        "score": 1.69,
         "verdict": "hold"
       },
       {
@@ -9664,7 +9664,7 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=2.81x median",
+        "note": "Amihud shock=2.77x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -9712,9 +9712,9 @@
       },
       {
         "algo": "cs_short_reversal.R",
-        "confidence": 0.759,
-        "note": "CS rank=9% (n=499), blend_z=-0.41",
-        "score": 54.31,
+        "confidence": 0.754,
+        "note": "CS rank=9% (n=499), blend_z=-0.40",
+        "score": 53.48,
         "verdict": "long"
       },
       {
@@ -9748,8 +9748,8 @@
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.37, CLV=0.85, 12b ret=-7.3%",
-        "score": -2.97,
+        "note": "CMF14=-0.35, CLV=0.92, 12b ret=-7.2%",
+        "score": -2.81,
         "verdict": "hold"
       },
       {
@@ -9769,8 +9769,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.4% (mkt=-0.1%), z=0.25, ibs=0.93",
-        "score": -0.38,
+        "note": "res_r1=0.5% (mkt=-0.1%), z=0.29, ibs=0.96",
+        "score": -0.43,
         "verdict": "hold"
       },
       {
