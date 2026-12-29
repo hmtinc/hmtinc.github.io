@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798583992,
+    "source": "rss:CBC General",
+    "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
+    "url": "https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724?cmp=rss"
+  },
+  {
+    "published_at": 1798583992,
+    "source": "rss:CBC General",
+    "title": "3rd spacewalk's the charm: Astronauts complete cooling pump repairs on ISS, but face tricky re-entry",
+    "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss"
+  },
+  {
+    "published_at": 1798583992,
+    "source": "rss:NYT World",
+    "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+  },
+  {
     "published_at": 1798582323,
     "source": "rss:CBC Canada",
     "title": "Thousands without power as rain, windstorm sweeps across N.S.",
@@ -40,23 +58,5 @@
     "source": "rss:CBC General",
     "title": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626?cmp=rss"
-  },
-  {
-    "published_at": 1798578184,
-    "source": "rss:NYT World",
-    "title": "Ripple Effects From the Cuba Strikes",
-    "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
-  },
-  {
-    "published_at": 1798578184,
-    "source": "rss:NYT World",
-    "title": "Pup Max I: The Vatican Has a New Best Friend",
-    "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
-  },
-  {
-    "published_at": 1798578184,
-    "source": "rss:NYT US",
-    "title": "‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike",
-    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
   }
 ]
