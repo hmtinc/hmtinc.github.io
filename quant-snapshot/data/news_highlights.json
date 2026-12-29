@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798572371,
+    "source": "rss:CBC General",
+    "title": "More than 16,000 affected by outages in N.B. after Monday night storm",
+    "url": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194?cmp=rss"
+  },
+  {
+    "published_at": 1798572371,
+    "source": "rss:CBC Canada",
+    "title": "'Hearts are heavy' after 2 presumed dead in Churchill house fire",
+    "url": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427?cmp=rss"
+  },
+  {
+    "published_at": 1798572371,
+    "source": "rss:NYT World",
+    "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+    "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+  },
+  {
+    "published_at": 1798572371,
+    "source": "rss:NYT US",
+    "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html"
+  },
+  {
     "published_at": 1798568772,
     "source": "rss:CBC General",
     "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
@@ -34,29 +58,5 @@
     "source": "rss:CBC General",
     "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
     "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss"
-  },
-  {
-    "published_at": 1798565171,
-    "source": "rss:CBC Canada",
-    "title": "Ottawa Valley mom teams up with local author to create book inspired by her son's life with special needs",
-    "url": "https://www.cbc.ca/news/canada/ottawa/children-s-book-aims-to-forge-friendships-between-neurotypical-kids-and-kids-with-special-needs-9.7462696?cmp=rss"
-  },
-  {
-    "published_at": 1798565171,
-    "source": "rss:NYT World",
-    "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
-  },
-  {
-    "published_at": 1798565171,
-    "source": "rss:NYT US",
-    "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-    "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html"
-  },
-  {
-    "published_at": 1798561570,
-    "source": "rss:CBC General",
-    "title": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
-    "url": "https://www.cbc.ca/sports/basketball/cp-male-athlete-of-year-shai-gilgeous-alexander-9.7476315?cmp=rss"
   }
 ]

@@ -1668,104 +1668,6 @@
   {
     "algo_scores": [
       {
-        "algo": "fip_trend_quality.R",
-        "confidence": 0.86,
-        "note": "60b ret=-33.5%, ID=-0.300 (smooth)",
-        "score": -94,
-        "verdict": "short"
-      },
-      {
-        "algo": "month_dip.R",
-        "confidence": 0.9,
-        "note": "20b drop=-19.3%, z=-1.98, 1b=0.1%",
-        "score": 90.79,
-        "verdict": "long"
-      },
-      {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.87,
-        "note": "CS rank=2% (n=44), blend_z=-0.82",
-        "score": 80.39,
-        "verdict": "long"
-      },
-      {
-        "algo": "gkyz_squeeze.R",
-        "confidence": 0.59,
-        "note": "GKYZ vol=1.34% (ratio=0.42 vs 40b)",
-        "score": 74.05,
-        "verdict": "long"
-      },
-      {
-        "algo": "kalman_ou.R",
-        "confidence": 0.2,
-        "note": "OU half-life=999.0 bars, z=-1.60, stationary=FALSE",
-        "score": 3.21,
-        "verdict": "hold"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=0.10x median",
-        "score": 3,
-        "verdict": "hold"
-      },
-      {
-        "algo": "overnight_intraday_flow.R",
-        "confidence": 0.18,
-        "note": "z_id=-0.91, z_on=0.10 (10b id=-6.1%, on=0.9%)",
-        "score": -2.28,
-        "verdict": "hold"
-      },
-      {
-        "algo": "clv_absorption.R",
-        "confidence": 0.18,
-        "note": "CMF14=-0.21, CLV=-0.19, 12b ret=-7.9%",
-        "score": -1.69,
-        "verdict": "hold"
-      },
-      {
-        "algo": "ibs_rsi2.R",
-        "confidence": 0.18,
-        "note": "IBS1=0.40 (2d=0.69), RSI2=57.7, ATR=3.24%",
-        "score": 0.57,
-        "verdict": "hold"
-      },
-      {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=0.3% (mkt=-0.3%), z=0.16, ibs=0.40",
-        "score": -0.24,
-        "verdict": "hold"
-      },
-      {
-        "algo": "perm_entropy.R",
-        "confidence": 0.37,
-        "note": "Permutation entropy=0.894 (choppy)",
-        "score": 0,
-        "verdict": "hold"
-      },
-      {
-        "algo": "vol_climax_exhaustion.R",
-        "confidence": 0.15,
-        "note": "TR=0.51x, vol=0.35x, wick L=40%/U=24%, prev5=-1.0%",
-        "score": 0,
-        "verdict": "hold"
-      }
-    ],
-    "amihud_shock": 0.1,
-    "consensus_pct": 0.75,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.01343,
-    "note": "gkyz=1.3% • amihud=0.1x • pe=0.89",
-    "ou_half_life": 999,
-    "perm_entropy": 0.8942,
-    "score": 37.45851263,
-    "ticker": "CRM",
-    "verdict": "BUY"
-  },
-  {
-    "algo_scores": [
-      {
         "algo": "kalman_ou.R",
         "confidence": 0.56,
         "note": "OU half-life=20.5 bars, z=-1.56, stationary=TRUE",
@@ -1859,6 +1761,104 @@
     "perm_entropy": 0.8426,
     "score": 36.79150455,
     "ticker": "GL",
+    "verdict": "BUY"
+  },
+  {
+    "algo_scores": [
+      {
+        "algo": "fip_trend_quality.R",
+        "confidence": 0.86,
+        "note": "60b ret=-33.6%, ID=-0.333 (smooth)",
+        "score": -99.33,
+        "verdict": "short"
+      },
+      {
+        "algo": "month_dip.R",
+        "confidence": 0.9,
+        "note": "20b drop=-19.5%, z=-2.00, 1b=-0.2%",
+        "score": 91.03,
+        "verdict": "long"
+      },
+      {
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.87,
+        "note": "CS rank=2% (n=44), blend_z=-0.87",
+        "score": 80.39,
+        "verdict": "long"
+      },
+      {
+        "algo": "gkyz_squeeze.R",
+        "confidence": 0.59,
+        "note": "GKYZ vol=1.33% (ratio=0.42 vs 40b)",
+        "score": 74.56,
+        "verdict": "long"
+      },
+      {
+        "algo": "kalman_ou.R",
+        "confidence": 0.2,
+        "note": "OU half-life=999.0 bars, z=-1.62, stationary=FALSE",
+        "score": 3.23,
+        "verdict": "hold"
+      },
+      {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=0.34x median",
+        "score": 3,
+        "verdict": "hold"
+      },
+      {
+        "algo": "overnight_intraday_flow.R",
+        "confidence": 0.18,
+        "note": "z_id=-0.95, z_on=0.10 (10b id=-6.3%, on=0.9%)",
+        "score": -2.37,
+        "verdict": "hold"
+      },
+      {
+        "algo": "clv_absorption.R",
+        "confidence": 0.18,
+        "note": "CMF14=-0.22, CLV=-0.41, 12b ret=-8.1%",
+        "score": -1.74,
+        "verdict": "hold"
+      },
+      {
+        "algo": "ibs_rsi2.R",
+        "confidence": 0.18,
+        "note": "IBS1=0.29 (2d=0.64), RSI2=45.4, ATR=3.25%",
+        "score": 1.23,
+        "verdict": "hold"
+      },
+      {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=0.1% (mkt=-0.3%), z=0.06, ibs=0.29",
+        "score": -0.1,
+        "verdict": "hold"
+      },
+      {
+        "algo": "perm_entropy.R",
+        "confidence": 0.39,
+        "note": "Permutation entropy=0.875 (choppy)",
+        "score": 0,
+        "verdict": "hold"
+      },
+      {
+        "algo": "vol_climax_exhaustion.R",
+        "confidence": 0.15,
+        "note": "TR=0.51x, vol=0.37x, wick L=29%/U=24%, prev5=-1.0%",
+        "score": 0,
+        "verdict": "hold"
+      }
+    ],
+    "amihud_shock": 0.342,
+    "consensus_pct": 0.75,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.01331,
+    "note": "gkyz=1.3% • amihud=0.3x • pe=0.88",
+    "ou_half_life": 999,
+    "perm_entropy": 0.8751,
+    "score": 36.62249001,
+    "ticker": "CRM",
     "verdict": "BUY"
   },
   {
@@ -2258,8 +2258,8 @@
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=4.93x median (VETO)",
-        "score": -78.58,
+        "note": "Amihud shock=4.70x median (VETO)",
+        "score": -74.04,
         "verdict": "hold"
       },
       {
@@ -2278,9 +2278,9 @@
       },
       {
         "algo": "clv_absorption.R",
-        "confidence": 0.675,
+        "confidence": 0.674,
         "note": "CMF14=0.27, CLV=-0.72, 12b ret=-3.9%",
-        "score": 48.74,
+        "score": 48.63,
         "verdict": "long"
       },
       {
@@ -2300,8 +2300,8 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-1.1% (mkt=-0.3%), z=-0.54, ibs=0.14",
-        "score": 0.8,
+        "note": "res_r1=-1.1% (mkt=-0.3%), z=-0.51, ibs=0.14",
+        "score": 0.77,
         "verdict": "hold"
       },
       {
@@ -2335,19 +2335,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.51x, vol=0.24x, wick L=14%/U=32%, prev5=3.2%",
+        "note": "TR=0.51x, vol=0.25x, wick L=14%/U=32%, prev5=3.2%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 4.929,
+    "amihud_shock": 4.702,
     "consensus_pct": 0.8,
-    "eval_time": 1798571165,
+    "eval_time": 1798572365,
     "gkyz_vol": 0.01521,
-    "note": "gkyz=1.5% • ou_hl=5.3 • amihud=4.9x • pe=0.93",
+    "note": "gkyz=1.5% • ou_hl=5.3 • amihud=4.7x • pe=0.93",
     "ou_half_life": 5.34,
     "perm_entropy": 0.9345,
-    "score": 35.4282833,
+    "score": 35.73926776,
     "ticker": "ABX.TO",
     "verdict": "HOLD"
   },
@@ -2455,62 +2455,62 @@
         "algo": "gkyz_squeeze.R",
         "confidence": 0.61,
         "note": "GKYZ vol=0.65% (ratio=0.38 vs 40b)",
-        "score": 80.27,
+        "score": 80.24,
         "verdict": "long"
       },
       {
         "algo": "kalman_ou.R",
         "confidence": 0.65,
-        "note": "OU half-life=14.2 bars, z=-0.92, stationary=TRUE",
-        "score": 38.52,
+        "note": "OU half-life=14.3 bars, z=-0.93, stationary=TRUE",
+        "score": 39.02,
         "verdict": "long"
       },
       {
         "algo": "overnight_intraday_flow.R",
-        "confidence": 0.538,
-        "note": "z_id=1.09, z_on=0.66 (10b id=4.0%, on=1.6%)",
-        "score": 28.23,
+        "confidence": 0.535,
+        "note": "z_id=1.08, z_on=0.66 (10b id=4.0%, on=1.6%)",
+        "score": 27.72,
         "verdict": "long"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.50x median",
+        "note": "Amihud shock=0.87x median",
         "score": 3,
-        "verdict": "hold"
-      },
-      {
-        "algo": "month_dip.R",
-        "confidence": 0.2,
-        "note": "20b drop=-3.4%, z=-0.53, 1b=-0.1%",
-        "score": 1.05,
         "verdict": "hold"
       },
       {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
-        "note": "IBS1=0.35 (2d=0.58), RSI2=80.3, ATR=1.78%",
-        "score": 0.88,
+        "note": "IBS1=0.26 (2d=0.53), RSI2=71.1, ATR=1.78%",
+        "score": 1.46,
+        "verdict": "hold"
+      },
+      {
+        "algo": "month_dip.R",
+        "confidence": 0.2,
+        "note": "20b drop=-3.5%, z=-0.53, 1b=-0.1%",
+        "score": 1.07,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.07, CLV=-0.29, 12b ret=2.6%",
-        "score": 0.59,
+        "note": "CMF14=0.07, CLV=-0.49, 12b ret=2.6%",
+        "score": 0.57,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.2% (mkt=-0.3%), z=0.14, ibs=0.35",
-        "score": -0.22,
+        "note": "res_r1=0.2% (mkt=-0.3%), z=0.14, ibs=0.26",
+        "score": -0.2,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=42% (n=44), blend_z=0.11",
+        "note": "CS rank=40% (n=44), blend_z=0.10",
         "score": 0,
         "verdict": "hold"
       },
@@ -2531,19 +2531,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.30x, vol=0.18x, wick L=21%/U=65%, prev5=2.4%",
+        "note": "TR=0.30x, vol=0.19x, wick L=21%/U=74%, prev5=2.4%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 0.498,
+    "amihud_shock": 0.867,
     "consensus_pct": 1,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.0065,
-    "note": "gkyz=0.7% • ou_hl=14.2 • amihud=0.5x • pe=0.94",
-    "ou_half_life": 14.22,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.00651,
+    "note": "gkyz=0.7% • ou_hl=14.3 • amihud=0.9x • pe=0.94",
+    "ou_half_life": 14.27,
     "perm_entropy": 0.942,
-    "score": 35.29949292,
+    "score": 35.38634595,
     "ticker": "JPM",
     "verdict": "BUY"
   },
@@ -3628,72 +3628,170 @@
   {
     "algo_scores": [
       {
+        "algo": "cs_short_reversal.R",
+        "confidence": 0.87,
+        "note": "CS rank=0% (n=44), blend_z=-0.99",
+        "score": 90,
+        "verdict": "long"
+      },
+      {
+        "algo": "amihud_shock.R",
+        "confidence": 0.7,
+        "note": "Amihud shock=5.40x median (VETO)",
+        "score": -88.09,
+        "verdict": "hold"
+      },
+      {
+        "algo": "kalman_ou.R",
+        "confidence": 0.52,
+        "note": "OU half-life=24.4 bars, z=-1.80, stationary=TRUE",
+        "score": 75.57,
+        "verdict": "long"
+      },
+      {
+        "algo": "ibs_rsi2.R",
+        "confidence": 0.862,
+        "note": "IBS1=0.01 (2d=0.32), RSI2=9.0, ATR=2.74%",
+        "score": 74.23,
+        "verdict": "long"
+      },
+      {
+        "algo": "gkyz_squeeze.R",
+        "confidence": 0.55,
+        "note": "GKYZ vol=1.21% (ratio=0.51 vs 40b)",
+        "score": -62.15,
+        "verdict": "short"
+      },
+      {
+        "algo": "month_dip.R",
+        "confidence": 0.732,
+        "note": "20b drop=-10.3%, z=-1.30, 1b=-3.0%",
+        "score": 51.1,
+        "verdict": "long"
+      },
+      {
+        "algo": "fip_trend_quality.R",
+        "confidence": 0.699,
+        "note": "60b ret=-13.3%, ID=-0.167 (smooth)",
+        "score": -49.46,
+        "verdict": "short"
+      },
+      {
+        "algo": "falling_knife_residual.R",
+        "confidence": 0.2,
+        "note": "res_r1=-2.7% (mkt=-0.3%), z=-1.72, ibs=0.01",
+        "score": 2.58,
+        "verdict": "hold"
+      },
+      {
+        "algo": "overnight_intraday_flow.R",
+        "confidence": 0.18,
+        "note": "z_id=-0.53, z_on=0.20 (10b id=-2.6%, on=0.6%)",
+        "score": -1.33,
+        "verdict": "hold"
+      },
+      {
+        "algo": "clv_absorption.R",
+        "confidence": 0.18,
+        "note": "CMF14=-0.13, CLV=-0.99, 12b ret=-2.5%",
+        "score": -1.04,
+        "verdict": "hold"
+      },
+      {
+        "algo": "perm_entropy.R",
+        "confidence": 0.39,
+        "note": "Permutation entropy=0.876 (choppy)",
+        "score": 0,
+        "verdict": "hold"
+      },
+      {
+        "algo": "vol_climax_exhaustion.R",
+        "confidence": 0.15,
+        "note": "TR=1.14x, vol=0.55x, wick L=1%/U=14%, prev5=1.7%",
+        "score": 0,
+        "verdict": "hold"
+      }
+    ],
+    "amihud_shock": 5.404,
+    "consensus_pct": 0.5714285714,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.01211,
+    "note": "gkyz=1.2% • ou_hl=24.4 • amihud=5.4x • pe=0.88",
+    "ou_half_life": 24.42,
+    "perm_entropy": 0.8759,
+    "score": 32.45519566,
+    "ticker": "UBER",
+    "verdict": "HOLD"
+  },
+  {
+    "algo_scores": [
+      {
         "algo": "gkyz_squeeze.R",
         "confidence": 0.58,
-        "note": "GKYZ vol=1.10% (ratio=0.44 vs 40b)",
-        "score": 72.1,
+        "note": "GKYZ vol=1.10% (ratio=0.43 vs 40b)",
+        "score": 72.21,
         "verdict": "long"
       },
       {
         "algo": "overnight_intraday_flow.R",
-        "confidence": 0.589,
-        "note": "z_id=1.08, z_on=-0.58 (10b id=5.9%, on=-1.8%)",
-        "score": 35.88,
+        "confidence": 0.586,
+        "note": "z_id=1.06, z_on=-0.58 (10b id=5.8%, on=-1.8%)",
+        "score": 35.39,
         "verdict": "long"
       },
       {
         "algo": "kalman_ou.R",
         "confidence": 0.62,
-        "note": "OU half-life=15.5 bars, z=-0.76, stationary=TRUE",
-        "score": 31.98,
+        "note": "OU half-life=15.6 bars, z=-0.77, stationary=TRUE",
+        "score": 32.38,
         "verdict": "long"
       },
       {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
-        "note": "IBS1=0.33 (2d=0.65), RSI2=71.8, ATR=2.38%",
-        "score": 1.01,
+        "note": "IBS1=0.25 (2d=0.61), RSI2=68.5, ATR=2.38%",
+        "score": 1.52,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-4.8%, ID=-0.033 (choppy)",
+        "note": "60b ret=-4.9%, ID=-0.033 (choppy)",
         "score": -0.67,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.08, CLV=-0.34, 12b ret=2.3%",
-        "score": -0.6,
+        "note": "CMF14=-0.08, CLV=-0.51, 12b ret=2.2%",
+        "score": -0.63,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.1% (mkt=-0.3%), z=-0.04, ibs=0.33",
-        "score": 0.07,
+        "note": "res_r1=-0.1% (mkt=-0.3%), z=-0.06, ibs=0.25",
+        "score": 0.09,
         "verdict": "hold"
       },
       {
         "algo": "month_dip.R",
         "confidence": 0.2,
-        "note": "20b drop=-0.3%, z=-0.03, 1b=-0.3%",
-        "score": 0.06,
+        "note": "20b drop=-0.4%, z=-0.04, 1b=-0.4%",
+        "score": 0.07,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.56x median",
+        "note": "Amihud shock=1.81x median",
         "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=53% (n=44), blend_z=0.25",
+        "note": "CS rank=53% (n=44), blend_z=0.24",
         "score": 0,
         "verdict": "hold"
       },
@@ -3707,19 +3805,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.35x, vol=0.23x, wick L=33%/U=22%, prev5=2.3%",
+        "note": "TR=0.35x, vol=0.24x, wick L=25%/U=22%, prev5=2.3%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 1.564,
+    "amihud_shock": 1.808,
     "consensus_pct": 1,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.01104,
-    "note": "gkyz=1.1% • ou_hl=15.5 • amihud=1.6x • pe=0.96",
-    "ou_half_life": 15.52,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.01102,
+    "note": "gkyz=1.1% • ou_hl=15.6 • amihud=1.8x • pe=0.96",
+    "ou_half_life": 15.56,
     "perm_entropy": 0.9595,
-    "score": 32.37769317,
+    "score": 32.45435344,
     "ticker": "UNH",
     "verdict": "BUY"
   },
@@ -4314,104 +4412,6 @@
   {
     "algo_scores": [
       {
-        "algo": "cs_short_reversal.R",
-        "confidence": 0.87,
-        "note": "CS rank=0% (n=44), blend_z=-0.94",
-        "score": 90,
-        "verdict": "long"
-      },
-      {
-        "algo": "amihud_shock.R",
-        "confidence": 0.7,
-        "note": "Amihud shock=5.32x median (VETO)",
-        "score": -86.34,
-        "verdict": "hold"
-      },
-      {
-        "algo": "kalman_ou.R",
-        "confidence": 0.53,
-        "note": "OU half-life=23.5 bars, z=-1.76, stationary=TRUE",
-        "score": 73.73,
-        "verdict": "long"
-      },
-      {
-        "algo": "ibs_rsi2.R",
-        "confidence": 0.84,
-        "note": "IBS1=0.02 (2d=0.33), RSI2=9.7, ATR=2.72%",
-        "score": 71.04,
-        "verdict": "long"
-      },
-      {
-        "algo": "gkyz_squeeze.R",
-        "confidence": 0.55,
-        "note": "GKYZ vol=1.20% (ratio=0.50 vs 40b)",
-        "score": -62.99,
-        "verdict": "short"
-      },
-      {
-        "algo": "fip_trend_quality.R",
-        "confidence": 0.696,
-        "note": "60b ret=-13.1%, ID=-0.167 (smooth)",
-        "score": -49.02,
-        "verdict": "short"
-      },
-      {
-        "algo": "month_dip.R",
-        "confidence": 0.718,
-        "note": "20b drop=-10.1%, z=-1.28, 1b=-2.7%",
-        "score": 48.99,
-        "verdict": "long"
-      },
-      {
-        "algo": "falling_knife_residual.R",
-        "confidence": 0.2,
-        "note": "res_r1=-2.5% (mkt=-0.3%), z=-1.60, ibs=0.02",
-        "score": 2.4,
-        "verdict": "hold"
-      },
-      {
-        "algo": "overnight_intraday_flow.R",
-        "confidence": 0.18,
-        "note": "z_id=-0.48, z_on=0.20 (10b id=-2.3%, on=0.6%)",
-        "score": -1.2,
-        "verdict": "hold"
-      },
-      {
-        "algo": "clv_absorption.R",
-        "confidence": 0.18,
-        "note": "CMF14=-0.13, CLV=-0.96, 12b ret=-2.2%",
-        "score": -1.01,
-        "verdict": "hold"
-      },
-      {
-        "algo": "perm_entropy.R",
-        "confidence": 0.39,
-        "note": "Permutation entropy=0.876 (choppy)",
-        "score": 0,
-        "verdict": "hold"
-      },
-      {
-        "algo": "vol_climax_exhaustion.R",
-        "confidence": 0.15,
-        "note": "TR=1.05x, vol=0.51x, wick L=2%/U=15%, prev5=1.7%",
-        "score": 0,
-        "verdict": "hold"
-      }
-    ],
-    "amihud_shock": 5.317,
-    "consensus_pct": 0.5714285714,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.01196,
-    "note": "gkyz=1.2% • ou_hl=23.5 • amihud=5.3x • pe=0.88",
-    "ou_half_life": 23.52,
-    "perm_entropy": 0.8759,
-    "score": 30.98363544,
-    "ticker": "UBER",
-    "verdict": "HOLD"
-  },
-  {
-    "algo_scores": [
-      {
         "algo": "gkyz_squeeze.R",
         "confidence": 0.62,
         "note": "GKYZ vol=0.66% (ratio=0.37 vs 40b)",
@@ -4611,21 +4611,21 @@
         "algo": "gkyz_squeeze.R",
         "confidence": 0.59,
         "note": "GKYZ vol=0.99% (ratio=0.43 vs 40b)",
-        "score": 73.3,
+        "score": 73.27,
         "verdict": "long"
       },
       {
         "algo": "kalman_ou.R",
         "confidence": 0.56,
         "note": "OU half-life=20.1 bars, z=-1.03, stationary=TRUE",
-        "score": 43.36,
+        "score": 43.32,
         "verdict": "long"
       },
       {
         "algo": "month_dip.R",
-        "confidence": 0.443,
+        "confidence": 0.442,
         "note": "20b drop=-5.4%, z=-0.60, 1b=-0.6%",
-        "score": 9.09,
+        "score": 9.02,
         "verdict": "hold"
       },
       {
@@ -4638,14 +4638,14 @@
       {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
-        "note": "IBS1=0.27 (2d=0.33), RSI2=34.9, ATR=2.64%",
-        "score": 1.41,
+        "note": "IBS1=0.27 (2d=0.33), RSI2=35.1, ATR=2.64%",
+        "score": 1.37,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=-0.10, CLV=-0.47, 12b ret=4.4%",
+        "note": "CMF14=-0.10, CLV=-0.46, 12b ret=4.4%",
         "score": -0.81,
         "verdict": "hold"
       },
@@ -4659,14 +4659,14 @@
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.3% (mkt=-0.3%), z=-0.14, ibs=0.27",
-        "score": 0.22,
+        "note": "res_r1=-0.3% (mkt=-0.3%), z=-0.12, ibs=0.27",
+        "score": 0.18,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.65x median",
+        "note": "Amihud shock=1.56x median",
         "score": 0,
         "verdict": "hold"
       },
@@ -4687,19 +4687,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.46x, vol=0.22x, wick L=27%/U=2%, prev5=2.6%",
+        "note": "TR=0.46x, vol=0.23x, wick L=27%/U=2%, prev5=2.6%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 1.651,
+    "amihud_shock": 1.561,
     "consensus_pct": 1,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.00992,
-    "note": "gkyz=1.0% • ou_hl=20.1 • amihud=1.7x • pe=0.90",
-    "ou_half_life": 20.15,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.00993,
+    "note": "gkyz=1.0% • ou_hl=20.1 • amihud=1.6x • pe=0.90",
+    "ou_half_life": 20.14,
     "perm_entropy": 0.8982,
-    "score": 30.87261383,
+    "score": 30.83663494,
     "ticker": "MSFT",
     "verdict": "BUY"
   },
@@ -5492,70 +5492,70 @@
       {
         "algo": "gkyz_squeeze.R",
         "confidence": 0.62,
-        "note": "GKYZ vol=0.52% (ratio=0.36 vs 40b)",
-        "score": 83.16,
+        "note": "GKYZ vol=0.51% (ratio=0.36 vs 40b)",
+        "score": 83.3,
         "verdict": "long"
       },
       {
         "algo": "overnight_intraday_flow.R",
-        "confidence": 0.542,
-        "note": "z_id=1.11, z_on=1.06 (10b id=3.5%, on=1.8%)",
-        "score": 28.76,
+        "confidence": 0.539,
+        "note": "z_id=1.10, z_on=1.06 (10b id=3.5%, on=1.8%)",
+        "score": 28.41,
         "verdict": "long"
       },
       {
         "algo": "kalman_ou.R",
         "confidence": 0.88,
-        "note": "OU half-life=6.5 bars, z=-0.31, stationary=TRUE",
-        "score": 12.97,
+        "note": "OU half-life=6.5 bars, z=-0.32, stationary=TRUE",
+        "score": 13.33,
         "verdict": "hold"
       },
       {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
-        "note": "IBS1=0.23 (2d=0.55), RSI2=38.9, ATR=1.53%",
-        "score": 1.65,
+        "note": "IBS1=0.17 (2d=0.52), RSI2=37.7, ATR=1.53%",
+        "score": 1.97,
         "verdict": "hold"
       },
       {
         "algo": "clv_absorption.R",
         "confidence": 0.18,
-        "note": "CMF14=0.20, CLV=-0.55, 12b ret=4.5%",
-        "score": 1.56,
+        "note": "CMF14=0.19, CLV=-0.66, 12b ret=4.5%",
+        "score": 1.53,
         "verdict": "hold"
       },
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.18,
-        "note": "60b ret=-4.4%, ID=-0.033 (choppy)",
+        "note": "60b ret=-4.5%, ID=-0.033 (choppy)",
         "score": -0.67,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=-0.2% (mkt=-0.3%), z=-0.12, ibs=0.23",
-        "score": 0.18,
+        "note": "res_r1=-0.1% (mkt=-0.3%), z=-0.11, ibs=0.17",
+        "score": 0.16,
         "verdict": "hold"
       },
       {
         "algo": "month_dip.R",
         "confidence": 0.2,
         "note": "20b drop=0.3%, z=0.05, 1b=-0.4%",
-        "score": -0.11,
+        "score": -0.1,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=1.68x median",
+        "note": "Amihud shock=1.70x median",
         "score": 0,
         "verdict": "hold"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=44% (n=44), blend_z=0.14",
+        "note": "CS rank=44% (n=44), blend_z=0.13",
         "score": 0,
         "verdict": "hold"
       },
@@ -5569,19 +5569,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.39x, vol=0.33x, wick L=23%/U=24%, prev5=1.5%",
+        "note": "TR=0.39x, vol=0.35x, wick L=17%/U=24%, prev5=1.5%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 1.685,
+    "amihud_shock": 1.697,
     "consensus_pct": 1,
-    "eval_time": 1798571165,
-    "gkyz_vol": 0.00516,
+    "eval_time": 1798572365,
+    "gkyz_vol": 0.00515,
     "note": "gkyz=0.5% • ou_hl=6.5 • amihud=1.7x • pe=0.96",
     "ou_half_life": 6.48,
     "perm_entropy": 0.9626,
-    "score": 29.55947535,
+    "score": 29.66205734,
     "ticker": "SPY",
     "verdict": "BUY"
   },
@@ -7746,71 +7746,71 @@
       {
         "algo": "fip_trend_quality.R",
         "confidence": 0.86,
-        "note": "60b ret=17.2%, ID=-0.333 (smooth)",
-        "score": 83.17,
+        "note": "60b ret=17.3%, ID=-0.333 (smooth)",
+        "score": 83.36,
         "verdict": "long"
       },
       {
         "algo": "gkyz_squeeze.R",
         "confidence": 0.53,
         "note": "GKYZ vol=0.63% (ratio=0.54 vs 40b)",
-        "score": 57.22,
+        "score": 57.23,
         "verdict": "long"
       },
       {
         "algo": "kalman_ou.R",
         "confidence": 0.71,
-        "note": "OU half-life=11.3 bars, z=1.13, stationary=TRUE",
-        "score": -47.42,
+        "note": "OU half-life=11.4 bars, z=1.15, stationary=TRUE",
+        "score": -48.17,
         "verdict": "short"
       },
       {
         "algo": "overnight_intraday_flow.R",
-        "confidence": 0.606,
-        "note": "z_id=1.38, z_on=0.59 (10b id=3.8%, on=1.0%)",
-        "score": 38.37,
+        "confidence": 0.613,
+        "note": "z_id=1.41, z_on=0.59 (10b id=3.9%, on=1.0%)",
+        "score": 39.48,
         "verdict": "long"
       },
       {
         "algo": "cs_short_reversal.R",
         "confidence": 0.18,
-        "note": "CS rank=81% (n=44), blend_z=0.89",
+        "note": "CS rank=81% (n=44), blend_z=0.92",
         "score": -3.04,
         "verdict": "hold"
       },
       {
         "algo": "amihud_shock.R",
         "confidence": 0.7,
-        "note": "Amihud shock=0.21x median",
+        "note": "Amihud shock=0.88x median",
         "score": 3,
-        "verdict": "hold"
-      },
-      {
-        "algo": "month_dip.R",
-        "confidence": 0.2,
-        "note": "20b drop=2.6%, z=0.59, 1b=0.0%",
-        "score": -1.18,
-        "verdict": "hold"
-      },
-      {
-        "algo": "clv_absorption.R",
-        "confidence": 0.18,
-        "note": "CMF14=0.13, CLV=0.17, 12b ret=4.6%",
-        "score": 1.05,
         "verdict": "hold"
       },
       {
         "algo": "ibs_rsi2.R",
         "confidence": 0.18,
-        "note": "IBS1=0.59 (2d=0.43), RSI2=99.2, ATR=1.21%",
-        "score": -0.51,
+        "note": "IBS1=0.75 (2d=0.51), RSI2=99.3, ATR=1.21%",
+        "score": -1.5,
+        "verdict": "hold"
+      },
+      {
+        "algo": "month_dip.R",
+        "confidence": 0.2,
+        "note": "20b drop=2.7%, z=0.61, 1b=0.1%",
+        "score": -1.22,
+        "verdict": "hold"
+      },
+      {
+        "algo": "clv_absorption.R",
+        "confidence": 0.18,
+        "note": "CMF14=0.14, CLV=0.50, 12b ret=4.7%",
+        "score": 1.09,
         "verdict": "hold"
       },
       {
         "algo": "falling_knife_residual.R",
         "confidence": 0.2,
-        "note": "res_r1=0.3% (mkt=-0.3%), z=0.33, ibs=0.59",
-        "score": -0.5,
+        "note": "res_r1=0.4% (mkt=-0.3%), z=0.48, ibs=0.75",
+        "score": -0.72,
         "verdict": "hold"
       },
       {
@@ -7823,19 +7823,19 @@
       {
         "algo": "vol_climax_exhaustion.R",
         "confidence": 0.15,
-        "note": "TR=0.39x, vol=0.24x, wick L=59%/U=35%, prev5=2.3%",
+        "note": "TR=0.39x, vol=0.25x, wick L=65%/U=25%, prev5=2.3%",
         "score": 0,
         "verdict": "hold"
       }
     ],
-    "amihud_shock": 0.206,
+    "amihud_shock": 0.878,
     "consensus_pct": 0.75,
-    "eval_time": 1798571165,
+    "eval_time": 1798572365,
     "gkyz_vol": 0.00627,
-    "note": "gkyz=0.6% • ou_hl=11.3 • amihud=0.2x • pe=0.87",
-    "ou_half_life": 11.32,
+    "note": "gkyz=0.6% • ou_hl=11.4 • amihud=0.9x • pe=0.87",
+    "ou_half_life": 11.39,
     "perm_entropy": 0.8746,
-    "score": 26.02145465,
+    "score": 25.98274817,
     "ticker": "BRK-B",
     "verdict": "BUY"
   },
