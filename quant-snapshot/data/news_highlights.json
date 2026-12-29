@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798514256,
+    "source": "rss:CBC World",
+    "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
+    "url": "https://www.cbc.ca/player/play/9.7476113?cmp=rss"
+  },
+  {
+    "published_at": 1798514256,
+    "source": "rss:NYT World",
+    "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html"
+  },
+  {
+    "published_at": 1798514256,
+    "source": "rss:NYT US",
+    "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+  },
+  {
+    "published_at": 1798514256,
+    "source": "rss:NYT US",
+    "title": "Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations",
+    "url": "https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html"
+  },
+  {
     "published_at": 1798510657,
     "source": "rss:CBC General",
     "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
@@ -34,29 +58,5 @@
     "source": "rss:CBC Canada",
     "title": "U.S. strike on Cuba hits close to home for Quebecers with ties to island nation",
     "url": "https://www.cbc.ca/news/canada/montreal/cuba-quebec-reaction-u-s-strike-on-havana-9.7475781?cmp=rss"
-  },
-  {
-    "published_at": 1798507057,
-    "source": "rss:CBC Canada",
-    "title": "New Toronto Maple Leafs coach Gerard Gallant eager to get started",
-    "url": "https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gerard-gallant-9.7476077?cmp=rss"
-  },
-  {
-    "published_at": 1798507057,
-    "source": "rss:NYT World",
-    "title": "What Is the Guantánamo Bay Base in Cuba?",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html"
-  },
-  {
-    "published_at": 1798503458,
-    "source": "rss:NYT US",
-    "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
-  },
-  {
-    "published_at": 1798503264,
-    "source": "rss:NYT World",
-    "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
   }
 ]
