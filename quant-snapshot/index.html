@@ -96,6 +96,16 @@
     .sell { color: var(--sell); border-color: rgba(240,113,120,0.35); }
     .hold { color: var(--muted); }
     .paper { color: var(--fg); background: #161616; }
+    .algo-chips { display: flex; flex-wrap: wrap; gap: 4px; max-width: 440px; }
+    .algo-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.70rem;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #121212;
+      white-space: nowrap;
+    }
     .empty { padding: 22px; text-align: center; color: var(--muted); }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; color: var(--muted); }
   </style>
@@ -152,8 +162,8 @@
       </summary>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Ticker</th><th>Score</th><th>Verdict</th><th>Consensus</th><th>Diagnostics</th></tr></thead>
-          <tbody id="evalBody"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+          <thead><tr><th>Ticker</th><th>Score</th><th>Verdict</th><th>Consensus</th><th>Algo Scores</th><th>Diagnostics</th></tr></thead>
+          <tbody id="evalBody"><tr><td colspan="6" class="empty">Loading…</td></tr></tbody>
         </table>
       </div>
     </details>
@@ -315,14 +325,28 @@
 
       document.getElementById('evalCount').textContent = evals.length;
       document.getElementById('evalBody').innerHTML = evals.length
-        ? evals.map(e => `<tr>
-            <td><strong>${e.ticker}</strong></td>
-            <td>${Number(e.score).toFixed(1)}</td>
-            <td><span class="badge ${verdictClass(e.verdict)}">${e.verdict}</span></td>
-            <td>${Math.round((e.consensus_pct || 0) * 100)}%</td>
-            <td class="mono">${e.note || ''}</td>
-          </tr>`).join('')
-        : '<tr><td colspan="5" class="empty">No evaluations yet.</td></tr>';
+        ? evals.map(e => {
+            const algos = Array.isArray(e.algo_scores) ? e.algo_scores : [];
+            const chipsHtml = algos.length
+              ? `<div class="algo-chips">${algos.map(a => {
+                  const sc = Number(a.score || 0);
+                  const cls = sc > 5 ? 'buy' : (sc < -5 ? 'sell' : 'hold');
+                  const nm = String(a.algo || '').replace(/\.R$/i, '');
+                  const sign = sc > 0 ? '+' : '';
+                  const tip = escHtml(`${nm}: ${sign}${sc.toFixed(1)} (${a.note || ''})`);
+                  return `<span class="algo-chip ${cls}" title="${tip}">${escHtml(nm)}:${sign}${Math.round(sc)}</span>`;
+                }).join('')}</div>`
+              : '<span class="mono">—</span>';
+            return `<tr>
+              <td><strong>${escHtml(e.ticker)}</strong></td>
+              <td>${Number(e.score).toFixed(1)}</td>
+              <td><span class="badge ${verdictClass(e.verdict)}">${escHtml(e.verdict)}</span></td>
+              <td>${Math.round((e.consensus_pct || 0) * 100)}%</td>
+              <td>${chipsHtml}</td>
+              <td class="mono">${escHtml(e.note || '')}</td>
+            </tr>`;
+          }).join('')
+        : '<tr><td colspan="6" class="empty">No evaluations yet.</td></tr>';
 
       document.getElementById('tradeCount').textContent = trades.length;
       document.getElementById('tradeBody').innerHTML = trades.length
