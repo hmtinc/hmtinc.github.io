@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798503264,
+    "source": "rss:NYT World",
+    "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
+  },
+  {
     "published_at": 1798501609,
     "source": "rss:NYT World",
     "title": "Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed",
@@ -52,11 +58,5 @@
     "source": "rss:NYT US",
     "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
     "url": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:CBC General",
-    "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
-    "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905?cmp=rss"
   }
 ]

@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 500.5753049,
+    "decisions_json": "[{\"reason\":\"Tradeable in NASDAQ extended session with 100% consensus, low volatility (0.94%), minimal liquidity shock (0.03x), and constructive call OI; adding $150 brings total position to ~$245 (4.9% of equity), well within cash and concentration limits.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798503317
+  },
+  {
+    "cash_snapshot": 500.5753049,
     "decisions_json": "[{\"reason\":\"NASDAQ extended session is open; 100% consensus, low volatility (0.9%), and minimal Amihud liquidity shock (0.03x) suit extended hours, bringing total position to ~3.9% of equity.\",\"side\":\"buy\",\"target_dollars\":100,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
     "run_time": 1798432576
-  },
-  {
-    "cash_snapshot": 4986.91521,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
-    "run_time": 1798432324
   }
 ]
