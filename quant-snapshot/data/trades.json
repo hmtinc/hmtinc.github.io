@@ -1,6 +1,16 @@
 [
   {
     "broker": "paper",
+    "fee": 0.45,
+    "is_paper": true,
+    "price": 297.8602359,
+    "qty": 1.007183786,
+    "side": "buy",
+    "t": 1798536539,
+    "ticker": "ADBE"
+  },
+  {
+    "broker": "paper",
     "fee": 0.36,
     "is_paper": true,
     "price": 163.9571652,

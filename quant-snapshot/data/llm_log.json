@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 500.5753049,
+    "decisions_json": "[{\"reason\":\"Tradable on NASDAQ 23/5 with 100% algo consensus (score 45.4), bullish liquid options flow (P/C 0.70, 33.4% IV), moderate vol (1.54%), and adds needed software diversification at 6% of equity.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"ADBE\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798536539
+  },
+  {
+    "cash_snapshot": 500.5753049,
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798462470
-  },
-  {
-    "cash_snapshot": 4890.575305,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798458869
   }
 ]
