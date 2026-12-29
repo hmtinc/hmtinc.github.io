@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798554371,
+    "source": "rss:CBC General",
+    "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
+    "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss"
+  },
+  {
+    "published_at": 1798554371,
+    "source": "rss:NYT World",
+    "title": "2026 Was a Year of Gold-Fueled Chaos",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html"
+  },
+  {
+    "published_at": 1798554371,
+    "source": "rss:NYT World",
+    "title": "Law Experts Condemn Strike on Cuba",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html"
+  },
+  {
     "published_at": 1798550772,
     "source": "rss:CBC General",
     "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
@@ -40,23 +58,5 @@
     "source": "rss:NYT World",
     "title": "Here’s the latest.",
     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
-  },
-  {
-    "published_at": 1798543570,
-    "source": "rss:NYT Politics",
-    "title": "The U.S. Attack on Cuba",
-    "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:CBC General",
-    "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
-    "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144?cmp=rss"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT World",
-    "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
   }
 ]
