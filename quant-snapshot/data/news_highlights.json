@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798543682,
+    "source": "rss:NYT World",
+    "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+  },
+  {
     "published_at": 1798543570,
     "source": "rss:CBC General",
     "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
@@ -52,11 +58,5 @@
     "source": "rss:NYT World",
     "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
     "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT World",
-    "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
   }
 ]
