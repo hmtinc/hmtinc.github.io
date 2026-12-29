@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 500.5753049,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798532824
+  },
+  {
+    "cash_snapshot": 500.5753049,
     "decisions_json": "[{\"reason\":\"Tradable in NASDAQ extended session with 100% consensus, low volatility (0.9%), minimal liquidity shock (0.03x), supportive dividend/liquidity headlines, and room to grow from 1.9% to 4.9% of equity while preserving a cash buffer.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798455268
-  },
-  {
-    "cash_snapshot": 4890.575305,
-    "decisions_json": "[{\"reason\":\"Only STRONG_BUY (100% consensus) in an active session with clean liquidity (0.66x Amihud) and low volatility (1.1%); conservatively sized at $200 (total position ~$295 with existing 0.42 shares, well under the $500 10% cap) due to extended-hours spreads and breaking Cuba strike/tariff headlines.\",\"side\":\"buy\",\"target_dollars\":200,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798451674
   }
 ]
