@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798557972,
+    "source": "rss:CBC General",
+    "title": "Trump faces mounting pressure to justify U.S. strikes on Cuba as UN Security Council meets",
+    "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss"
+  },
+  {
     "published_at": 1798554371,
     "source": "rss:CBC General",
     "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
@@ -52,11 +58,5 @@
     "source": "rss:NYT World",
     "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
-  },
-  {
-    "published_at": 1798543570,
-    "source": "rss:NYT World",
-    "title": "Here’s the latest.",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
   }
 ]
