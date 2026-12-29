@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798582323,
+    "source": "rss:CBC Canada",
+    "title": "Thousands without power as rain, windstorm sweeps across N.S.",
+    "url": "https://www.cbc.ca/news/canada/nova-scotia/one-two-weather-punch-more-rain-wind-forecast-for-n-s-starting-monday-9.7475266?cmp=rss"
+  },
+  {
     "published_at": 1798581956,
     "source": "rss:CBC General",
     "title": "U.S. strikes on Cuba recall the failed Bay of Pigs invasion",
@@ -52,11 +58,5 @@
     "source": "rss:NYT US",
     "title": "‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike",
     "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:CBC General",
-    "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
-    "url": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579?cmp=rss"
   }
 ]
