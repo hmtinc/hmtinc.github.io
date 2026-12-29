@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798584814,
+    "source": "rss:NYT World",
+    "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+  },
+  {
     "published_at": 1798583992,
     "source": "rss:CBC General",
     "title": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
@@ -52,11 +58,5 @@
     "source": "rss:NYT US",
     "title": "Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows",
     "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html"
-  },
-  {
-    "published_at": 1798578356,
-    "source": "rss:CBC General",
-    "title": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
-    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626?cmp=rss"
   }
 ]
