@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798572483,
+    "source": "rss:CBC Canada",
+    "title": "'I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next",
+    "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481?cmp=rss"
+  },
+  {
     "published_at": 1798572371,
     "source": "rss:CBC General",
     "title": "More than 16,000 affected by outages in N.B. after Monday night storm",
@@ -52,11 +58,5 @@
     "source": "rss:CBC General",
     "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
     "url": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177?cmp=rss"
-  },
-  {
-    "published_at": 1798565171,
-    "source": "rss:CBC General",
-    "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
-    "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss"
   }
 ]

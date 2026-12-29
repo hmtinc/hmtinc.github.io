@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"Top BUY score (49.2) with 100% consensus, clean liquidity (Amihud 0.05x), fast mean reversion (OU HL 9.7), no adverse news, and adds non-financial diversification within cash limits.\",\"side\":\"buy\",\"target_dollars\":100,\"ticker\":\"ADSK\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798572532
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"Highest-scoring BUY (49.2) with 100% consensus, fast mean reversion (ou_hl 9.6), clean liquidity (amihud 0.46x), and no adverse news; sized conservatively at $80 due to thin-volume put skew (pc_ratio 2.81, balanced OI).\",\"side\":\"buy\",\"target_dollars\":80,\"ticker\":\"ADSK\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798498475
-  },
-  {
-    "cash_snapshot": 500.5753049,
-    "decisions_json": "[{\"reason\":\"Actionable in NASDAQ extended session with strong 80.0 score, 100% consensus, low volatility (0.94%), minimal illiquidity shock (0.20x), supportive liquidity/buyback headline, and low current exposure ($94.50); $300 add stays within cash ($500.58) and 10% cap ($394.50 total) while respecting extended-hours liquidity.\",\"side\":\"buy\",\"target_dollars\":300,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798494876
   }
 ]
