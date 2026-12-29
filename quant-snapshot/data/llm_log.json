@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"100% algo consensus with strong volatility squeeze (+86), structured regime (0.881 entropy), low liquidity shock (0.43), bullish options flow (0.34 put/call), clean news, and new-position diversification.\",\"side\":\"buy\",\"target_dollars\":120,\"ticker\":\"FIS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798558146
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"100% consensus, low volatility (0.9%), tight OU half-life (11.9), minimal liquidity shock (0.03x), and constructive dividend/liquidity news; $50 add builds small ~$95 position while keeping total buys within available cash.\",\"side\":\"buy\",\"target_dollars\":50,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798484078
-  },
-  {
-    "cash_snapshot": 1090.575305,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798480471
   }
 ]
