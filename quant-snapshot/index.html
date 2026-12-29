@@ -130,6 +130,7 @@
           <span id="modeBadge" class="badge paper">PAPER</span>
         </div>
         <div id="updatedAt" style="margin-top:6px;">Loading…</div>
+        <div id="buildMeta" class="mono" style="font-size:0.72rem;margin-top:3px;">Build —</div>
       </div>
     </header>
 
@@ -261,6 +262,12 @@
       document.getElementById('updatedAt').textContent = status.updated_unix
         ? `Updated ${fmtTime(status.updated_unix)}`
         : (status.updated_at ? `Updated ${fmtTime(Math.floor(Date.parse(status.updated_at) / 1000))}` : 'Waiting for first snapshot');
+      const buildEl = document.getElementById('buildMeta');
+      if (status.build_id || status.build_time) {
+        buildEl.textContent = `Build ${status.build_id || 'dev'}${status.build_time ? ' • ' + status.build_time : ''}`;
+      } else {
+        buildEl.textContent = '';
+      }
       document.getElementById('kpiEquity').textContent = fmtMoney(equity);
       document.getElementById('kpiModeSub').textContent = `${mode} • ${baseCurrency} base`;
       document.getElementById('kpiCash').textContent = fmtMoney(cash);

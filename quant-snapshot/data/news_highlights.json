@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798578184,
+    "source": "rss:NYT World",
+    "title": "Ripple Effects From the Cuba Strikes",
+    "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
+  },
+  {
+    "published_at": 1798578184,
+    "source": "rss:NYT World",
+    "title": "Pup Max I: The Vatican Has a New Best Friend",
+    "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html"
+  },
+  {
+    "published_at": 1798578184,
+    "source": "rss:NYT US",
+    "title": "‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
+  },
+  {
     "published_at": 1798575972,
     "source": "rss:CBC General",
     "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
@@ -40,23 +58,5 @@
     "source": "rss:NYT US",
     "title": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
     "url": "https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html"
-  },
-  {
-    "published_at": 1798572483,
-    "source": "rss:CBC Canada",
-    "title": "'I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next",
-    "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481?cmp=rss"
-  },
-  {
-    "published_at": 1798572371,
-    "source": "rss:CBC General",
-    "title": "More than 16,000 affected by outages in N.B. after Monday night storm",
-    "url": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194?cmp=rss"
-  },
-  {
-    "published_at": 1798572371,
-    "source": "rss:CBC Canada",
-    "title": "'Hearts are heavy' after 2 presumed dead in Churchill house fire",
-    "url": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427?cmp=rss"
   }
 ]
