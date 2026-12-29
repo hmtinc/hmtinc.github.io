@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"100% consensus, low volatility (0.9%), tight OU half-life (11.9), minimal liquidity shock (0.03x), and constructive dividend/liquidity news; $50 add builds small ~$95 position while keeping total buys within available cash.\",\"side\":\"buy\",\"target_dollars\":50,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798554528
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"100% algo consensus with low volatility (0.94%), minimal liquidity shock (0.03x), clean mean reversion (OU half-life 11.9), constructive liquidity/dividend news, and ample concentration headroom; $50 add brings position to ~$144.50 (2.9%) while keeping a cash buffer.\",\"side\":\"buy\",\"target_dollars\":50,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798480471
-  },
-  {
-    "cash_snapshot": 2390.575305,
-    "decisions_json": "[{\"reason\":\"Highest shortlist score (82.0) with low volatility (0.9%), healthy mean-reversion half-life (13.7), moderate liquidity shock (1.33x), and no negative news catalysts; sized at 9% of equity.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"TROW\"},{\"reason\":\"Second-highest score (81.8) with very clean liquidity (0.39x Amihud shock), fast mean reversion (6.9 half-life), low volatility (1.06%), and sector diversification outside existing holdings.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"DHI\"},{\"reason\":\"Strong score (78.6) with clean liquidity (0.55x Amihud shock), short half-life (10.3), moderate volatility (1.15%), and no adverse headlines; sized at 8% of equity.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"PFG\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798476880
   }
 ]
