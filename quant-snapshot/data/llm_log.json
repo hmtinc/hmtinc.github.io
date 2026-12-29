@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798576137
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"Top BUY score (49.2) with 100% consensus, clean liquidity (Amihud 0.05x), fast mean reversion (OU HL 9.7), no adverse news, and adds non-financial diversification within cash limits.\",\"side\":\"buy\",\"target_dollars\":100,\"ticker\":\"ADSK\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798501662
-  },
-  {
-    "cash_snapshot": 500.5753049,
-    "decisions_json": "[{\"reason\":\"Tradable in NASDAQ 23/5 session with strong quant score (79.8, 100% consensus), low volatility (0.94%), minimal Amihud shock (0.03x), supportive liquidity/buyback news, and ample concentration headroom ($94.50 to ~$344.50, 6.9%); sized conservatively to retain cash buffer.\",\"side\":\"buy\",\"target_dollars\":250,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798498475
   }
 ]
