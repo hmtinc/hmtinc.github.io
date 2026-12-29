@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 500.5753049,
+    "decisions_json": "[{\"reason\":\"100% consensus, low volatility (0.9%), strong liquidity (Amihud 0.03x), and constructive capital-return news; modest $150 add keeps total position (~$245, 4.9%) well under limits while preserving a cash buffer.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798517912
+  },
+  {
+    "cash_snapshot": 500.5753049,
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
     "run_time": 1798437285
-  },
-  {
-    "cash_snapshot": 4890.575305,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,agy:claude-opus-5-5-medium",
-    "run_time": 1798437199
   }
 ]
