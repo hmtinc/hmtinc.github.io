@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798578356,
+    "source": "rss:CBC General",
+    "title": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
+    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626?cmp=rss"
+  },
+  {
     "published_at": 1798578184,
     "source": "rss:NYT World",
     "title": "Ripple Effects From the Cuba Strikes",
@@ -52,11 +58,5 @@
     "source": "rss:NYT World",
     "title": "Several Cuban Activists Arrested After U.S. Strike",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:NYT US",
-    "title": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
-    "url": "https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html"
   }
 ]

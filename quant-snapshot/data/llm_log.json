@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"Highest-conviction swing setup: meets volatility threshold (gkyz_vol 1.51% >= 1.4%) to clear slippage, 100% multi-algo consensus led by gkyz_squeeze (+88), cleanest regime structure (perm_entropy 0.862, amihud_shock 1.26x), and bullish options flow (pc_ratio 0.49, 4x call OI vs put OI); sized at $150 (3% of equity) within $200.58 cash.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"FIS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798578407
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"Meets volatility threshold (gkyz_vol 1.51%) with 100% multi-algo consensus led by gkyz_squeeze (+88), lowest permutation entropy (0.862), bullish options flow (pc_ratio 0.49, 4:1 call OI skew), clean liquidity (amihud 1.26x), and zero current concentration.\",\"side\":\"buy\",\"target_dollars\":100,\"ticker\":\"FIS\"},{\"reason\":\"Meets volatility threshold (gkyz_vol 1.52%) with 100% consensus across four algos, fast mean reversion (ou_half_life 5.4) ideal for a 1-3 day swing, benign Amihud (1.39x), and adds uncorrelated gold-miner diversification amid geopolitical headlines.\",\"side\":\"buy\",\"target_dollars\":90,\"ticker\":\"ABX.TO\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798503508
-  },
-  {
-    "cash_snapshot": 500.5753049,
-    "decisions_json": "[{\"reason\":\"Tradeable in NASDAQ extended session with 100% consensus, low volatility (0.94%), minimal liquidity shock (0.03x), and constructive call OI; adding $150 brings total position to ~$245 (4.9% of equity), well within cash and concentration limits.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798503317
   }
 ]
