@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798507057,
+    "source": "rss:CBC General",
+    "title": "Parrot lost on Christmas returned safely by Good Samaritan",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/parrot-lost-christmas-victoria-9.7476040?cmp=rss"
+  },
+  {
+    "published_at": 1798507057,
+    "source": "rss:CBC Canada",
+    "title": "U.S. strike on Cuba hits close to home for Quebecers with ties to island nation",
+    "url": "https://www.cbc.ca/news/canada/montreal/cuba-quebec-reaction-u-s-strike-on-havana-9.7475781?cmp=rss"
+  },
+  {
+    "published_at": 1798507057,
+    "source": "rss:CBC Canada",
+    "title": "New Toronto Maple Leafs coach Gerard Gallant eager to get started",
+    "url": "https://www.cbc.ca/sports/hockey/nhl/toronto-maple-leafs-gerard-gallant-9.7476077?cmp=rss"
+  },
+  {
+    "published_at": 1798507057,
+    "source": "rss:NYT World",
+    "title": "What Is the Guantánamo Bay Base in Cuba?",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html"
+  },
+  {
     "published_at": 1798503458,
     "source": "rss:NYT US",
     "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
@@ -34,29 +58,5 @@
     "source": "rss:CBC Canada",
     "title": "Public avalanche warning for most of Canadian Rockies extended into 2027",
     "url": "https://www.cbc.ca/news/canada/calgary/canadian-rockies-avalanche-canada-warning-9.7473944?cmp=rss"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:CBC Canada",
-    "title": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
-    "url": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919?cmp=rss"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:NYT World",
-    "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:NYT US",
-    "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
-    "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
-  },
-  {
-    "published_at": 1798498425,
-    "source": "rss:NYT US",
-    "title": "How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing",
-    "url": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html"
   }
 ]
