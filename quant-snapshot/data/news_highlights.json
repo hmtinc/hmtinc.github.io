@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798543570,
+    "source": "rss:CBC General",
+    "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
+    "url": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974?cmp=rss"
+  },
+  {
+    "published_at": 1798543570,
+    "source": "rss:NYT World",
+    "title": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+  },
+  {
+    "published_at": 1798543570,
+    "source": "rss:NYT World",
+    "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
+    "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
+  },
+  {
+    "published_at": 1798543570,
+    "source": "rss:NYT World",
+    "title": "Here’s the latest.",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
+  },
+  {
+    "published_at": 1798543570,
+    "source": "rss:NYT Politics",
+    "title": "The U.S. Attack on Cuba",
+    "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html"
+  },
+  {
     "published_at": 1798539970,
     "source": "rss:CBC General",
     "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
@@ -28,35 +58,5 @@
     "source": "rss:NYT World",
     "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT US",
-    "title": "How the Rush to War in Iran Led to Deadly Consequences",
-    "url": "https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html"
-  },
-  {
-    "published_at": 1798539970,
-    "source": "rss:NYT US",
-    "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-    "url": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html"
-  },
-  {
-    "published_at": 1798536370,
-    "source": "rss:CBC General",
-    "title": "White nationalist recruitment posters not welcome in Victoria, says B.C. couple",
-    "url": "https://www.cbc.ca/news/white-nationalist-posters-victoria-bc-hate-speech-9.7474924?cmp=rss"
-  },
-  {
-    "published_at": 1798536370,
-    "source": "rss:CBC General",
-    "title": "New Hamilton research adds to evidence of 'man flu' — that males have worse symptoms from viral infections",
-    "url": "https://www.cbc.ca/news/canada/hamilton/man-flu-sex-differences-in-viral-infections-9.7464415?cmp=rss"
-  },
-  {
-    "published_at": 1798536370,
-    "source": "rss:CBC General",
-    "title": "Why does South Korea get a fancier Tim Hortons than Canada?",
-    "url": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960?cmp=rss"
   }
 ]
