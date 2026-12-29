@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798561570,
+    "source": "rss:CBC General",
+    "title": "Hamilton NBA star Shai Gilgeous-Alexander named CP male athlete of year for 3rd time",
+    "url": "https://www.cbc.ca/sports/basketball/cp-male-athlete-of-year-shai-gilgeous-alexander-9.7476315?cmp=rss"
+  },
+  {
+    "published_at": 1798561570,
+    "source": "rss:CBC General",
+    "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+    "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss"
+  },
+  {
+    "published_at": 1798561570,
+    "source": "rss:NYT World",
+    "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+    "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html"
+  },
+  {
+    "published_at": 1798561570,
+    "source": "rss:NYT US",
+    "title": "Why Trump Ordered Strikes on Cuba",
+    "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
+  },
+  {
     "published_at": 1798557972,
     "source": "rss:CBC General",
     "title": "Trump faces mounting pressure to justify U.S. strikes on Cuba as UN Security Council meets",
@@ -34,29 +58,5 @@
     "source": "rss:NYT World",
     "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba"
-  },
-  {
-    "published_at": 1798543682,
-    "source": "rss:NYT World",
-    "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
-  },
-  {
-    "published_at": 1798543570,
-    "source": "rss:CBC General",
-    "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
-    "url": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974?cmp=rss"
-  },
-  {
-    "published_at": 1798543570,
-    "source": "rss:NYT World",
-    "title": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
-    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
-  },
-  {
-    "published_at": 1798543570,
-    "source": "rss:NYT World",
-    "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
-    "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html"
   }
 ]
