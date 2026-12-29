@@ -305,6 +305,15 @@ h2{
   width:100%;
   height:auto;
 }
+.preview-img-wrap.compact{
+  padding:28px 16px;
+}
+.preview-img-wrap.compact img{
+  max-width:460px;
+  margin:0 auto;
+  border-radius:10px;
+  border:1px solid var(--border);
+}
 .preview-caption{
   display:flex;
   justify-content:space-between;
@@ -570,7 +579,7 @@ footer .wrap{
     <div class="wrap">
       <div class="eyebrow">Status: <span>Paper Trading Only</span> · Live Brokers Planned</div>
       <h1>Quantariat</h1>
-      <p class="lead">A local-first quantitative paper-trading engine with a native macOS companion app, drop-in R strategies, and a read-only live web snapshot. Built without unneeded frameworks—memory efficient and token efficient by design.</p>
+      <p class="lead">A local-first quantitative paper-trading engine that lives in your macOS menu bar and runs silently in the background. Built without unneeded frameworks—memory efficient and token efficient by design.</p>
       <p class="sublead">Currently running in paper-trading mode only—no live orders are placed yet. Support for IBKR, Wealthsimple, and Questrade is planned after multi-week paper validation.</p>
       <div class="actions">
         <a class="cta" href="mailto:mail@harshmistry.ca?subject=Quantariat%20interest">Register your interest</a>
@@ -605,6 +614,7 @@ footer .wrap{
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/broker-risk.png" data-title="Broker &amp; Risk" data-caption="Live Eastern Time market status, paper cash controls, risk guardrails, and open positions.">Broker &amp; Risk</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/universe.png" data-title="Universe Management" data-caption="Limited Default, Full Default, and Custom CSV lists across NYSE, NASDAQ, and TSX (.TO).">Universe</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/news.png" data-title="News &amp; RSS" data-caption="Per-stock Yahoo Finance headlines paired with tagged RSS feeds and concise prompt budgets.">News &amp; RSS</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/menu-bar.png" data-compact="true" data-title="Menu Bar Utility" data-caption="Lives quietly in your macOS menu bar for one-click access to open the app, run a scan, fetch news, publish the snapshot, or quit.">Menu Bar</button>
       </div>
 
       <div class="preview-frame">
@@ -739,7 +749,19 @@ footer .wrap{
           </ul>
         </div>
 
-        <div class="feature-card span-2">
+        <div class="feature-card">
+          <div class="feature-top">
+            <h3>Lives in Your Menu Bar</h3>
+            <span class="feature-tag">Background</span>
+          </div>
+          <p>Runs silently in the background on your Mac with a minimal menu bar icon—no window left cluttering your desktop.</p>
+          <ul class="feature-list">
+            <li>One-click shortcuts to open Quantariat (⌘O), run a Tier-1 scan, fetch news, publish the snapshot, or quit (⌘Q).</li>
+            <li>Stays lightweight and responsive while running quietly all day.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
           <div class="feature-top">
             <h3>Read-Only Live Snapshot Dashboard</h3>
             <span class="feature-tag">Every 20 min</span>
@@ -861,6 +883,7 @@ footer .wrap{
       img.alt = 'Quantariat ' + btn.dataset.title + ' screenshot';
       title.textContent = btn.dataset.title;
       desc.textContent = btn.dataset.caption;
+      trigger.classList.toggle('compact', btn.dataset.compact === 'true');
     });
   });
 
