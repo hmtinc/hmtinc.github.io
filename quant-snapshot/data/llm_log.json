@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"100% consensus BUY with fast mean-reversion half-life (12.9), strong Kalman OU (+70), bullish options skew (P/C 0.42), clean liquidity (2.8x Amihud), and adds energy diversification within available cash.\",\"side\":\"buy\",\"target_dollars\":100,\"ticker\":\"EQT\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798561729
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"100% algo consensus with strong volatility squeeze (+86), structured regime (0.881 entropy), low liquidity shock (0.43), bullish options flow (0.34 put/call), clean news, and new-position diversification.\",\"side\":\"buy\",\"target_dollars\":120,\"ticker\":\"FIS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798487679
-  },
-  {
-    "cash_snapshot": 1090.575305,
-    "decisions_json": "[{\"reason\":\"Highest-scoring unheld candidate (78.7) with the lowest permutation entropy (0.843) and minimal liquidity shock (0.09x); sized at 7% of equity given mild sales-momentum caution in headlines.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"GL\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798484078
   }
 ]
