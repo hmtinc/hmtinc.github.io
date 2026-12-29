@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798501609,
+    "source": "rss:NYT World",
+    "title": "Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+  },
+  {
     "published_at": 1798498425,
     "source": "rss:CBC General",
     "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
@@ -52,11 +58,5 @@
     "source": "rss:CBC General",
     "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
     "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905?cmp=rss"
-  },
-  {
-    "published_at": 1798494826,
-    "source": "rss:CBC World",
-    "title": "Fact check: Old video does not show U.S. strikes on Cuba",
-    "url": "https://www.cbc.ca/player/play/9.7475864?cmp=rss"
   }
 ]
