@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798582025
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"Highest-conviction swing setup: meets volatility threshold (gkyz_vol 1.51% >= 1.4%) to clear slippage, 100% multi-algo consensus led by gkyz_squeeze (+88), cleanest regime structure (perm_entropy 0.862, amihud_shock 1.26x), and bullish options flow (pc_ratio 0.49, 4x call OI vs put OI); sized at $150 (3% of equity) within $200.58 cash.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"FIS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798507117
-  },
-  {
-    "cash_snapshot": 500.5753049,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798503508
   }
 ]

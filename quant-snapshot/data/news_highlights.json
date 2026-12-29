@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798581956,
+    "source": "rss:CBC General",
+    "title": "U.S. strikes on Cuba recall the failed Bay of Pigs invasion",
+    "url": "https://www.cbc.ca/news/world/bay-of-pigs-cuba-9.7476236?cmp=rss"
+  },
+  {
+    "published_at": 1798581956,
+    "source": "rss:CBC General",
+    "title": "Nurse dies following stabbing at at Ottawa mental hospital, police say",
+    "url": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586?cmp=rss"
+  },
+  {
+    "published_at": 1798581956,
+    "source": "rss:NYT World",
+    "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+  },
+  {
+    "published_at": 1798581956,
+    "source": "rss:NYT US",
+    "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+    "url": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+  },
+  {
+    "published_at": 1798581956,
+    "source": "rss:NYT US",
+    "title": "Evacuations Ordered on Hawaii’s Big Island as Kona Brush Fire Grows",
+    "url": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html"
+  },
+  {
     "published_at": 1798578356,
     "source": "rss:CBC General",
     "title": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
@@ -28,35 +58,5 @@
     "source": "rss:CBC General",
     "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
     "url": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579?cmp=rss"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:CBC World",
-    "title": "Canada should review ties with U.S. Southern Command after Cuba strikes: ex-Trudeau adviser",
-    "url": "https://www.cbc.ca/news/politics/canada-defence-military-ties-us-cuba-strikes-9.7476622?cmp=rss"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:CBC World",
-    "title": "Surveillance camera catches moment U.S. bombs hit Cuba",
-    "url": "https://www.cbc.ca/player/play/9.7476578?cmp=rss"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:CBC Canada",
-    "title": "Sask. world junior hockey players make parents, fans proud",
-    "url": "https://www.cbc.ca/news/canada/saskatchewan/world-juniors-players-make-their-parents-fans-proud-9.7476562?cmp=rss"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:NYT World",
-    "title": "Dirtier Air, Dirtier Water",
-    "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html"
-  },
-  {
-    "published_at": 1798575972,
-    "source": "rss:NYT World",
-    "title": "Several Cuban Activists Arrested After U.S. Strike",
-    "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html"
   }
 ]
