@@ -14,7 +14,7 @@
   {
     "amihud_shock": 2.815,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.0167,
     "note": "gkyz=1.7% • ou_hl=24.4 • amihud=2.8x • pe=0.89",
     "ou_half_life": 24.4,
@@ -278,7 +278,7 @@
   {
     "amihud_shock": 1.301,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.0092,
     "note": "gkyz=0.9% • ou_hl=20.2 • amihud=1.3x • pe=0.91",
     "ou_half_life": 20.21,
@@ -398,7 +398,7 @@
   {
     "amihud_shock": 0.944,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.01688,
     "note": "gkyz=1.7% • ou_hl=13.1 • amihud=0.9x • pe=0.97",
     "ou_half_life": 13.08,
@@ -458,7 +458,7 @@
   {
     "amihud_shock": 1.708,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.00664,
     "note": "gkyz=0.7% • ou_hl=18.2 • amihud=1.7x • pe=0.94",
     "ou_half_life": 18.24,
@@ -686,7 +686,7 @@
   {
     "amihud_shock": 1.67,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.02133,
     "note": "gkyz=2.1% • ou_hl=5.5 • amihud=1.7x • pe=0.94",
     "ou_half_life": 5.49,
@@ -722,7 +722,7 @@
   {
     "amihud_shock": 3.679,
     "consensus_pct": 0.75,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.01422,
     "note": "gkyz=1.4% • ou_hl=15.4 • amihud=3.7x • pe=0.96",
     "ou_half_life": 15.38,
@@ -758,7 +758,7 @@
   {
     "amihud_shock": 2.07,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.00745,
     "note": "gkyz=0.7% • ou_hl=4.0 • amihud=2.1x • pe=0.94",
     "ou_half_life": 4.01,
@@ -842,7 +842,7 @@
   {
     "amihud_shock": 0.924,
     "consensus_pct": 1,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.00985,
     "note": "gkyz=1.0% • ou_hl=7.4 • amihud=0.9x • pe=0.98",
     "ou_half_life": 7.44,
@@ -1034,7 +1034,7 @@
   {
     "amihud_shock": 4.391,
     "consensus_pct": 0.6666666667,
-    "eval_time": 1798507952,
+    "eval_time": 1798509152,
     "gkyz_vol": 0.00924,
     "note": "gkyz=0.9% • ou_hl=14.0 • amihud=4.4x • pe=0.96",
     "ou_half_life": 14.01,
