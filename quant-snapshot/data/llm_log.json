@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 200.5753049,
+    "decisions_json": "[{\"reason\":\"100% algo consensus, low volatility (0.9%), clean liquidity (amihud=0.03x), supportive dividend/buyback news, and small current stake (~$95); sized conservatively to preserve cash buffer.\",\"side\":\"buy\",\"target_dollars\":75,\"ticker\":\"NTRS\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
+    "run_time": 1798547332
+  },
+  {
+    "cash_snapshot": 200.5753049,
     "decisions_json": "[{\"reason\":\"100% algo consensus with low volatility (GKYZ 0.9%), clean liquidity (Amihud 0.03x), fast OU half-life (11.9), and supportive capital-return headlines; adds to a small 1.9% position (to ~3.4%) while preserving cash buffer.\",\"side\":\"buy\",\"target_dollars\":75,\"ticker\":\"NTRS\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798473277
-  },
-  {
-    "cash_snapshot": 4890.575305,
-    "decisions_json": "[{\"reason\":\"Top STRONG_BUY (score 78.5, 100% consensus) with low volatility (1.1%) and the cleanest liquidity (0.66x Amihud); sized at $400 to keep total position (~$494.50 with existing $94.50 holding) within the 10% ($500) cap.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"NTRS\"},{\"reason\":\"Strong quantitative profile (score 78.4, 100% STRONG_BUY), fast mean reversion (OU half-life 6.5), manageable liquidity shock (1.91x), and no adverse company-specific catalysts.\",\"side\":\"buy\",\"target_dollars\":450,\"ticker\":\"BMY\"},{\"reason\":\"STRONG_BUY (score 77.3, 100% consensus) with low volatility (1.3%), fast OU half-life (6.9), moderate entropy (0.932), and clean news backdrop; moderately sized due to 2.29x Amihud shock.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"CARR\"},{\"reason\":\"Cleanest all-around risk profile: STRONG_BUY (100% consensus), low volatility (1.1%), solid mean reversion (OU half-life 10.4), controlled liquidity shock (1.98x), and low entropy (0.877).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"AMCR\"},{\"reason\":\"STRONG_BUY (100% consensus) with excellent liquidity (0.76x Amihud), low volatility (1.2%), fast OU half-life (7.3), and constructive dividend sentiment; sized modestly due to higher entropy (0.956).\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"BEN\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798469683
   }
 ]
