@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798671786,
+    "source": "rss:CBC General",
+    "title": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
+    "url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515?cmp=rss"
+  },
+  {
+    "published_at": 1798671786,
+    "source": "rss:CBC General",
+    "title": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
+    "url": "https://www.cbc.ca/news/canada/edmonton/year-online-gambling-9.7477023?cmp=rss"
+  },
+  {
+    "published_at": 1798671786,
+    "source": "rss:CBC Canada",
+    "title": "Toronto's wait for measurable snow is now the longest on record",
+    "url": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss"
+  },
+  {
+    "published_at": 1798671786,
+    "source": "rss:NYT US",
+    "title": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
+  },
+  {
     "published_at": 1798668186,
     "source": "rss:CBC General",
     "title": "How U.S. sanctions and oil restrictions unraveled Cuba's economy long before dropping bombs",
@@ -34,29 +58,5 @@
     "source": "rss:CBC Canada",
     "title": "Lisa Zigler, who helped legalize same-sex marriage in N.L., has died",
     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/lisa-zigler-obit-9.7476974?cmp=rss"
-  },
-  {
-    "published_at": 1798668186,
-    "source": "rss:CBC Canada",
-    "title": "Quebec's cannabis retailer suspends website after cybersecurity incident",
-    "url": "https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520?cmp=rss"
-  },
-  {
-    "published_at": 1798668186,
-    "source": "rss:CBC Canada",
-    "title": "Canada's men's World Cup squad is Canadian Press' top team for 2026 after historic run",
-    "url": "https://www.cbc.ca/sports/soccer/canada-soccer-men-team-of-year-2026-canadian-press-9.7477107?cmp=rss"
-  },
-  {
-    "published_at": 1798668186,
-    "source": "rss:NYT World",
-    "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
-    "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
-  },
-  {
-    "published_at": 1798668186,
-    "source": "rss:NYT US",
-    "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-    "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html"
   }
 ]

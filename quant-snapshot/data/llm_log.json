@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 3500,
+    "decisions_json": "[{\"reason\":\"Open NASDAQ extended session with 100% consensus STRONG_BUY (score 72.3), strong Wave 2 trend clarity (+100) and 52w high proximity (+78), bullish options flow (pc_ratio 0.38), and no adverse news; sized conservatively at $350 given borderline 2.92x amihud_shock, 62.9% ATM IV, and wider extended-hours spreads.\",\"side\":\"buy\",\"target_dollars\":350,\"ticker\":\"WTW\"},{\"reason\":\"Open NASDAQ extended session with 100% consensus STRONG_BUY, clean liquidity (amihud_shock 0.87x), strong low-vol Wave 2 trend compounder profile (0.8% gkyz_vol, trend_clarity_r2 +100, 52w high proximity +84), constructive options positioning (pc_ratio 0.79, 30.0% ATM IV), and no adverse news catalysts.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"IDXX\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798671924
+  },
+  {
+    "cash_snapshot": 3500,
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798582025
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[{\"reason\":\"Highest-conviction swing setup: meets volatility threshold (gkyz_vol 1.51% >= 1.4%) to clear slippage, 100% multi-algo consensus led by gkyz_squeeze (+88), cleanest regime structure (perm_entropy 0.862, amihud_shock 1.26x), and bullish options flow (pc_ratio 0.49, 4x call OI vs put OI); sized at $150 (3% of equity) within $200.58 cash.\",\"side\":\"buy\",\"target_dollars\":150,\"ticker\":\"FIS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798578407
   }
 ]
