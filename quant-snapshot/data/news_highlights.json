@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798657386,
+    "source": "rss:NYT US",
+    "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+    "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html"
+  },
+  {
     "published_at": 1798653606,
     "source": "rss:CBC General",
     "title": "'Violence is not part of the job': Officials call for better safety steps after Ottawa nurse dies following stabbing",
@@ -52,11 +58,5 @@
     "source": "rss:NYT World",
     "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
-  },
-  {
-    "published_at": 1798639205,
-    "source": "rss:NYT World",
-    "title": "Award-Winning Australian Writer Denies Using A.I.",
-    "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
   }
 ]

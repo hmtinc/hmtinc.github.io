@@ -1,5 +1,12 @@
 [
   {
+    "cash_snapshot": 3500,
+    "decisions_json": "[{\"reason\":\"STRONG_BUY with 100% consensus, smooth low-vol trend (gkyz 0.7%, trend_clarity_r2 +100), acceptable liquidity (amihud_shock 2.25x), open NYSE session, supportive analyst PT raise to $442, and fits within 10% equity cap and available cash.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"LH\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798657505
+  },
+  {
     "cash_snapshot": 5000,
     "decisions_json": "[{\"reason\":\"Top-ranked STRONG_BUY (score 74.9, 89% consensus) with textbook low-vol trend quality (R2 +100, squeeze +85, vol-managed momentum +83, FIP +82), clean liquidity (amihud 1.11), calm IV (20.7%), open NYSE session, and no adverse news.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"MSI\"},{\"reason\":\"High-conviction STRONG_BUY (score 74.3, 100% consensus) near 52-week highs (+87) with strong trend clarity (R2 +98), clean liquidity (amihud 1.39), constructive options flow (pc_ratio 0.78), and no adverse catalysts beyond routine insider sales.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"DRI\"},{\"reason\":\"High-conviction STRONG_BUY (score 69.2, 88% consensus) with exceptional trend smoothness (R2 +100, FIP +99, residual momentum +90), clean liquidity (amihud 1.55), low IV (19.0%), open NYSE session, and benign news flow.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"DIS\"}]",
     "mode": "critic",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798572532
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[{\"reason\":\"Highest-scoring BUY (49.2) with 100% consensus, fast mean reversion (ou_hl 9.6), clean liquidity (amihud 0.46x), and no adverse news; sized conservatively at $80 due to thin-volume put skew (pc_ratio 2.81, balanced OI).\",\"side\":\"buy\",\"target_dollars\":80,\"ticker\":\"ADSK\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798568934
   }
 ]
