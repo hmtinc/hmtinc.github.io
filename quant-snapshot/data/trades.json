@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "broker": "paper",
+    "fee": 0.75,
+    "is_paper": true,
+    "price": 194.8147733,
+    "qty": 2.566540471,
+    "side": "buy",
+    "t": 1798653995,
+    "ticker": "DIS"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.75,
+    "is_paper": true,
+    "price": 357.6924818,
+    "qty": 1.397848782,
+    "side": "buy",
+    "t": 1798653995,
+    "ticker": "DRI"
+  },
+  {
+    "broker": "paper",
+    "fee": 0.75,
+    "is_paper": true,
+    "price": 827.9280063,
+    "qty": 0.6039172443,
+    "side": "buy",
+    "t": 1798653995,
+    "ticker": "MSI"
+  }
+]
