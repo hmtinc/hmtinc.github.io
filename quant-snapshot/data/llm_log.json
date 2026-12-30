@@ -4,6 +4,13 @@
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798650132
+  },
+  {
+    "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
     "run_time": 1798646533
   },
   {
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798561729
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[{\"reason\":\"100% algo consensus with strong volatility squeeze (+86), structured regime (0.881 entropy), low liquidity shock (0.43), bullish options flow (0.34 put/call), clean news, and new-position diversification.\",\"side\":\"buy\",\"target_dollars\":120,\"ticker\":\"FIS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798558146
   }
 ]
