@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798660986,
+    "source": "rss:CBC General",
+    "title": "Man charged in connection with fatal stabbing of nurse at Ottawa mental health centre",
+    "url": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278?cmp=rss"
+  },
+  {
+    "published_at": 1798660986,
+    "source": "rss:CBC General",
+    "title": "Canadian found dead in Mexico remembered as intelligent, exuberant, with a passion for soccer",
+    "url": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688?cmp=rss"
+  },
+  {
+    "published_at": 1798660986,
+    "source": "rss:CBC General",
+    "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+    "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss"
+  },
+  {
+    "published_at": 1798660986,
+    "source": "rss:CBC Politics",
+    "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+    "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
+  },
+  {
+    "published_at": 1798660986,
+    "source": "rss:NYT World",
+    "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+  },
+  {
     "published_at": 1798657386,
     "source": "rss:NYT US",
     "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
@@ -28,35 +58,5 @@
     "source": "rss:NYT US",
     "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
     "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
-  },
-  {
-    "published_at": 1798642805,
-    "source": "rss:CBC General",
-    "title": "Gucci faces backlash after executives say customers were 'ripped off' and milked 'like cows'",
-    "url": "https://www.cbc.ca/news/business/gucci-executive-comment-9.7477022?cmp=rss"
-  },
-  {
-    "published_at": 1798642805,
-    "source": "rss:NYT US",
-    "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-    "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
-  },
-  {
-    "published_at": 1798642805,
-    "source": "rss:NYT US",
-    "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
-    "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html"
-  },
-  {
-    "published_at": 1798639205,
-    "source": "rss:CBC General",
-    "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
-    "url": "https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss"
-  },
-  {
-    "published_at": 1798639205,
-    "source": "rss:NYT World",
-    "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
   }
 ]
