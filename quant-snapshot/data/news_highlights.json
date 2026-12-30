@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798639205,
+    "source": "rss:CBC General",
+    "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
+    "url": "https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss"
+  },
+  {
+    "published_at": 1798639205,
+    "source": "rss:NYT World",
+    "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+  },
+  {
+    "published_at": 1798639205,
+    "source": "rss:NYT World",
+    "title": "Award-Winning Australian Writer Denies Using A.I.",
+    "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
+  },
+  {
+    "published_at": 1798639205,
+    "source": "rss:NYT World",
+    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+    "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html"
+  },
+  {
     "published_at": 1798635605,
     "source": "rss:CBC General",
     "title": "Swift Current Broncos commemorate legacy 40 years after deadly bus crash",
@@ -34,29 +58,5 @@
     "source": "rss:CBC General",
     "title": "Canadian Blood Services ‘flying blind’ after cyber incident, hopes people will donate blood",
     "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/blood-services-canada-call-out-9.7476486?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC Canada",
-    "title": "Ontario drivers will have to slow down, move over for maintenance vehicles in 2027",
-    "url": "https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC Canada",
-    "title": "Speaking Wolastoqey will soon be a job requirement for one First Nation in N.B.",
-    "url": "https://www.cbc.ca/news/indigenous/neqotkuk-wolastoqey-language-jobs-9.7465989?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:NYT World",
-    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
-    "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html"
-  },
-  {
-    "published_at": 1798628404,
-    "source": "rss:NYT World",
-    "title": "He Helped Beat Back Heroin but Worries About the Next Drug War",
-    "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html"
   }
 ]
