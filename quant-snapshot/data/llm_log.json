@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798642938
+  },
+  {
+    "cash_snapshot": 5000,
     "decisions_json": "[{\"reason\":\"Highest-conviction setup: STRONG_BUY with 100% algo consensus, strong daily volatility (3.25%) to clear slippage, and clean liquidity (amihud 0.42); queue for 09:30 ET NYSE open and monitor FDA review headline.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"SN\"},{\"reason\":\"High-conviction STRONG_BUY with 100% multi-algo alignment across trend, VWAP pullback, and squeeze signals, sufficient volatility (1.42%), and normal liquidity (amihud 0.95); queue for 09:30 ET NYSE open.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"BOX\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798554528
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[{\"reason\":\"100% algo consensus with low volatility (0.94%), minimal liquidity shock (0.03x), clean mean reversion (OU half-life 11.9), constructive liquidity/dividend news, and ample concentration headroom; $50 add brings position to ~$144.50 (2.9%) while keeping a cash buffer.\",\"side\":\"buy\",\"target_dollars\":50,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798550941
   }
 ]

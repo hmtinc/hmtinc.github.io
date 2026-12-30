@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798642805,
+    "source": "rss:CBC General",
+    "title": "Gucci faces backlash after executives say customers were 'ripped off' and milked 'like cows'",
+    "url": "https://www.cbc.ca/news/business/gucci-executive-comment-9.7477022?cmp=rss"
+  },
+  {
+    "published_at": 1798642805,
+    "source": "rss:NYT US",
+    "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+  },
+  {
+    "published_at": 1798642805,
+    "source": "rss:NYT US",
+    "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html"
+  },
+  {
     "published_at": 1798639205,
     "source": "rss:CBC General",
     "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
@@ -40,23 +58,5 @@
     "source": "rss:CBC General",
     "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
     "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC General",
-    "title": "Nova Scotians report the lowest life satisfaction among all provinces. Why?",
-    "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC General",
-    "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-    "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC General",
-    "title": "Canadian Blood Services ‘flying blind’ after cyber incident, hopes people will donate blood",
-    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/blood-services-canada-call-out-9.7476486?cmp=rss"
   }
 ]
