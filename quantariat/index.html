@@ -611,6 +611,7 @@ footer .wrap{
         <button class="tab-btn" role="tab" aria-selected="true" data-src="assets/overview.png" data-title="Overview" data-caption="Native macOS companion app showing status, polling tiers, paper KPIs, and the latest shortlist.">Overview</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/web-snapshot.png" data-title="Read-Only Live Snapshot" data-caption="Published monochrome dashboard with live USD/CAD conversion, profit KPIs, hold countdowns, and shortlist view.">Live Snapshot</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/algos.png" data-title="Algorithms (R)" data-caption="Drop-in single-stock R strategies discovered automatically, with voting weights and enable toggles.">Algorithms (R)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/backtest.png" data-title="Backtest" data-caption="Test your R scripts and weights on historical data with walk-forward testing, leave-one-out checks, whole-share mode, and standalone HTML reports.">Backtest</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/broker-risk.png" data-title="Broker &amp; Risk" data-caption="Live Eastern Time market status, paper cash controls, risk guardrails, and open positions.">Broker &amp; Risk</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/universe.png" data-title="Universe Management" data-caption="Limited Default, Full Default, and Custom CSV lists across NYSE, NASDAQ, and TSX (.TO).">Universe</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-src="assets/news.png" data-title="News &amp; RSS" data-caption="Per-stock Yahoo Finance headlines paired with tagged RSS feeds and concise prompt budgets.">News &amp; RSS</button>
@@ -690,12 +691,24 @@ footer .wrap{
         <div class="feature-card">
           <div class="feature-top">
             <h3>Drop-In R Algorithms</h3>
-            <span class="feature-tag">13 Included</span>
+            <span class="feature-tag">21 Included</span>
           </div>
           <p>Add single-stock R scripts and Quantariat discovers them automatically—no rebuild required.</p>
           <ul class="feature-list">
-            <li>Includes 13 lightweight strategies covering mean reversion, momentum, volatility, and liquidity, with per-strategy score breakdowns.</li>
+            <li>Includes 21 lightweight strategies covering mean reversion, momentum, trend quality, volatility, and liquidity, with per-strategy score breakdowns.</li>
             <li>Toggle strategies on or off, tune voting weights, and open directly in Finder or RStudio.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <h3>Built-In Backtesting</h3>
+            <span class="feature-tag">Zero-Token</span>
+          </div>
+          <p>Test your R scripts and weights on historical data before paper trading—right inside the app, with no AI token usage.</p>
+          <ul class="feature-list">
+            <li>Walk-forward out-of-sample checks, leave-one-out testing to see each script's real impact, and optional whole-share sizing matching future live brokers.</li>
+            <li>Generates standalone HTML reports with profit, drawdown, win rate, SPY comparisons, and what-if capital tables.</li>
           </ul>
         </div>
 
@@ -756,7 +769,7 @@ footer .wrap{
           </div>
           <p>Simulated trading in CAD with live USD/CAD conversion and sensible built-in guardrails.</p>
           <ul class="feature-list">
-            <li>Volatility-aware sizing, minimum hold (4h), maximum hold (72h), and position caps (default 6 open, 2 new buys/day).</li>
+            <li>Volatility-aware sizing, minimum hold (4h), maximum hold (10d), and position caps (default 10 open, 3 new buys/day).</li>
             <li>Configurable slippage plus deposit, withdraw, and reset paper cash controls.</li>
           </ul>
         </div>
@@ -773,7 +786,7 @@ footer .wrap{
           </ul>
         </div>
 
-        <div class="feature-card span-2">
+        <div class="feature-card">
           <div class="feature-top">
             <h3>Read-Only Live Snapshot Dashboard</h3>
             <span class="feature-tag">Every 20 min</span>
