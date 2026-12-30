@@ -1,5 +1,41 @@
 [
   {
+    "published_at": 1798664586,
+    "source": "rss:CBC General",
+    "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
+    "url": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss"
+  },
+  {
+    "published_at": 1798664586,
+    "source": "rss:CBC General",
+    "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film, has died at 93",
+    "url": "https://www.cbc.ca/news/world/philomena-lee-dead-9.7477398?cmp=rss"
+  },
+  {
+    "published_at": 1798664586,
+    "source": "rss:NYT World",
+    "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+    "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
+  },
+  {
+    "published_at": 1798664586,
+    "source": "rss:NYT World",
+    "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html"
+  },
+  {
+    "published_at": 1798664586,
+    "source": "rss:NYT World",
+    "title": "The Lives They Lived",
+    "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html"
+  },
+  {
+    "published_at": 1798664586,
+    "source": "rss:NYT US",
+    "title": "Judge Orders Release of Nurse Ann Lawani From ICE Detention",
+    "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html"
+  },
+  {
     "published_at": 1798660986,
     "source": "rss:CBC General",
     "title": "Man charged in connection with fatal stabbing of nurse at Ottawa mental health centre",
@@ -22,41 +58,5 @@
     "source": "rss:CBC Politics",
     "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
     "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
-  },
-  {
-    "published_at": 1798660986,
-    "source": "rss:NYT World",
-    "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-    "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
-  },
-  {
-    "published_at": 1798657386,
-    "source": "rss:NYT US",
-    "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
-    "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html"
-  },
-  {
-    "published_at": 1798653606,
-    "source": "rss:CBC General",
-    "title": "'Violence is not part of the job': Officials call for better safety steps after Ottawa nurse dies following stabbing",
-    "url": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
-  },
-  {
-    "published_at": 1798653606,
-    "source": "rss:CBC General",
-    "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
-    "url": "https://www.cbc.ca/news/business/snapchat-settlement-claim-9.7477238?cmp=rss"
-  },
-  {
-    "published_at": 1798646406,
-    "source": "rss:CBC General",
-    "title": "Google says hacker stole code of two Gemini AI models in data breach",
-    "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
-  },
-  {
-    "published_at": 1798646406,
-    "source": "rss:NYT US",
-    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
   }
 ]

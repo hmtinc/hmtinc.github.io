@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 3500,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798664692
+  },
+  {
+    "cash_snapshot": 3500,
     "decisions_json": "[{\"reason\":\"High-conviction STRONG_BUY (score 74.2, 100% consensus) with clean liquidity (amihud_shock=0.60), low-vol trend quality, bullish options flow (pc_ratio=0.27), and a positive Leerink price target raise to $305.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"DGX\"},{\"reason\":\"STRONG_BUY (score 72.3, 100% consensus) with strong trend clarity, sub-threshold liquidity shock (amihud_shock=2.85), and a positive Leerink price target raise to $442; sized at $400 given borderline liquidity and diagnostics overlap with DGX.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"LH\"},{\"reason\":\"STRONG_BUY (score 72.1, 100% consensus) with smooth low-vol trend quality, acceptable liquidity (amihud_shock=2.24), constructive options flow (pc_ratio=0.63), and no adverse company-specific news.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"CME\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798578235
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798576137
   }
 ]
