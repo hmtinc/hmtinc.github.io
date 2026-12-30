@@ -647,13 +647,13 @@ footer .wrap{
         </div>
         <div class="pipe-step">
           <span class="pipe-num">02 · Screen</span>
-          <h3>Drop-In R Strategies</h3>
-          <p>Runs lightweight single-stock R scripts locally at zero AI cost, blending enabled strategies by weight into a ranked shortlist.</p>
+          <h3>Automatic Shortlist</h3>
+          <p>Twice-daily full-universe rotations promote standout stocks into active tiers, scored by lightweight local R strategies at zero AI cost.</p>
         </div>
         <div class="pipe-step">
           <span class="pipe-num">03 · Review</span>
-          <h3>Token-Efficient AI Gate</h3>
-          <p>Only shortlisted opportunities reach your local AI CLI agent, with strict headline budgets and an off-hours reduced mode to save quota.</p>
+          <h3>Local &amp; Efficient AI Gate</h3>
+          <p>Only shortlisted opportunities reach your AI models—combining local LM Studio and CLI agents in one pool, with strict headline budgets and off-hours limits.</p>
         </div>
         <div class="pipe-step">
           <span class="pipe-num">04 · Track</span>
@@ -677,34 +677,59 @@ footer .wrap{
       <div class="features-grid">
         <div class="feature-card">
           <div class="feature-top">
-            <h3>Universe Management</h3>
-            <span class="feature-tag">NYSE · NASDAQ · TSX</span>
+            <h3>Automatic Shortlist Selection</h3>
+            <span class="feature-tag">Hot · Warm · Cold</span>
           </div>
-          <p>Balanced, curated US and Canadian ticker lists with tiered polling to keep resource usage low.</p>
+          <p>Balanced US and Canadian universes stay fresh automatically—no manual babysitting needed.</p>
           <ul class="feature-list">
-            <li>Choose between Limited Default, Full Default, or Custom universes.</li>
-            <li>Import custom CSV lists with Merge or Overwrite options.</li>
+            <li>Twice-daily full-universe scans (08:30 ET &amp; 13:00 ET) automatically promote strong movers between Cold, Warm, and Hot tiers.</li>
+            <li>Choose Limited Default, Full Default, or Custom CSV lists (Merge or Overwrite) across NYSE, NASDAQ, and TSX (<code>.TO</code>).</li>
           </ul>
         </div>
 
         <div class="feature-card">
           <div class="feature-top">
             <h3>Drop-In R Algorithms</h3>
-            <span class="feature-tag">Extensible</span>
+            <span class="feature-tag">13 Included</span>
           </div>
           <p>Add single-stock R scripts and Quantariat discovers them automatically—no rebuild required.</p>
           <ul class="feature-list">
-            <li>Toggle strategies on or off and adjust voting weights directly in the app.</li>
-            <li>Quick open in Finder or RStudio for editing and experimentation.</li>
+            <li>Includes 13 lightweight strategies covering mean reversion, momentum, volatility, and liquidity, with per-strategy score breakdowns.</li>
+            <li>Toggle strategies on or off, tune voting weights, and open directly in Finder or RStudio.</li>
           </ul>
         </div>
 
         <div class="feature-card">
           <div class="feature-top">
-            <h3>Market-Hours Awareness</h3>
+            <h3>LM Studio &amp; Multi-Provider AI Gate</h3>
+            <span class="feature-tag">No API Keys</span>
+          </div>
+          <p>Mix fully local <strong>LM Studio</strong> models and local CLI agents in one unified Trader, Critic, and Voter pool—no separate API keys required.</p>
+          <ul class="feature-list">
+            <li>Auto-discovers local LM Studio models with one-click Start/Stop server controls and automatic model unloading after each run to keep memory usage low.</li>
+            <li>Supports Single, Consensus, and Critic modes, explicit Trader Model selection, and off-hours reduced mode to save quota.</li>
+            <li>Isolates untrusted headlines to defend against prompt injection.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <h3>Dynamic Schedule &amp; Active Window</h3>
+            <span class="feature-tag">Live Controls</span>
+          </div>
+          <p>Adjust every automated job interval, toggle, and timing directly from the dedicated Schedule tab—without restarting.</p>
+          <ul class="feature-list">
+            <li>Configurable <strong>Active Operating Window</strong> (default 05:00–19:00 ET, weekdays only) pauses scheduled runs overnight and on weekends.</li>
+            <li>Manual “Run Now” actions remain available anytime, with live job status updates.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-top">
+            <h3>Market-Hours &amp; Options Context</h3>
             <span class="feature-tag">Eastern Time</span>
           </div>
-          <p>Tracks DST transitions and US/Canadian holidays across every supported exchange.</p>
+          <p>Tracks DST transitions, US/Canadian holidays, and optional Yahoo options flow for shortlisted names.</p>
           <ul class="feature-list">
             <li>NASDAQ 23/5 (excluding the 20:00–21:00 ET daily break), plus NYSE and TSX regular hours (09:30–16:00 ET).</li>
             <li>Configurable toggle to block paper trades when an exchange is closed.</li>
@@ -726,25 +751,12 @@ footer .wrap{
 
         <div class="feature-card">
           <div class="feature-top">
-            <h3>Multi-Model Local AI Gate</h3>
-            <span class="feature-tag">No API Keys</span>
-          </div>
-          <p>Connects to local CLI agents (one active provider at a time) without requiring separate API keys.</p>
-          <ul class="feature-list">
-            <li>Supports Single, Consensus, and Critic (one trader plus skeptical critics) modes.</li>
-            <li>Choose the lead Trader Model and enable off-hours reduced mode to conserve quota.</li>
-            <li>Isolates untrusted headlines to defend against prompt injection.</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-top">
             <h3>CAD Paper Trading &amp; Risk Guardrails</h3>
             <span class="feature-tag">CAD Base</span>
           </div>
           <p>Simulated trading in CAD with live USD/CAD conversion and sensible built-in guardrails.</p>
           <ul class="feature-list">
-            <li>Volatility-aware sizing, minimum hold (default 4h), and maximum hold (default 72h).</li>
+            <li>Volatility-aware sizing, minimum hold (4h), maximum hold (72h), and position caps (default 6 open, 2 new buys/day).</li>
             <li>Configurable slippage plus deposit, withdraw, and reset paper cash controls.</li>
           </ul>
         </div>
@@ -761,7 +773,7 @@ footer .wrap{
           </ul>
         </div>
 
-        <div class="feature-card">
+        <div class="feature-card span-2">
           <div class="feature-top">
             <h3>Read-Only Live Snapshot Dashboard</h3>
             <span class="feature-tag">Every 20 min</span>
@@ -790,9 +802,13 @@ footer .wrap{
 
       <div class="split">
         <div class="panel">
-          <h3>Default Schedule</h3>
+          <h3>Default Dynamic Schedule</h3>
           <table class="schedule-table">
             <tbody>
+              <tr>
+                <td>Active operating window</td>
+                <td>05:00–19:00 ET, weekdays</td>
+              </tr>
               <tr>
                 <td>Tier-1 scan</td>
                 <td>Every 5 minutes</td>
@@ -800,6 +816,14 @@ footer .wrap{
               <tr>
                 <td>Tier-2 scan</td>
                 <td>Every 1 hour</td>
+              </tr>
+              <tr>
+                <td>Tier-3 shortlist rotation</td>
+                <td>08:30 ET &amp; 13:00 ET daily</td>
+              </tr>
+              <tr>
+                <td>Options flow refresh</td>
+                <td>Every 30 min (market hours)</td>
               </tr>
               <tr>
                 <td>News refresh</td>
