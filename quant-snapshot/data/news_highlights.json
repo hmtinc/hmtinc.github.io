@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798653606,
+    "source": "rss:CBC General",
+    "title": "'Violence is not part of the job': Officials call for better safety steps after Ottawa nurse dies following stabbing",
+    "url": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
+  },
+  {
+    "published_at": 1798653606,
+    "source": "rss:CBC General",
+    "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
+    "url": "https://www.cbc.ca/news/business/snapchat-settlement-claim-9.7477238?cmp=rss"
+  },
+  {
     "published_at": 1798646406,
     "source": "rss:CBC General",
     "title": "Google says hacker stole code of two Gemini AI models in data breach",
@@ -46,17 +58,5 @@
     "source": "rss:NYT World",
     "title": "Award-Winning Australian Writer Denies Using A.I.",
     "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
-  },
-  {
-    "published_at": 1798639205,
-    "source": "rss:NYT World",
-    "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
-    "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html"
-  },
-  {
-    "published_at": 1798635605,
-    "source": "rss:CBC General",
-    "title": "Swift Current Broncos commemorate legacy 40 years after deadly bus crash",
-    "url": "https://www.cbc.ca/news/canada/saskatchewan/broncos-bus-crash-40-9.7476774?cmp=rss"
   }
 ]

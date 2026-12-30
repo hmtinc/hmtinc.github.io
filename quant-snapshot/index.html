@@ -210,8 +210,13 @@
   </div>
 
   <script>
+    const cacheBust = Date.now();
     async function loadJson(path, fallback) {
-      try { const r = await fetch(path); return r.ok ? await r.json() : fallback; }
+      try {
+        const sep = path.includes('?') ? '&' : '?';
+        const r = await fetch(`${path}${sep}t=${cacheBust}`, { cache: 'no-store' });
+        return r.ok ? await r.json() : fallback;
+      }
       catch { return fallback; }
     }
     const fmtMoney = v => '$' + Number(v || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
