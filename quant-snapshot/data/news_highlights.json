@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798646406,
+    "source": "rss:CBC General",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach",
+    "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+  },
+  {
+    "published_at": 1798646406,
+    "source": "rss:NYT US",
+    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
+  },
+  {
     "published_at": 1798642805,
     "source": "rss:CBC General",
     "title": "Gucci faces backlash after executives say customers were 'ripped off' and milked 'like cows'",
@@ -46,17 +58,5 @@
     "source": "rss:CBC General",
     "title": "Swift Current Broncos commemorate legacy 40 years after deadly bus crash",
     "url": "https://www.cbc.ca/news/canada/saskatchewan/broncos-bus-crash-40-9.7476774?cmp=rss"
-  },
-  {
-    "published_at": 1798635605,
-    "source": "rss:CBC General",
-    "title": "Vancouver Island's Telegraph Cove on the road to full recovery 2 years after devastating fire",
-    "url": "https://www.cbc.ca/news/canada/british-columbia/telegraph-cove-recovery-2-year-anniversary-9.7446934?cmp=rss"
-  },
-  {
-    "published_at": 1798632005,
-    "source": "rss:CBC General",
-    "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-    "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss"
   }
 ]

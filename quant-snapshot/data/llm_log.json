@@ -4,6 +4,13 @@
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798646533
+  },
+  {
+    "cash_snapshot": 5000,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
     "run_time": 1798642938
   },
   {
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798558146
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[{\"reason\":\"100% consensus, low volatility (0.9%), tight OU half-life (11.9), minimal liquidity shock (0.03x), and constructive dividend/liquidity news; $50 add builds small ~$95 position while keeping total buys within available cash.\",\"side\":\"buy\",\"target_dollars\":50,\"ticker\":\"NTRS\"}]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798554528
   }
 ]
