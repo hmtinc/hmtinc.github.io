@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798753565,
+    "source": "rss:NYT World",
+    "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
+    "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+  },
+  {
+    "published_at": 1798753565,
+    "source": "rss:NYT US",
+    "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
+    "url": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html"
+  },
+  {
     "published_at": 1798750805,
     "source": "rss:NYT World",
     "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
@@ -46,17 +58,5 @@
     "source": "rss:CBC General",
     "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
     "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss"
-  },
-  {
-    "published_at": 1798740006,
-    "source": "rss:CBC General",
-    "title": "Neil Young teases new tour for smaller Canadian towns and cities",
-    "url": "https://www.cbc.ca/news/entertainment/neil-young-tour-canadian-towns-cities-2027-2028-9.7478169?cmp=rss"
-  },
-  {
-    "published_at": 1798740006,
-    "source": "rss:CBC Canada",
-    "title": "Musicians push plane after brake ices up during stopover in northern Ontario",
-    "url": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961?cmp=rss"
   }
 ]
