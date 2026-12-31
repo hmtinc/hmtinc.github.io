@@ -1,5 +1,29 @@
 [
   {
+    "published_at": 1798722005,
+    "source": "rss:CBC General",
+    "title": "Fredericton girl shocked to find fossilized rock more than 400 million years old",
+    "url": "https://www.cbc.ca/news/canada/new-brunswick/fredericton-family-shocked-at-their-kid-s-ancient-find-9.7462402?cmp=rss"
+  },
+  {
+    "published_at": 1798722005,
+    "source": "rss:CBC General",
+    "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+    "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss"
+  },
+  {
+    "published_at": 1798722005,
+    "source": "rss:NYT World",
+    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+  },
+  {
+    "published_at": 1798722005,
+    "source": "rss:NYT World",
+    "title": "Deadly Avalanche Smothers Village in Kashmir",
+    "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+  },
+  {
     "published_at": 1798718405,
     "source": "rss:CBC General",
     "title": "'Do not threaten us': Iran warns it is ready for return to war as Trump said to mull resuming strikes",
@@ -34,29 +58,5 @@
     "source": "rss:CBC General",
     "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
     "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss"
-  },
-  {
-    "published_at": 1798714804,
-    "source": "rss:CBC General",
-    "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-    "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss"
-  },
-  {
-    "published_at": 1798714804,
-    "source": "rss:CBC Canada",
-    "title": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
-    "url": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516?cmp=rss"
-  },
-  {
-    "published_at": 1798714804,
-    "source": "rss:NYT World",
-    "title": "The Year When Ukraine Went Back on the Offensive",
-    "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html"
-  },
-  {
-    "published_at": 1798714804,
-    "source": "rss:NYT World",
-    "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
-    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
   }
 ]
