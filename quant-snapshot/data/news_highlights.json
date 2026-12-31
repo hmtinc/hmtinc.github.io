@@ -1,5 +1,35 @@
 [
   {
+    "published_at": 1798757532,
+    "source": "rss:CBC General",
+    "title": "White House plans tariff hike on Canadian automobiles, parts to 35%",
+    "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss"
+  },
+  {
+    "published_at": 1798757532,
+    "source": "rss:CBC General",
+    "title": "World welcomes 2027 with fireworks and celebration",
+    "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss"
+  },
+  {
+    "published_at": 1798757532,
+    "source": "rss:NYT US",
+    "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html"
+  },
+  {
+    "published_at": 1798757532,
+    "source": "rss:NYT US",
+    "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html"
+  },
+  {
+    "published_at": 1798757532,
+    "source": "rss:NYT US",
+    "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+  },
+  {
     "published_at": 1798753933,
     "source": "rss:NYT US",
     "title": "Rose Parade Will Proceed Saturday, One Day Late",
@@ -28,35 +58,5 @@
     "source": "rss:CBC General",
     "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
     "url": "https://www.cbc.ca/news/world/canadian-ukrainian-bishop-in-london-uk-new-years-9.7478018?cmp=rss"
-  },
-  {
-    "published_at": 1798747204,
-    "source": "rss:CBC Business",
-    "title": "Pacific Link pipeline ramps up hiring ahead of final approval",
-    "url": "https://www.cbc.ca/news/canada/calgary/pacific-link-pipeline-project-is-hiring-9.7477572?cmp=rss"
-  },
-  {
-    "published_at": 1798743604,
-    "source": "rss:NYT World",
-    "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
-  },
-  {
-    "published_at": 1798743604,
-    "source": "rss:NYT US",
-    "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
-    "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html"
-  },
-  {
-    "published_at": 1798743604,
-    "source": "rss:NYT US",
-    "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
-    "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html"
-  },
-  {
-    "published_at": 1798740006,
-    "source": "rss:CBC General",
-    "title": "What the U.S. Protect College Sports Act means for Canadian athletes",
-    "url": "https://www.cbc.ca/sports/ncaa-protect-college-sports-act-explainer-9.7477519?cmp=rss"
   }
 ]
