@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798753933,
+    "source": "rss:NYT US",
+    "title": "Rose Parade Will Proceed Saturday, One Day Late",
+    "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html"
+  },
+  {
     "published_at": 1798753565,
     "source": "rss:NYT World",
     "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
@@ -52,11 +58,5 @@
     "source": "rss:CBC General",
     "title": "What the U.S. Protect College Sports Act means for Canadian athletes",
     "url": "https://www.cbc.ca/sports/ncaa-protect-college-sports-act-explainer-9.7477519?cmp=rss"
-  },
-  {
-    "published_at": 1798740006,
-    "source": "rss:CBC General",
-    "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
-    "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss"
   }
 ]
