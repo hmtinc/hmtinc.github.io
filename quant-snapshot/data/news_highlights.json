@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798725606,
+    "source": "rss:NYT World",
+    "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  },
+  {
+    "published_at": 1798725606,
+    "source": "rss:NYT World",
+    "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+    "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
+  },
+  {
     "published_at": 1798722005,
     "source": "rss:CBC General",
     "title": "Fredericton girl shocked to find fossilized rock more than 400 million years old",
@@ -46,17 +58,5 @@
     "source": "rss:CBC General",
     "title": "Bus crash in eastern Turkey kills 23, state media reports",
     "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss"
-  },
-  {
-    "published_at": 1798718405,
-    "source": "rss:NYT Politics",
-    "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
-    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
-  },
-  {
-    "published_at": 1798714804,
-    "source": "rss:CBC General",
-    "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
-    "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss"
   }
 ]

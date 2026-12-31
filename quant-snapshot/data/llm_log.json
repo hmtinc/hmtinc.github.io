@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 3500,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798725719
+  },
+  {
+    "cash_snapshot": 3500,
     "decisions_json": "[{\"reason\":\"Only candidate in an open session (NASDAQ 23/5 extended), 100% consensus STRONG_BUY with top trend clarity (R2 +100), bullish options flow (P/C 0.38), Amihud shock below the 3.0x limit (2.92x), and no adverse news; sized prudently at $400 (8% of equity) for extended-hours spreads.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"WTW\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798585240
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798585043
   }
 ]
