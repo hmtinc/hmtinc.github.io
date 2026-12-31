@@ -1,5 +1,17 @@
 [
   {
+    "published_at": 1798747204,
+    "source": "rss:CBC General",
+    "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
+    "url": "https://www.cbc.ca/news/world/canadian-ukrainian-bishop-in-london-uk-new-years-9.7478018?cmp=rss"
+  },
+  {
+    "published_at": 1798747204,
+    "source": "rss:CBC Business",
+    "title": "Pacific Link pipeline ramps up hiring ahead of final approval",
+    "url": "https://www.cbc.ca/news/canada/calgary/pacific-link-pipeline-project-is-hiring-9.7477572?cmp=rss"
+  },
+  {
     "published_at": 1798743604,
     "source": "rss:NYT World",
     "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
@@ -46,17 +58,5 @@
     "source": "rss:NYT US",
     "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
     "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html"
-  },
-  {
-    "published_at": 1798736406,
-    "source": "rss:CBC General",
-    "title": "AI sees your resumé first: Union calls for regulations amid discrimination concerns",
-    "url": "https://www.cbc.ca/news/canada/saskatchewan/ai-is-seeing-your-resume-first-union-calls-for-regulations-amid-discrimination-concerns-9.7477740?cmp=rss"
-  },
-  {
-    "published_at": 1798736406,
-    "source": "rss:CBC General",
-    "title": "Governor General’s 2026 year-end message",
-    "url": "https://www.cbc.ca/player/play/9.7472110?cmp=rss"
   }
 ]
