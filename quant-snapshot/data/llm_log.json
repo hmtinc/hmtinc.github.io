@@ -4,6 +4,13 @@
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798750929
+  },
+  {
+    "cash_snapshot": 3500,
+    "decisions_json": "[]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
     "run_time": 1798747303
   },
   {
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
     "run_time": 1798632084
-  },
-  {
-    "cash_snapshot": 5000,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
-    "run_time": 1798628492
   }
 ]

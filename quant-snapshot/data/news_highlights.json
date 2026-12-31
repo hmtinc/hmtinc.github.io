@@ -1,5 +1,11 @@
 [
   {
+    "published_at": 1798750805,
+    "source": "rss:NYT World",
+    "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html"
+  },
+  {
     "published_at": 1798747204,
     "source": "rss:CBC General",
     "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
@@ -52,11 +58,5 @@
     "source": "rss:CBC Canada",
     "title": "Musicians push plane after brake ices up during stopover in northern Ontario",
     "url": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961?cmp=rss"
-  },
-  {
-    "published_at": 1798740006,
-    "source": "rss:NYT US",
-    "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
-    "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html"
   }
 ]
