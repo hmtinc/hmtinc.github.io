@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 3500,
+    "decisions_json": "[{\"reason\":\"Sole STRONG_BUY setup with 86% consensus, clean liquidity (amihud_shock 1.51x), smooth 1.0% daily vol, strong trend clarity (+100) and 52w-high proximity (+79), bullish call flow (pc_ratio 0.10), open NYSE session, and no adverse news; sized at 10% equity cap ($500).\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"LYV\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798729319
+  },
+  {
+    "cash_snapshot": 3500,
     "decisions_json": "[]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798585332
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798585240
   }
 ]
