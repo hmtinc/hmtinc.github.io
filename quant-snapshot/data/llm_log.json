@@ -1,6 +1,13 @@
 [
   {
     "cash_snapshot": 3500,
+    "decisions_json": "[{\"reason\":\"Only open-session STRONG_BUY (NASDAQ 23/5) with 100% consensus, top Wave 2 trend clarity/momentum scores, bullish call skew (pc_ratio=0.38), amihud_shock=2.92 below the 3.0 veto threshold, and no adverse news; sized conservatively at $400 (8% equity) for extended-hours spreads.\",\"side\":\"buy\",\"target_dollars\":400,\"ticker\":\"WTW\"}]",
+    "mode": "critic",
+    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
+    "run_time": 1798714911
+  },
+  {
+    "cash_snapshot": 3500,
     "decisions_json": "[{\"reason\":\"Open NASDAQ extended session with STRONG_BUY, 100% consensus, clean liquidity (0.87x Amihud shock), smooth low-vol trend (0.8% gkyz_vol, +100 trend clarity, +84 52w-high proximity), supportive options flow (0.79 P/C), and no adverse news.\",\"side\":\"buy\",\"target_dollars\":500,\"ticker\":\"IDXX\"}]",
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium,lmstudio:qwen3.5-4b",
@@ -166,12 +173,5 @@
     "mode": "critic",
     "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
     "run_time": 1798584045
-  },
-  {
-    "cash_snapshot": 200.5753049,
-    "decisions_json": "[]",
-    "mode": "critic",
-    "providers": "agy:gemini-4-neon-medium,agy:gemini-helium-medium",
-    "run_time": 1798582375
   }
 ]
