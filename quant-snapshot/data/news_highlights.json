@@ -1,5 +1,23 @@
 [
   {
+    "published_at": 1798743604,
+    "source": "rss:NYT World",
+    "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
+  },
+  {
+    "published_at": 1798743604,
+    "source": "rss:NYT US",
+    "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
+    "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html"
+  },
+  {
+    "published_at": 1798743604,
+    "source": "rss:NYT US",
+    "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+    "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html"
+  },
+  {
     "published_at": 1798740006,
     "source": "rss:CBC General",
     "title": "What the U.S. Protect College Sports Act means for Canadian athletes",
@@ -40,23 +58,5 @@
     "source": "rss:CBC General",
     "title": "Governor General’s 2026 year-end message",
     "url": "https://www.cbc.ca/player/play/9.7472110?cmp=rss"
-  },
-  {
-    "published_at": 1798736406,
-    "source": "rss:CBC Canada",
-    "title": "Proposed west-central Alberta data centre would encroach on wetlands",
-    "url": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535?cmp=rss"
-  },
-  {
-    "published_at": 1798732806,
-    "source": "rss:CBC General",
-    "title": "My upbringing in Zimbabwe helped me show my daughter she’s not what others label her",
-    "url": "https://www.cbc.ca/news/canada/edmonton/first-person-shayla-dube-9.7087467?cmp=rss"
-  },
-  {
-    "published_at": 1798732806,
-    "source": "rss:CBC General",
-    "title": "How to watch CBC's New Year's Eve lineup",
-    "url": "https://www.cbc.ca/television/how-to-watch-cbc-s-new-year-s-eve-lineup-9.7457455?cmp=rss"
   }
 ]
